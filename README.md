@@ -6,7 +6,7 @@
 
 The green look of old Steam on today's Steam client, as a Millennium theme.
 
-![The Steam library home in Classic VGUI: olive panels, bevelled buttons and the old menu bar.](docs/images/library.png)
+![Classic VGUI on four Steam views: the library home, a game page, a store page and the Settings window.](docs/images/showcase.png)
 
 ## Features
 
