@@ -1,0 +1,459 @@
+/* Colours and borders from Classic Steam Library by naii_, used with permission. Layout is left alone. */
+::-webkit-scrollbar-thumb {
+    background-color: var(--buttonface2-master) !important;
+    border-left: 2px solid transparent !important;
+    border-right: 2px solid transparent !important;
+    border-top: 0px !important;
+    border-bottom: 0px !important;
+    background-image: url('../images/webkit_scrollbar_thumb.png') !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    border-radius: var(--scrollradius) !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: var(--buttonfaceactive-master) !important;
+    border-left: 2px solid transparent !important;
+    border-right: 2px solid transparent !important;
+    border-top: 0px !important;
+    border-bottom: 0px !important;
+    background-image: url('../images/webkit_scrollbar_thumb.png') !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    border-radius: var(--scrollradius) !important;
+}
+
+::-webkit-scrollbar-track {
+    background-image: linear-gradient(to bottom, var(--buttonborderdisabled-master) 0px, transparent 200px) !important;
+    background-repeat: no-repeat;
+    border-left: 2px solid transparent;
+    border-radius: var(--scrollradius) !important;
+    border-right: 2px solid transparent;
+}
+
+::-webkit-scrollbar-button:single-button {
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    border-radius: var(--scrollradius) !important;
+    background-clip: content-box;
+    border: 2px solid transparent;
+}
+
+::-webkit-scrollbar-button:single-button:vertical:decrement {
+    background-image: url('../images/webkit_scrollbar_up.png');
+    background-color: var(--buttonface2-master);
+}
+
+::-webkit-scrollbar-button:single-button:vertical:decrement:hover {
+    background-image: url('../images/webkit_scrollbar_up_hover.png');
+    background-color: var(--buttonfaceactive-master);
+}
+
+::-webkit-scrollbar-button:single-button:vertical:increment {
+    background-image: url('../images/webkit_scrollbar_down.png');
+    background-color: var(--buttonface2-master);
+}
+
+::-webkit-scrollbar-button:vertical:single-button:increment:hover {
+    background-image: url('../images/webkit_scrollbar_down_hover.png');
+    background-color: var(--buttonfaceactive-master);
+}
+
+.FriendsListContent {
+    background: none;
+    background-repeat: no-repeat;
+    background-position: left -103px;
+    background-color: var(--dialogbg-master);
+}
+
+#popup_target {
+    border: 1px solid var(--BorderDark);
+}
+
+.WindowFocus #popup_target {
+    border-image: var(--DarkGreenBG);
+    border-image-slice: 1;
+}
+
+.friendListHeaderContainer {
+    background-image: none;
+    background-repeat: no-repeat;
+    background-position: top left;
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+.title-area-icon *,
+.title-area-icon .SVGIcon_X_Line line {
+    stroke: var(--label-master);
+}
+
+.DesktopUI .title-area-icon.closeButton:hover,
+.friendsui-container .title-area-icon.closeButton:hover,
+.DesktopUI .title-area-icon:hover,
+.friendsui-container .title-area-icon:hover {
+    background: transparent;
+}
+
+.activeTab {
+    background: none !important;
+    box-shadow: none !important;
+}
+
+.socialListTab .tabLabel {
+    color: var(--label-master);
+}
+
+.friendSearchInput[type='text'] {
+    background-color: var(--dialogbg-master) !important;
+    box-shadow: none !important;
+    background-image: url('../images/search_input.png');
+    background-size: 18px;
+    background-position: 3px center;
+}
+
+.TabSearchButton .searchIconButton {
+    background-image: url('../images/search_input.png');
+    background-size: 18px;
+}
+
+.friendSearchInput[type='text']::placeholder {
+    color: var(--label2-master);
+}
+
+.tabSearchTransitionGroup::before {
+    font-style: oblique;
+    color: var(--label2-master);
+}
+
+.TabSearchButton,
+.TabSearchButton:hover {
+    background: var(--dialogbg-master);
+}
+
+.TabSearchButton,
+.inputContainer {
+    border-radius: 0 !important;
+}
+
+.friendRequestButton.friendRequestViewActive.friendRequestOutgoingOnly,
+.friendRequestButton.friendRequestViewActive.friendRequestOutgoingOnly:hover {
+    background: linear-gradient(to bottom, #5a6a50, #5a6a50) !important;
+    border-radius: 3px !important;
+}
+
+.friendRequestButton.friendRequestOutgoingOnly:hover {
+    background: rgba(156, 154, 153, 0.1) !important;
+}
+
+.friendRequestButton .SVGIcon_FriendRequest .friendBodyFull,
+.friendRequestButton .SVGIcon_FriendRequest .friendHead,
+.friendRequestButton .SVGIcon_FriendRequest .friendArm,
+.friendRequestButton .SVGIcon_FriendRequest .friendBody,
+.addFriendButton .SVGIcon_AddFriend .friendHead,
+.addFriendButton .SVGIcon_AddFriend .friendBody {
+    fill: var(--label-master) !important;
+}
+
+.friendRequestButton.friendRequestViewActive .SVGIcon_FriendRequest .friendBodyFull,
+.friendRequestButton.friendRequestViewActive .SVGIcon_FriendRequest .friendHead,
+.friendRequestButton.friendRequestViewActive .SVGIcon_FriendRequest .friendArm,
+.friendRequestButton.friendRequestViewActive .SVGIcon_FriendRequest .friendBody {
+    fill: var(--label-master) !important;
+}
+
+.friendRequestButton:hover .SVGIcon_FriendRequest .friendHead,
+.friendRequestButton:hover .SVGIcon_FriendRequest .friendArm,
+.friendRequestButton:hover .SVGIcon_FriendRequest .friendBody,
+.friendRequestButton:hover .SVGIcon_FriendRequest .friendBodyFull,
+.addFriendButton:hover .SVGIcon_AddFriend .friendHead,
+.addFriendButton:hover .SVGIcon_AddFriend .friendBody {
+    fill: var(--label-master) !important;
+}
+
+.currentUserContainer {
+    border: none;
+}
+
+.online .nOdcT-MoOaXGePXLyPe0H,
+.online ._2Ri005Wg_uXDTa71kdRbcN,
+.online ._1cB0qtF0paHWWyj1XNcnbG._2Ri005Wg_uXDTa71kdRbcN a,
+.online ._1cB0qtF0paHWWyj1XNcnbG._2Ri005Wg_uXDTa71kdRbcN a:hover,
+.online ._1cB0qtF0paHWWyj1XNcnbG._2Ri005Wg_uXDTa71kdRbcN a:active,
+.online ._1cB0qtF0paHWWyj1XNcnbG._2Ri005Wg_uXDTa71kdRbcN a:visited {
+    color: inherit;
+}
+
+.friendlistListContainer {
+    background: linear-gradient(to bottom, var(--dialogbg-master) 12px, var(--almostBlack-master) 128px);
+}
+
+.FriendsListContent .friendlistListContainer .friendGroup {
+    border: none !important;
+}
+
+.ExpandPlusMinus .SVGIcon_PlusCircle .horizontalLine,
+.ExpandPlusMinus .SVGIcon_PlusCircle .verticalLine {
+    stroke: var(--label-master) !important;
+    stroke-width: 32px;
+}
+
+.groupName:hover .ExpandPlusMinus .SVGIcon_PlusCircle line {
+    stroke: var(--Text-master) !important;
+}
+
+.friendGroup .groupName {
+    color: var(--Text-master) !important;
+}
+
+.groupName.Panel {
+    background-image: linear-gradient(to right, var(--buttonface2-master) 0%, transparent 90%) !important;
+}
+
+.groupCount {
+    color: var(--label2-master) !important;
+}
+
+.friendListFooter {
+    background-color: var(--dialogbg-master);
+}
+
+.addFriendButton::before {
+    color: var(--label-master);
+}
+
+.addFriendButton:hover::before {
+    color: var(--Text-master);
+}
+
+.avatar {
+    border: none !important;
+    border-radius: 0 !important;
+    background-image: linear-gradient(
+        to bottom,
+        var(--FriendsInGameColor-master),
+        var(--FriendsInGameColor-master)
+    ) !important;
+    background-size: 100% 150% !important;
+    background-position-y: -4px !important;
+}
+
+.online .avatar,
+.awayOrSnooze .avatar {
+    background-image: none !important;
+}
+
+.offline .avatar {
+    background-image: linear-gradient(to bottom, var(--buttonface-master), var(--buttonbordersubtle-master)) !important;
+}
+
+.ingame .avatar {
+    background-image: linear-gradient(
+        to bottom,
+        var(--FriendsInGameColor-master),
+        var(--Friendsdullgreen-master)
+    ) !important;
+}
+
+.DesktopUI ._2Sj4-UDM-dHSxtxwQ_Pwwz._2Sj4-UDM-dHSxtxwQ_Pwwz ._DialogInputContainer,
+._1ZpBQtDqcKBbfIIv01Vs1R > div.DesktopUI,
+.DesktopUI ._1ZpBQtDqcKBbfIIv01Vs1R > div,
+.DesktopUI .PP7LM0Ow1K5qkR8WElLpt,
+._3qIuY9S_vXm3IQS-uE9SRS .PP7LM0Ow1K5qkR8WElLpt,
+.PP7LM0Ow1K5qkR8WElLpt {
+    background-color: var(--dialogbg-master) !important;
+    background-image: linear-gradient(to bottom, var(--buttonbordersubtle-master), var(--dialogbg-master)) !important;
+    border: 1px solid transparent !important;
+    border-radius: 1.5px;
+    box-shadow: 0 0 0px 1.5px var(--buttonbordersubtle-master) !important;
+}
+
+.DesktopUI ._1n7Wloe5jZ6fSuvV18NNWI:hover,
+.DesktopUI ._1n7Wloe5jZ6fSuvV18NNWI._18z-3vkWndCBO5WJgFldRK,
+._3qIuY9S_vXm3IQS-uE9SRS ._1n7Wloe5jZ6fSuvV18NNWI:hover,
+._3qIuY9S_vXm3IQS-uE9SRS ._1n7Wloe5jZ6fSuvV18NNWI._18z-3vkWndCBO5WJgFldRK,
+._1n7Wloe5jZ6fSuvV18NNWI:hover {
+    background: #5a6a50;
+    color: var(--Text-master);
+}
+
+._2EstNjFIIZm_WUSKm5Wt7n,
+.friendsContextMenu {
+    border-radius: 2px !important;
+}
+
+._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem,
+._1n7Wloe5jZ6fSuvV18NNWI {
+    color: var(--Text-master);
+}
+
+.displayColumn.fullWidth {
+    background: none;
+    background-repeat: no-repeat;
+    background-position: left -44px;
+    background-color: #3e4637;
+}
+
+.singleWindowDivider {
+    background-color: var(--dialogbg-master);
+}
+
+.singleWindowDivider:hover {
+    background: var(--buttonface-master);
+}
+
+.titleBarContainer.ChatTabs {
+    background-image: none;
+    background-repeat: no-repeat;
+    background-position: top left;
+    background-color: transparent;
+    border: none;
+}
+
+._2XZq-_f6npaQdAgeRzKIkz {
+    background: linear-gradient(
+        to bottom,
+        var(--buttonface-master),
+        var(--dialogbg-master) var(--friendstabgradientstretch)
+    );
+    border-radius: 0;
+}
+
+._2XZq-_f6npaQdAgeRzKIkz:not(.Yd-DsWkYiFiYwpci--Yk_) {
+    background: var(--friendsinactivetab);
+}
+
+.chatTabSelector {
+    background: linear-gradient(to bottom, var(--buttonface-master), var(--dialogbg-master));
+}
+
+._2XZq-_f6npaQdAgeRzKIkz:not(.Yd-DsWkYiFiYwpci--Yk_) {
+    border-bottom: 1px solid var(--BorderDark);
+}
+
+.displayRow.minHeightZero.Panel,
+.chatEntry.Panel {
+    background: var(--dialogbg-master);
+}
+
+.displayRow.minHeightZero.Panel {
+    background: linear-gradient(to bottom, var(--dialogbg-master), #3e4637, var(--dialogbg-master));
+    border-top: 1px solid var(--buttonface-master);
+}
+
+.ChatRoomGroupDialog_history {
+    border: 1px solid var(--buttonface-master);
+    border-top-style: none;
+    border-radius: 5px;
+}
+
+.inviteAnotherFriendButton {
+    border-radius: 5px;
+    background: linear-gradient(to bottom, var(--buttonface2-master), var(--PropertySheetBG-master));
+    border: 1px solid var(--buttonborder-master);
+}
+
+.inviteAnotherFriendButton .SVGIcon_Button {
+    fill: var(--label-master);
+}
+
+.inviteAnotherFriendButton .SVGIcon_Button line,
+.chatRoomButton .SVGIcon_Button line {
+    stroke: var(--label-master);
+}
+
+form._3Ule3rolhZJiBN4yNNtk1s,
+._2WfNoLBdfKwyutA6ho4aSH .RVIs84dAE6wHcjH9tkinc,
+.VoiceToggle {
+    background: none !important;
+    border: 1px solid var(--buttonface-master) !important;
+    border-radius: 5px !important;
+}
+
+.ChatMessageEntryVoice {
+    background-color: transparent;
+}
+
+.friendsui-container .SVGIcon_TextRoom,
+.friendsui-container .SVGIcon_Button.SVGIcon_TextRoom,
+.friendsui-container .SVGIcon_VoiceRoom,
+.friendsui-container .SVGIcon_Button.SVGIcon_VoiceRoom {
+    fill: var(--label2-master) !important;
+    stroke: var(--label2-master) !important;
+}
+
+.VoiceToggleIconCtn .SVGIcon_VoiceRoom .Microphone {
+    fill: var(--label2-master) !important;
+}
+
+.VoiceToggle:not(.Disabled):focus .SVGIcon_VoiceRoom .Microphone,
+.VoiceToggle:not(.Disabled):hover .SVGIcon_VoiceRoom .Microphone,
+.VoiceToggle:not(.Disabled):focus .SVGIcon_VoiceRoom .AudioLines,
+.VoiceToggle:not(.Disabled):hover .SVGIcon_VoiceRoom .AudioLines {
+    fill: var(--Maize) !important;
+}
+
+.RVIs84dAE6wHcjH9tkinc {
+    background: none !important;
+    border: none !important;
+}
+
+.jaQN2IyN4P8LZXJ6P11qy .SVGIcon_Submit path {
+    fill: var(--label2-master) !important;
+}
+
+.RVIs84dAE6wHcjH9tkinc .SVGIcon_Submit path {
+    fill: var(--Text-master);
+}
+
+._2WfNoLBdfKwyutA6ho4aSH {
+    background-color: transparent;
+}
+
+.Aupswi7-c-w3XwNO5cp2i .SVGIcon_Emoticon line,
+.Aupswi7-c-w3XwNO5cp2i .SVGIcon_Emoticon circle,
+.Aupswi7-c-w3XwNO5cp2i .SVGIcon_Emoticon path,
+._3zOBeq5W4cNK3lRz_7aroW .SVGIcon_Paperclip path {
+    stroke: var(--label2-master);
+}
+
+.friendlist.compactView::before {
+    background: var(--DarkGreenBG);
+    color: var(--OffWhite);
+}
+
+:root {
+    --dialogbg-master: #3e4637;
+    --darkclientbg-master: #282e22;
+    --backgroundstartsubtle-master: #3e4637;
+    --buttonface-master: #4c5844;
+    --buttonface2-master: #5a6a50;
+    --buttonfaceactive-master: #5a6a50;
+    --label-master: #d8ded3;
+    --label2-master: #a0aa95;
+    --Text-master: #d8ded3;
+    --Texthover-master: #c4b550;
+    --almostwhite-master: #d8ded3;
+    --almostBlack-master: #282e22;
+    --buttonborder-master: #808080;
+    --buttonbordersubtle-master: #282e22;
+    --buttonborderfocus-master: #c4b550;
+    --buttonborderdisabled-master: #282e22;
+    --GameDetailsGreen-master: #7ea64b;
+    --GameDetailsBlue-master: #7ea64b;
+    --FriendsInGameColor-master: #c4b550;
+    --FriendsOnlineColor-master: #d8ded3;
+    --Friendsdullgreen-master: #758666;
+    --PropertySheetBG-master: #3e4637;
+    --stblue-master: #7ea64b;
+    --Highlight5-master: #c4b550;
+    --contextmenubg: #3e4637;
+    --contextmenu1: #5a6a50;
+    --contextmenu2: #3e4637;
+    --contextmenuborder: #808080;
+    --scrollradius: 0px;
+    --buttonradius: 0px;
+    --friendsinactivetab: #3e4637;
+    --friendstabgradientstretch: 100%;
+}

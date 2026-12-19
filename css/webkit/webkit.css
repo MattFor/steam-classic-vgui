@@ -1,0 +1,35 @@
+/* Not on profiles whose owner chose a background or theme: those keep their own look. */
+@scope (html:not(:has(> body.profile_page:is(.has_profile_background, .BlueRedTheme, .BurntOrangeTheme, .ColorNightmareTheme, .CosmicTheme, .DarkModeTheme, .FlatGreyTheme, .GhostTheme, .GoldBurgundyTheme, .GoldTheme, .GoldenProfileDebutTheme, .GoldenWeekProfile2021Theme, .GreenSlimeTheme, .Lunar2022Theme, .MidnightTheme, .MurugiahTheme, .MutedBlueTheme, .MutedRedTheme, .PinkTealTheme, .PurpleTheme, .Steam3000Theme, .SteamDeckTheme, .SteamGreenTheme, .SteelTheme, .Summer2021Theme, .SummerTheme, .VibrantBlueTheme, .Winter2021Theme, .WinterProfile2020Theme)))) {
+
+/* Page Background */
+body.v6, body .responsive_page_content, body.responsive_page, body.v6 .game_page_background, :scope{
+    background: var(--DarkGreenBG) !important;
+}
+
+/* "Fix" odd scrolling on store page */
+.home_page_body_ctn{
+    min-width: 100%;
+}
+
+/* Misc */
+a:hover{
+    color: var(--Maize);
+}
+
+/* Narrow layout (the overlay over a small game window): the selector that stands in for the tab row */
+.responsive_tab_control{
+    background: var(--DarkGreenBG) !important;
+    border-color: var(--BorderDark) var(--BorderBright) var(--BorderBright) var(--BorderDark) !important;
+}
+
+.responsive_tab_control select.responsive_tab_select{
+    background-color: var(--DarkGreenBG) !important;
+    border-radius: 0;
+}
+
+/* its side menu tab: the blue lines take the panel's hue */
+.responsive_local_menu_tab{
+    background-blend-mode: luminosity;
+}
+
+}

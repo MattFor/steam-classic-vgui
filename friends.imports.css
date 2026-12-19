@@ -1,0 +1,8 @@
+@import url(css/classic-fallback-friends.css);
+@import url(css/universal.css);
+
+@import url(css/friends/friends.css);
+@import url(css/friends/chat.css);
+
+@import url(css/vgui-common.css);
+@import url(css/vgui-friends.css);

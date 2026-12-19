@@ -1,0 +1,878 @@
+/* Library and client windows. Loaded last. */
+
+/* Library sidebar: collection headers */
+.SectionHeaderContent {
+    align-items: baseline;
+    color: var(--Maize) !important;
+}
+.SectionName {
+    font-size: 12px !important;
+    line-height: 16px !important;
+    height: 16px !important;
+    letter-spacing: 0.5px !important;
+}
+.SectionCount {
+    color: var(--Maize) !important;
+    opacity: 0.8;
+    font-size: 11px !important;
+}
+
+/* Dropdown arrows */
+.DialogDropDown .DialogDropDown_Arrow.DialogDropDown_Arrow {
+    display: block !important;
+    align-self: stretch;
+    width: 15px !important;
+    height: auto !important;
+    padding: 0 !important;
+    background: url('../images/dropdown.png') center / 9px 6px no-repeat !important;
+}
+.DialogDropDown:hover .DialogDropDown_Arrow.DialogDropDown_Arrow {
+    background-image: url('../images/dropdown_hover.png') !important;
+}
+.DialogDropDown_Arrow svg {
+    display: none !important;
+}
+svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu > * {
+    display: none;
+}
+svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu {
+    fill: transparent !important;
+    stroke: none !important;
+    background: url('../images/dropdown.png') center / 9px 6px no-repeat !important;
+}
+:hover > svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu,
+:hover > * > svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu {
+    background-image: url('../images/dropdown_hover.png') !important;
+}
+
+/* Library filter toggles */
+.CheckboxWithImage {
+    border: 1px solid transparent;
+}
+.CheckboxWithImage svg,
+.CheckboxWithImage svg * {
+    fill: var(--DimListText) !important;
+    stroke: var(--DimListText) !important;
+    background: none !important;
+}
+.CheckboxWithImage svg circle,
+.CheckboxWithImage svg polyline,
+.CheckboxWithImage svg line {
+    fill: none !important;
+}
+.CheckboxWithImage:hover svg,
+.CheckboxWithImage:hover svg * {
+    fill: var(--OffWhite) !important;
+    stroke: var(--OffWhite) !important;
+}
+.CheckboxWithImage._1QFFkxM5hw-43miIiylbwq {
+    border: var(--Inset);
+    background: var(--DarkGreenBG) !important;
+}
+.CheckboxWithImage._1QFFkxM5hw-43miIiylbwq svg,
+.CheckboxWithImage._1QFFkxM5hw-43miIiylbwq svg * {
+    fill: var(--Maize) !important;
+    stroke: var(--Maize) !important;
+}
+.CheckboxWithImage._1QFFkxM5hw-43miIiylbwq svg circle,
+.CheckboxWithImage._1QFFkxM5hw-43miIiylbwq svg polyline,
+.CheckboxWithImage:hover svg circle,
+.CheckboxWithImage:hover svg polyline {
+    fill: none !important;
+}
+
+/* Game page hero: Steam draws it in 3D behind these layers, so keep them clear */
+.AppDetailsMain ._2l416KfEtI4CL0mCUEmOBw.ScrollContainer,
+.AppDetailsMain .TopCapsule {
+    background: transparent !important;
+}
+
+/* No glow, no rounding */
+.MenuButton,
+.MenuButton:hover,
+.ViewName,
+.CollectionLabel,
+.CollectionLabel *,
+.CollectionLabelCount {
+    text-shadow: none !important;
+}
+.Showcase,
+.DialogDropDown_CurrentDisplay,
+.AccountMenu,
+.LocalContentContainer,
+.AdvancedSearchContainer,
+.AppDetailsSectionContainer,
+.GameIconAndName,
+.Portrait,
+.ZoomInButton,
+.PostButton,
+.EmoticonButton,
+.Alert,
+.AlertButton,
+.SectionList,
+.TextToolTip,
+.SVGIcon_DynamicCollection,
+._2Szzh5sKyGgnLUR870zbDE.Button {
+    border-radius: 0 !important;
+}
+
+/* Maize hover, as in menus */
+.MenuButton:hover,
+.SteamButton:hover,
+.MenuWrapper:hover .SteamButton,
+._2-O4ZG0KrnSrzISHBKctFQ:hover,
+._2-O4ZG0KrnSrzISHBKctFQ:hover span,
+.ViewName:hover,
+._2PF_m-I5yte3WnQhpcz8RC:hover .ViewName {
+    color: var(--Maize) !important;
+}
+.ViewName,
+._3O48LaKWcabKx07xdrt1TH.Label {
+    color: var(--OffWhite) !important;
+}
+.WalletBalance {
+    color: var(--Label) !important;
+}
+
+/* Text Steam leaves white or grey */
+.AddedDate,
+.Date,
+.PartnerEventTextOnly_Title,
+.EventTimeSpan span,
+._2j8Xh4pPOOgF4MF6FVUI28.Name {
+    color: var(--Label) !important;
+}
+._2hfibYuzyMOQ0sj2egsHh0.Name,
+._1VoVzLPXjhlaguJLgO8htG.Label,
+.LegendText,
+.Value._3WavcSX0NkHlBh5fICWKyB {
+    color: var(--OffWhite) !important;
+}
+.AddShowcase,
+.AddShowcase * {
+    color: var(--Label) !important;
+}
+
+/* Update banner */
+.Alert,
+.Alert._2T8739wyg0K9mokTXWytuZ {
+    background: var(--GreenBG) !important;
+    border: var(--Outset) !important;
+    color: var(--OffWhite) !important;
+}
+.Alert .PrimaryMessage {
+    color: var(--Maize) !important;
+}
+.Alert .SecondaryMessage,
+.Alert .PatchNotesLink {
+    color: var(--OffWhite) !important;
+}
+.AlertButton {
+    background: var(--LightGreenBG) !important;
+    border: var(--Outset) !important;
+    color: var(--OffWhite) !important;
+}
+.AlertButton:hover {
+    color: var(--Maize) !important;
+}
+.AlertButton:active {
+    border: var(--Inset) !important;
+}
+
+/* Scroll-to-top button */
+.ScrollToTop,
+.ScrollToTop > div {
+    background: var(--GreenBG) !important;
+    border: var(--Outset) !important;
+    color: var(--OffWhite) !important;
+}
+.ScrollToTop svg * {
+    stroke: var(--OffWhite) !important;
+}
+
+/* Tooltips */
+.TextToolTip {
+    background: var(--LightGreenBG) !important;
+    border: 1px solid var(--BorderDark) !important;
+    box-shadow: none !important;
+    color: var(--OffWhite) !important;
+    text-shadow: none !important;
+}
+
+/* Collections page tiles */
+.CollectionBG {
+    display: none !important;
+}
+.CollectionImage .CapsuleImage {
+    border-color: var(--BorderDark) !important;
+}
+.CollectionImage .AppGrid {
+    filter: grayscale(0.55) sepia(0.35) brightness(0.55) !important;
+}
+.CollectionImage {
+    border: var(--Outset);
+    background: var(--GreenBG) !important;
+}
+.CollectionImage:hover {
+    border-color: var(--Maize);
+}
+.CollectionImage:hover .AppGrid {
+    filter: grayscale(0.3) sepia(0.25) brightness(0.7) !important;
+}
+.CollectionLabel,
+.CollectionLabel > div {
+    color: var(--OffWhite) !important;
+}
+.CollectionLabelCount {
+    color: var(--Maize) !important;
+}
+.MoreInfoIcon {
+    background: var(--DarkGreenBG) !important;
+    border: var(--Inset);
+}
+
+/* Downloads */
+.ActiveItemRightColumn,
+.Section.Empty,
+._3Mbhnlk1Go2j8yCdjthzc7.Section {
+    background-image: none !important;
+    background-color: var(--DarkGreenBG) !important;
+}
+.ActiveItemRightColumn {
+    border-left: var(--Inset);
+}
+.LegendBox svg,
+.DownloadGraph svg {
+    filter: hue-rotate(-150deg) saturate(0.55) brightness(0.95);
+}
+
+/* Settings window */
+.PageListItem_Title {
+    color: var(--OffWhite) !important;
+}
+.PagedSettingsDialog_PageListItem:hover .PageListItem_Title {
+    color: var(--Maize) !important;
+}
+.PagedSettingsDialog_PageListItem.Active {
+    background: var(--LightGreenBG) !important;
+    border: var(--Outset);
+    border-radius: 0 !important;
+}
+.PagedSettingsDialog_PageListItem.Active .PageListItem_Title {
+    color: var(--Maize) !important;
+}
+.PagedSettingsDialog_PageListItem svg,
+.PagedSettingsDialog_PageListItem svg * {
+    fill: var(--Label) !important;
+}
+.PagedSettingsDialog_PageListItem.Active svg,
+.PagedSettingsDialog_PageListItem.Active svg * {
+    fill: var(--Maize) !important;
+}
+.Field._16vVnDqpbNs-zIH-EdV6Vz {
+    background: var(--DarkGreenBG) !important;
+    border: var(--Inset);
+    border-radius: 0 !important;
+}
+.EntryLabel {
+    color: var(--OffWhite) !important;
+}
+.Details {
+    color: var(--Label) !important;
+}
+._35ztZulp_gETT1gOElpfvK.Highlight,
+._3wadwgMy2-9k8uOKh3iSdT.Label {
+    color: var(--Maize) !important;
+}
+
+/* Toggle switches become the theme's checkboxes */
+.Toggle._9Ql-oVe_j8E-vsDdyVdWo {
+    width: 21px !important;
+    min-width: 21px !important;
+    height: 21px !important;
+    border: none !important;
+    border-radius: 0 !important;
+    background: url('../images/checkbox.png') center / 21px 21px no-repeat !important;
+}
+.Toggle.On._9Ql-oVe_j8E-vsDdyVdWo {
+    background-image: url('../images/checkbox_checked.png') !important;
+}
+.Toggle._9Ql-oVe_j8E-vsDdyVdWo .ToggleRail,
+.Toggle._9Ql-oVe_j8E-vsDdyVdWo .ToggleSwitch {
+    display: none !important;
+}
+.FieldLabel,
+.SettingsDialogSubHeader,
+.SettingsDialogBodyText,
+.DescriptionText,
+.LabelText,
+.DescriptionValueText,
+.Tagline,
+.ConfigureMic,
+.AppName,
+.AppSize,
+.DriveName,
+.DriveSize,
+.FamilyName,
+.RoleName {
+    color: var(--OffWhite) !important;
+}
+.SettingsDialogDescriptionText,
+.LastGamePlayed,
+.AppHeaderValue,
+.Slug,
+.playerNickname,
+._3ydcnZaaRQByQKKRWlgbe2.Title,
+.FieldLabel[class*='Disabled'],
+.Field.Disabled .FieldLabel {
+    color: var(--Label) !important;
+}
+.SettingsDialogSubHeader {
+    border-bottom: 1px solid var(--BorderDark);
+}
+.RadioButton {
+    color: var(--Label) !important;
+    text-shadow: none !important;
+}
+.RadioButton:hover,
+.RadioButton._3-_jME_xsuvgT3Dvq4bw_q {
+    color: var(--Maize) !important;
+}
+.SliderHandle {
+    background: var(--LightGreenBG) !important;
+    border: var(--Outset) !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+.DriveSettingsButton {
+    background: var(--LightGreenBG) !important;
+    border: var(--Outset);
+    border-radius: 0 !important;
+}
+.DriveUsageBar,
+.DriveUsageDot {
+    filter: hue-rotate(160deg) saturate(0.5);
+}
+.Rule._2iZ4o1LliFQ93guDcyj81Q {
+    background: var(--BorderDark) !important;
+}
+.IconCircle {
+    background: var(--LightGreenBG) !important;
+}
+.Pip {
+    background: var(--DimListText) !important;
+}
+.Pip._1gKI37LOWj1Df3QSnxvKyF {
+    background: var(--Maize) !important;
+}
+.MeBadge {
+    background: var(--Maize) !important;
+    color: var(--DarkGreenBG) !important;
+}
+
+/* Game properties */
+.NameText,
+.DescText,
+.SteamInputStatus,
+.BetaName,
+.TopGapLarge {
+    color: var(--OffWhite) !important;
+}
+.DropDownLabelDescription,
+.DefaultOptionText,
+.PrivacyDLCDescription {
+    color: var(--Label) !important;
+}
+.SectionTopLine {
+    border-color: var(--BorderDark) !important;
+}
+.WorkshopItemRowsScroll {
+    border-color: var(--BorderDark) !important;
+}
+
+/* Game page odds and ends */
+.InCollection {
+    border-color: var(--BorderBright) !important;
+}
+.InCollection:hover {
+    border-color: var(--Maize) !important;
+}
+.ZoomInButton {
+    background: var(--GreenBG) !important;
+    border: var(--Outset);
+}
+.PostButton ._3jvEkfXhmZjvEbkpEv5EsH.Label {
+    color: var(--Label) !important;
+}
+.PostButton:hover ._3jvEkfXhmZjvEbkpEv5EsH.Label {
+    color: var(--Maize) !important;
+}
+:is(.Radius-sm, .Radius-md, .Radius-lg, .Radius-full) {
+    border-radius: 0 !important;
+}
+.ProgressBar ._2YzOLNBx6TonKU0Zmp20l4.Box {
+    background: var(--Maize) !important;
+}
+.NavTimer .Message {
+    color: var(--OffWhite) !important;
+}
+.ScrollToTopButton > div,
+.ScrollToTopButton > div > div {
+    background: var(--GreenBG) !important;
+    border: var(--Outset);
+    border-radius: 0 !important;
+    color: var(--OffWhite) !important;
+}
+.AppDetailsMain {
+    border-color: var(--BorderDark) !important;
+}
+.AchievementsUnlockedAll,
+._38t1mljBjmJfqjpVzMT1CG.Highlight span {
+    color: var(--Label) !important;
+}
+
+/* Game page: play bar labels, activity feed, featured event header */
+.PlayBarLabel,
+.LikeCount,
+.DownloadDash {
+    color: var(--Label) !important;
+}
+.PartnerEventFeaturedHeader {
+    background: var(--MaizeBG) !important;
+    color: var(--OffWhite) !important;
+}
+.PostTextEntry .EmoticonButton,
+.PostTextEntry .PostButton {
+    background: var(--LightGreenBG) !important;
+    border: var(--Outset) !important;
+}
+.PostTextEntry .EmoticonButton svg * {
+    stroke: var(--OffWhite) !important;
+}
+.PostTextEntry .EmoticonButton:not(.disabled):hover svg * {
+    stroke: var(--Maize) !important;
+}
+
+/* Text fields */
+.DialogInput,
+.DialogTextInputBase {
+    color: var(--OffWhite) !important;
+}
+.DialogInput::placeholder,
+.DialogTextInputBase::placeholder {
+    color: var(--DimListText) !important;
+}
+
+/* Top bar hover colours */
+.AccountMenu > div {
+    color: var(--Label) !important;
+}
+.MenuWrapper:hover .AccountMenu > div {
+    color: var(--Maize) !important;
+}
+
+/* Collection drop target countdown ring */
+.NavTimer svg circle {
+    stroke: var(--Maize) !important;
+}
+.GamepadUIToggle:hover,
+.AnnouncementsButton:hover,
+.NotificationsButton:hover,
+.GamepadUIToggle:hover svg,
+.AnnouncementsButton:hover svg,
+.NotificationsButton:hover .Icon {
+    color: var(--Maize) !important;
+}
+.NotificationsButton .Icon {
+    color: inherit !important;
+}
+
+/* Console */
+.Console {
+    background: var(--DarkGreenBG) !important;
+    border: var(--Inset);
+    color: var(--OffWhite) !important;
+}
+.Console .SpewLine,
+.Console .SpewLine span {
+    color: var(--OffWhite) !important;
+}
+
+/* Library home */
+.AddShowcaseRow .AddShowcase:hover,
+.AddShowcaseRow .AddShowcase:hover * {
+    color: var(--Maize) !important;
+}
+.EventSummaryText {
+    color: var(--OffWhite) !important;
+}
+
+/* Downloads rows */
+.DownloadsPage .SectionItem:hover {
+    background: var(--LightGreenBG) !important;
+}
+.DownloadItemName .Name span {
+    color: var(--OffWhite) !important;
+}
+.SectionItem .DragHandle svg * {
+    fill: var(--DimListText) !important;
+}
+.RemoteClientManagementBackground {
+    background: var(--DarkGreenBG) !important;
+    border: var(--Inset);
+    color: var(--Label) !important;
+}
+.PatchNotes svg * {
+    fill: var(--Label) !important;
+}
+.PatchNotes:hover svg * {
+    fill: var(--Maize) !important;
+}
+.DemoBanner {
+    background: var(--FullGreen) !important;
+}
+.DemoBanner .Text {
+    color: var(--OffWhite) !important;
+}
+
+/* Sidebar: uninstalled games stay dim when selected */
+.Uninstalled.Selected .GameListEntryContainer span {
+    color: var(--Label) !important;
+}
+
+/* Soundtrack track list */
+.TrackNumber,
+.TrackLength {
+    color: var(--Label) !important;
+}
+.TrackName,
+.Disc {
+    color: var(--OffWhite) !important;
+}
+.TrackListing:hover {
+    background: var(--LightGreenBG) !important;
+}
+.TrackListing:hover .TrackName {
+    color: var(--Maize) !important;
+}
+
+/* Game pages without art or content */
+.TopCapsule .SVGTitle text {
+    fill: var(--OffWhite) !important;
+}
+.TitleSection .Title,
+.AppDetailsSectionContainer > .Body {
+    color: var(--OffWhite) !important;
+}
+.AppDetailsSectionContainer > .Body {
+    border-color: var(--BorderDark) !important;
+}
+.NoContent {
+    color: var(--Label) !important;
+}
+.PagedSettingsDialog_PageListItem:hover {
+    background: var(--LightGreenBG) !important;
+}
+
+/* Settings: hover states and slate panels */
+.Toggle:hover {
+    box-shadow: none !important;
+}
+.RadioButton:hover,
+.BasicHomeDropDownControlButton:hover,
+.BasicHomeDropDownControlButton:active,
+.AppBody.Panel:hover {
+    background: var(--LightGreenBG) !important;
+}
+.LandscapeItemBoxShine {
+    background: none !important;
+}
+.FamilyMemberRow,
+.FakeContainer {
+    background: var(--DarkGreenBG) !important;
+    border: var(--Inset);
+}
+.SinglePageIntro {
+    background: var(--GreenBG) !important;
+    border: var(--Outset);
+}
+.NotificationSectionHeader .Toggles > div,
+.AppHeader,
+.SpecialSectionText {
+    color: var(--Label) !important;
+}
+
+/* Game properties: betas table, links */
+.BetasTable {
+    border-color: var(--BorderDark) !important;
+}
+.BetaHeaderRow {
+    background: var(--GreenBG) !important;
+}
+.BetaRow {
+    background: var(--DarkGreenBG) !important;
+}
+.BetaRow:hover {
+    background: var(--LightGreenBG) !important;
+}
+.BetaRadioButton {
+    border-color: var(--Maize) !important;
+}
+.SteamInputLink:hover {
+    color: var(--Maize) !important;
+}
+.BuildInfo > div {
+    color: var(--Label) !important;
+}
+
+/* Game page: trading cards, workshop item, review prompt */
+.CardContainer {
+    background: var(--DarkGreenBG) !important;
+}
+.AppDetailsMain .Badge {
+    border-color: var(--BorderDark) !important;
+}
+.BadgeName,
+.FeaturedItemLink {
+    color: var(--OffWhite) !important;
+}
+.BadgeLevel,
+.CardsLeft,
+.FeaturedItemDesc,
+.PlayedForTime,
+.MoreInfoIconQuestionMark {
+    color: var(--Label) !important;
+}
+.FeaturedItemHeader,
+.FeaturedItemLink:hover {
+    color: var(--Maize) !important;
+}
+
+/* Game page: friends' screenshots, reviews and comments in the activity feed */
+.CaptionQuote,
+.CaptionQuoteContainer {
+    color: var(--Maize) !important;
+}
+.ScreenshotCaption {
+    background: var(--DarkGreenBG) !important;
+}
+.AppDetailsMain .TimeStamp,
+.CommentsLabel {
+    color: var(--Label) !important;
+}
+.CommentCount,
+.ReviewTextContainer {
+    color: var(--OffWhite) !important;
+}
+.CommentRating {
+    color: var(--OffWhite) !important;
+}
+.CommentRatingButton:hover .CommentRating {
+    color: var(--Maize) !important;
+}
+
+/* Add a non-Steam game, game servers, system information */
+.ExePath {
+    color: var(--OffWhite) !important;
+}
+.ServerListHeaderSort:hover,
+.SelectColumnsButton:hover,
+.Header .ExePath:hover {
+    color: var(--Maize) !important;
+}
+.ServerListHeaderCell:hover svg path {
+    fill: var(--Maize) !important;
+}
+.HardwareSurveySections {
+    border-color: var(--BorderDark) !important;
+}
+.HardwareSurveySections div {
+    color: var(--Label) !important;
+}
+.HardwareSurveySections h3 {
+    color: var(--OffWhite) !important;
+}
+.AppDetailsMain .Link:focus-within {
+    background: var(--LightGreenBG) !important;
+    color: var(--Maize) !important;
+}
+
+/* Address bar hover and the "Copied!" badge */
+.URLBar .URLBarText,
+.URLBar .URLBarText:hover {
+    background: transparent !important;
+    border-radius: 0 !important;
+}
+.FloatingConfirmation {
+    background: var(--MaizeBG) !important;
+    border: 1px solid var(--BorderDark);
+    border-radius: 0 !important;
+    color: var(--OffWhite) !important;
+}
+
+/* In-game overlay */
+.CurrentTime,
+.GameOverview .OverviewTitle,
+.GameOverviewSectionTitle > div,
+.ToolbarToolTip,
+.GuideTitle {
+    color: var(--OffWhite) !important;
+}
+.CurrentDate,
+.PlaytimeCurrentSession,
+.KBShortcut {
+    color: var(--Label) !important;
+}
+.GameOverviewSectionTitle svg * {
+    fill: var(--Label) !important;
+}
+.GuideListItem:hover {
+    background: var(--LightGreenBG) !important;
+}
+.GuideListItem:hover .GuideTitle {
+    color: var(--Maize) !important;
+}
+.OverlayPopup .URL {
+    color: var(--Label) !important;
+}
+.BrowserViewHost {
+    background: var(--DarkGreenBG) !important;
+}
+/* Set by libraryroot.custom.js for pages outside Steam */
+:root.vgui-foreign-page .BrowserViewHost {
+    background: #fff !important;
+}
+.TabTitle {
+    color: var(--OffWhite) !important;
+}
+.HidePageListButton {
+    background: var(--LightGreenBG) !important;
+}
+.DesktopBottomGlass {
+    background: linear-gradient(transparent, var(--GreenBG) 40%) !important;
+}
+.TopListButtonGroup .ButtonBox {
+    color: var(--OffWhite) !important;
+}
+.TopListButtonGroup .ButtonBox:hover {
+    background: var(--LightGreenBG) !important;
+    color: var(--Maize) !important;
+}
+.ServerRow:hover {
+    background: var(--LightGreenBG) !important;
+}
+.KBShortcut ~ .GameName,
+.GameName:has(+ .KBShortcut) {
+    color: var(--OffWhite) !important;
+}
+
+/* Achievements page, in the library and in the overlay */
+.AchievementsPage .SummaryHeading,
+.AchievementsPage .FriendCompareBox {
+    background: var(--DarkGreenBG) !important;
+    box-shadow:
+        inset 1px 1px 0 var(--BorderDark),
+        inset -1px -1px 0 var(--BorderBright) !important;
+}
+.RecommendGame {
+    color: var(--OffWhite) !important;
+}
+.EndText {
+    color: var(--Label) !important;
+}
+
+/* Settings and Properties titles; Settings gets the Steam logo */
+.PagedSettingsDialog_Title {
+    color: var(--OffWhite) !important;
+}
+.SettingsModal .PagedSettingsDialog_Title {
+    padding-left: 16px !important;
+    font-size: 15px !important;
+    white-space: nowrap;
+}
+.SettingsModal .PagedSettingsDialog_Title::before {
+    content: '';
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+    vertical-align: -5px;
+    background: url('../images/steam_logo.svg') center / contain no-repeat;
+}
+
+/* Home bar logo, clipped to the bar */
+.HomeBox .Bar {
+    overflow: hidden !important;
+}
+
+/* Play icon on wide capsules */
+.LibraryItemActionButton.Play svg {
+    fill: var(--OffWhite) !important;
+}
+.LibraryItemActionButton.Play:hover svg {
+    fill: var(--Maize) !important;
+}
+
+/* In-window dialogs. classic-fallback-library.css clears this background. */
+.FullModalOverlay .ModalPosition .DialogContent {
+    background: var(--GreenBG) !important;
+    border: 1px solid !important;
+    border-color: var(--BorderBright) var(--BorderDark) var(--BorderDark) var(--BorderBright) !important;
+    box-shadow: 0 0 0 1px var(--BorderDark) !important;
+}
+.FullModalOverlay .ModalOverlayBackground {
+    background: rgba(20, 24, 17, 0.55) !important;
+}
+/* The <dialog> host is a 6px box with a border: hide it, keep its children */
+dialog.ModalDialog {
+    background: transparent !important;
+    border: 0 !important;
+}
+.ModalPosition .DialogTitle {
+    color: var(--OffWhite) !important;
+}
+.ModalPosition .DialogBody,
+.ModalPosition .CompatibilityDetailRatingSummary,
+.ModalPosition .DialogBody b,
+.ModalPosition .DialogBody span:not([class]) {
+    color: var(--OffWhite) !important;
+}
+.ModalPosition .Unsupported,
+.ModalPosition .Unknown {
+    color: var(--Label) !important;
+}
+
+/* Sidebar view dropdown and search: sunken fields */
+.LeftListSizableContainer .MenuHeader,
+.LeftListSizableContainer .SearchInput {
+    border: var(--Inset) !important;
+    border-radius: 0 !important;
+}
+.PostTextEntry .PostTextEntryArea {
+    border: var(--Inset) !important;
+    border-radius: 0 !important;
+}
+
+/* Settings > Voice: mic level track */
+.Qeg4qAFIMLaYd3mHOBndS {
+    background: var(--DarkGreenBG) !important;
+    box-shadow:
+        inset 1px 1px 0 var(--BorderDark),
+        inset -1px -1px 0 var(--BorderBright);
+}
+
+/* Overlay classes missing from Millennium's table: clock date, session time, Game Overview title */
+.mcf8X3mriMI-,
+.Or3T-oV-fWY- {
+    color: var(--Label) !important;
+}
+.NNz4ERMAOQY- {
+    color: var(--OffWhite) !important;
+}
+
+/* Pinned overlay window over the game: Steam clears the panel, so keep it clear */
+.a924d-UhvAk-.rfZwTCnSRyg- {
+    background: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+}

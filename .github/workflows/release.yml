@@ -1,0 +1,45 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    uses: ./.github/workflows/ci.yml
+
+  release:
+    name: GitHub release
+    needs: ci
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Check the tag against skin.json
+        run: |
+          v=$(jq -r .version skin.json)
+          [ "v$v" = "$GITHUB_REF_NAME" ] || { echo "::error file=skin.json::skin.json says $v, tag is $GITHUB_REF_NAME"; exit 1; }
+
+      - name: Release notes from the changelog
+        run: |
+          awk -v v="## [${GITHUB_REF_NAME#v}]" 'index($0, v) == 1 {p = 1; next} /^## \[/ {p = 0} p' CHANGELOG.md > notes.md
+          grep -q '[^[:space:]]' notes.md || { echo "::error file=CHANGELOG.md::nothing under ## [${GITHUB_REF_NAME#v}]"; exit 1; }
+
+      - name: Theme archive
+        run: |
+          d=steam-classic-vgui
+          mkdir -p "dist/$d"
+          cp -R skin.json libraryroot.custom.css libraryroot.custom.js friends.custom.css webkit.css LICENSE css images "dist/$d/"
+          (cd dist && zip -qr "$d-${GITHUB_REF_NAME#v}.zip" "$d")
+
+      - uses: softprops/action-gh-release@v3
+        with:
+          body_path: notes.md
+          files: dist/*.zip
+          prerelease: ${{ contains(github.ref_name, '-') }}

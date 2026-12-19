@@ -1,0 +1,13 @@
+* text=auto eol=lf
+
+*.png binary
+
+# Encrypted with git-crypt, and left out of source archives
+private/** filter=git-crypt diff=git-crypt
+/private export-ignore
+
+# Built by tools/bundle.py and tools/recolor.py
+libraryroot.custom.css linguist-generated=true
+friends.custom.css linguist-generated=true
+webkit.css linguist-generated=true
+css/webkit/recolor.css linguist-generated=true

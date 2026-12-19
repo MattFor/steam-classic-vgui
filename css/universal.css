@@ -1,0 +1,58 @@
+:root {
+    /* Copied and pasted from the orignal OGSteam <3 */
+    --LightGreenBG: #5a6a50 !important;
+    --GreenBG: #4c5844 !important;
+    --DarkGreenBG: #3e4637 !important;
+    --BorderBright: #808080 !important;
+    --BorderDark: #282e22 !important;
+    --OffWhite: #d8ded3 !important;
+    --Maize: #c4b550 !important;
+    --MaizeBG: #91863c !important;
+    --Label: #a0aa95 !important;
+    --DimListText: #758666 !important;
+    --DisabledText1: #75806f !important;
+    --FullGreen: #7ea64b !important;
+
+    --Inset: 1px inset var(--BorderBright);
+    --Outset: 1px outset var(--BorderBright);
+    --MaizeFilter: brightness(0) saturate(100%) invert(75%) sepia(22%) saturate(895%) hue-rotate(15deg) brightness(90%)
+        contrast(95%);
+    --OffWhiteFilter: brightness(0) saturate(100%) invert(93%) sepia(10%) saturate(157%) hue-rotate(50deg)
+        brightness(95%) contrast(91%);
+    --DisabledText1Filter: brightness(0) saturate(100%) invert(52%) sepia(22%) saturate(374%) hue-rotate(49deg)
+        brightness(93%) contrast(91%);
+}
+
+/* Steam's colour scales: grey to olive, blue to maize. Step 8 is a fill under light text; 10 and up are text. */
+:root {
+    --color-greyneutral-1: var(--BorderDark) !important;
+    --color-greyneutral-2: var(--DarkGreenBG) !important;
+    --color-greyneutral-3: var(--DarkGreenBG) !important;
+    --color-greyneutral-4: #454f3d !important;
+    --color-greyneutral-5: var(--GreenBG) !important;
+    --color-greyneutral-6: var(--GreenBG) !important;
+    --color-greyneutral-7: #536149 !important;
+    --color-greyneutral-8: var(--LightGreenBG) !important;
+    --color-greyneutral-9: #667759 !important;
+    --color-greyneutral-10: var(--DimListText) !important;
+    --color-greyneutral-11: var(--Label) !important;
+    --color-greyneutral-12: var(--OffWhite) !important;
+    --color-blue-1: var(--DarkGreenBG) !important;
+    --color-blue-2: #454f3d !important;
+    --color-blue-3: #454f3d !important;
+    --color-blue-4: #4c4a2a !important;
+    --color-blue-5: #5d5930 !important;
+    --color-blue-6: #6e6934 !important;
+    --color-blue-7: #807837 !important;
+    --color-blue-8: var(--MaizeBG) !important;
+    --color-blue-9: #a89c46 !important;
+    --color-blue-10: var(--Maize) !important;
+    --color-blue-11: #d0c268 !important;
+    --color-blue-12: #ece5b4 !important;
+    --color-text-light-title: var(--OffWhite) !important;
+    --color-text-light-subtitle: var(--OffWhite) !important;
+    --color-text-light-body: var(--Label) !important;
+    --color-text-light-description: var(--Label) !important;
+    --color-text-light-note: var(--DimListText) !important;
+    --color-accent-contrast: var(--OffWhite) !important;
+}

@@ -1,0 +1,696 @@
+/* Store and community pages. Loaded last. Off on profiles with their own background or theme.
+   The store header uses build-hashed class names: update them when Valve rebuilds the store. */
+@scope (html:not(:has(> body.profile_page:is(.has_profile_background, .BlueRedTheme, .BurntOrangeTheme, .ColorNightmareTheme, .CosmicTheme, .DarkModeTheme, .FlatGreyTheme, .GhostTheme, .GoldBurgundyTheme, .GoldTheme, .GoldenProfileDebutTheme, .GoldenWeekProfile2021Theme, .GreenSlimeTheme, .Lunar2022Theme, .MidnightTheme, .MurugiahTheme, .MutedBlueTheme, .MutedRedTheme, .PinkTealTheme, .PurpleTheme, .Steam3000Theme, .SteamDeckTheme, .SteamGreenTheme, .SteelTheme, .Summer2021Theme, .SummerTheme, .VibrantBlueTheme, .Winter2021Theme, .WinterProfile2020Theme)))) {
+    body,
+    body * {
+        text-shadow: none !important;
+    }
+
+    /* Store header and search */
+    .XLbP8xOkCYw-,
+    .uKlZfaGB3Rs-,
+    #store_nav_area .store_nav_bg {
+        background: var(--GreenBG) !important;
+        border-bottom: var(--Outset);
+        box-shadow: none !important;
+    }
+    .RVEYrzm4mGo-,
+    ._2U8ldyeSqVI- {
+        color: var(--OffWhite) !important;
+    }
+    ._2U8ldyeSqVI-:hover .RVEYrzm4mGo- {
+        color: var(--Maize) !important;
+    }
+    .Tx-rbJxeMFs-,
+    .jagq1JLF1Dc-,
+    .rFKwchjD-WU- {
+        background: var(--DarkGreenBG) !important;
+        border-radius: 0 !important;
+        color: var(--OffWhite) !important;
+    }
+    .jagq1JLF1Dc- {
+        border: var(--Inset) !important;
+    }
+    .A42lZ-U1dhI- {
+        background: var(--LightGreenBG) !important;
+        border: var(--Outset);
+        border-radius: 0 !important;
+    }
+
+    /* Section titles and text */
+    .home_title,
+    .home_section_title,
+    .home_page_content h2,
+    .tab_content,
+    .tab_title,
+    .home_gift_card_text,
+    .recommended_by_deep_dive_title,
+    .curator_capsule_name,
+    .app_name,
+    .tab_item_title,
+    .main_reason,
+    .topseller_subtext {
+        color: var(--OffWhite) !important;
+    }
+    .tab_item_release_date,
+    .hours,
+    .num_reviews_desc,
+    .review_count,
+    .discount_original_price,
+    .main.bytags,
+    .content {
+        color: var(--Label) !important;
+    }
+    .discount_final_price {
+        color: var(--OffWhite) !important;
+    }
+    .discount_block,
+    .discount_prices {
+        background: var(--DarkGreenBG) !important;
+    }
+    a.read_more,
+    a[href*='/recommended/recommendedby/'] {
+        color: var(--OffWhite) !important;
+    }
+
+    /* Buttons: one raised olive style for every variant */
+    :is(
+        .btnv6_white_transparent,
+        .btnv6_blue_hoverfade,
+        .btn_blue_steamui,
+        .btnv6_lightblue_blue,
+        .btn_grey_steamui,
+        .btn_darkblue_white_innerfade,
+        .btn_grey_black,
+        .btnv6_grey_black,
+        .btn_grey_grey,
+        .btn_blue_white_innerfade,
+        .btnv6_blue_blue_innerfade,
+        .btn_grey_grey_outer_bevel,
+        .btn_blue,
+        .btn_grey_white_innerfade,
+        .btn_black,
+        .btn_profile_action
+    ) {
+        outline: var(--Outset) !important;
+        outline-offset: -1px !important;
+        &,
+        & > span {
+            background: var(--LightGreenBG) !important;
+            color: var(--OffWhite) !important;
+            border-radius: 0 !important;
+        }
+        &:not(.btn_disabled):hover > span {
+            color: var(--Maize) !important;
+        }
+        &:not(.btn_disabled):active {
+            outline: var(--Inset) !important;
+        }
+    }
+    .btn_disabled > span {
+        color: var(--DimListText) !important;
+    }
+    .btn_green_steamui,
+    .btnv6_green_white_innerfade,
+    .btn_green_steamui > span,
+    .btnv6_green_white_innerfade > span {
+        background: var(--FullGreen) !important;
+        color: var(--OffWhite) !important;
+        border-radius: 0 !important;
+    }
+    .btn_green_steamui,
+    .btnv6_green_white_innerfade {
+        outline: var(--Outset) !important;
+        outline-offset: -1px !important;
+    }
+    .btn_green_steamui:hover,
+    .btnv6_green_white_innerfade:hover {
+        filter: brightness(1.12);
+    }
+
+    /* Tags and tiles */
+    .app_tag,
+    .top_tag,
+    .content_hub_capsule_ctn .label {
+        background: var(--LightGreenBG) !important;
+        color: var(--OffWhite) !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+    }
+    .content_hub_capsule_ctn,
+    .content_hub_capsule_ctn .label_ctn {
+        border-radius: 0 !important;
+        filter: none !important;
+    }
+    .home_gift_card_link {
+        background: var(--LightGreenBG) !important;
+        outline: var(--Outset);
+        outline-offset: -1px;
+        border-radius: 0 !important;
+    }
+    .recently_updated_desc,
+    .WidgetHeaderCtn {
+        background: var(--GreenBG) !important;
+        color: var(--OffWhite) !important;
+    }
+
+    /* Capsule info panels, tabs and carousels */
+    .carousel_container .info,
+    .home_area_spotlight .spotlight_body,
+    .tab_item,
+    .tab_preview,
+    .store_capsule .discount_block,
+    .home_tabs_content,
+    .home_rightcol .tab_preview {
+        background: var(--GreenBG) !important;
+    }
+    .tab_item:hover,
+    .tab_item.focus {
+        background: var(--LightGreenBG) !important;
+    }
+    .carousel_thumbs > div,
+    .carousel_items .focus {
+        border-radius: 0 !important;
+    }
+    .carousel_thumbs > div,
+    .carousel_thumbs > div > div {
+        background: var(--Label) !important;
+        border-radius: 0 !important;
+    }
+    .carousel_thumbs > div.focus,
+    .carousel_thumbs > div.focus > div {
+        background: var(--Maize) !important;
+    }
+    .home_section_subtitle,
+    .see_more_text,
+    .user_reviews_summary_bar .title,
+    .user_reviews_summary_row .title {
+        color: var(--Label) !important;
+    }
+    .top_new_releases_date {
+        background: var(--GreenBG) !important;
+        color: var(--OffWhite) !important;
+    }
+
+    /* Store game page */
+    .game_page_background,
+    .game_page_background_ctn,
+    .game_background_lighten,
+    .game_background_glow {
+        background-image: none !important;
+        background-color: transparent !important;
+    }
+    .gameColor {
+        display: none !important;
+    }
+    .game_area_purchase_game,
+    .game_area_purchase_game_dropdown_subscription {
+        background: var(--GreenBG) !important;
+        outline: var(--Outset);
+        outline-offset: -1px;
+        border-radius: 0 !important;
+    }
+    .game_purchase_action_bg,
+    .game_purchase_price,
+    .game_purchase_action .price,
+    .game_area_dlc_price {
+        background: var(--DarkGreenBG) !important;
+        color: var(--OffWhite) !important;
+        border-radius: 0 !important;
+    }
+    .game_area_purchase_game h1,
+    .game_area_purchase_game .title,
+    .apphub_AppName,
+    .page_content h2,
+    .block.heading,
+    .game_area_dlc_price,
+    .steamawards_app_banner_awardstitle {
+        color: var(--OffWhite) !important;
+    }
+    .game_page_autocollapse_readmore {
+        background: var(--GreenBG) !important;
+        color: var(--Maize) !important;
+    }
+    .sysreq_tab {
+        color: var(--Label) !important;
+        background: transparent !important;
+    }
+    .sysreq_tab.active {
+        color: var(--Maize) !important;
+        background: var(--LightGreenBG) !important;
+        border: var(--Outset);
+    }
+    .game_area_sys_req strong,
+    .package_contents,
+    .award_title {
+        color: var(--Label) !important;
+    }
+    .friend_block_avatar,
+    .friend_block_avatar img {
+        background: var(--DarkGreenBG) !important;
+    }
+    .dlc_highlight_reason {
+        background: var(--MaizeBG) !important;
+        color: var(--OffWhite) !important;
+    }
+    .note {
+        border-color: var(--BorderBright) !important;
+        border-radius: 0 !important;
+    }
+    .bundle_base_discount {
+        background: var(--DarkGreenBG) !important;
+        color: var(--Label) !important;
+    }
+
+    /* Store home: blocks with stable class names */
+    :scope {
+        --front-page-panel-background: var(--GreenBG) !important;
+        --front-page-accent: var(--Maize) !important;
+    }
+    .store_main_capsule .info,
+    .home_gift_card_link:hover {
+        box-shadow: none !important;
+    }
+    .main.friend,
+    .reason .friend_name {
+        color: var(--OffWhite) !important;
+    }
+    .home_discount_games_ctn,
+    .home_deck_section.ctn_background,
+    .deep_dive_key_tags,
+    .SaleSectionForCustomCSS {
+        background: var(--GreenBG) !important;
+    }
+    .ds_options > div {
+        background-color: var(--LightGreenBG) !important;
+    }
+    .home_tab_button.active {
+        border-color: var(--Maize) !important;
+    }
+    .tab_row_item.focus,
+    .tab_row_item:hover {
+        background: var(--LightGreenBG) !important;
+    }
+    .carousel__dot rect {
+        fill: var(--Label) !important;
+    }
+    .carousel__dot--selected rect {
+        fill: var(--Maize) !important;
+    }
+    .SaleSectionHeader a {
+        color: var(--Maize) !important;
+    }
+    .SaleSectionHeader > div {
+        color: var(--Label) !important;
+    }
+    .WidgetHeaderCtn > div {
+        color: var(--OffWhite) !important;
+    }
+
+    /* Store home: search suggestions, queue, calendar, pills (build-hashed) */
+    .O2jUvAs3OiU-,
+    .q6mo6TFfdDs-,
+    .tyZYjXnErOU-,
+    .maxz19gKOQc- {
+        background: var(--GreenBG) !important;
+        outline: var(--Outset);
+        outline-offset: -1px;
+        border-radius: 0 !important;
+    }
+    .QHiQcR8jG10-,
+    ._0efmIyaYm1o-,
+    ._077DfADYleA- {
+        background: none !important;
+    }
+    .QHiQcR8jG10-:hover,
+    ._7U7Xu4nDCJA-:hover {
+        background: var(--LightGreenBG) !important;
+    }
+    .-sYwJqKAVvw-,
+    .FY3FS-llgYw-,
+    .JBijjejcvmo-,
+    ._077DfADYleA-,
+    .mxYjuHGbhZo-,
+    .txCSzBxQT1Q-,
+    .UfswBqIt4DA-,
+    .IdjQXo6E9yc- {
+        color: var(--OffWhite) !important;
+    }
+    .Cnw9IXSgr7I-,
+    .Lvs2qQJx5Ug-,
+    .sGDLZ2AYREY- {
+        color: var(--Label) !important;
+    }
+    .JhiIqI-S0Js-,
+    .A6CaMMW9gjI-,
+    ._7U7Xu4nDCJA-,
+    .znS2DqGQQHM-,
+    .rsPEubiF9HI- {
+        background: var(--LightGreenBG) !important;
+        outline: var(--Outset);
+        outline-offset: -1px;
+        border-radius: 0 !important;
+        color: var(--OffWhite) !important;
+    }
+    ._7U7Xu4nDCJA- svg path {
+        fill: var(--OffWhite) !important;
+    }
+    ._7U7Xu4nDCJA-:hover svg path {
+        fill: var(--Maize) !important;
+    }
+    .XLbP8xOkCYw- {
+        border-color: var(--BorderDark) !important;
+    }
+    .F9dQZli7jy8-,
+    .ob-nIzzquk8-.fkz-MePtKwI- {
+        background: var(--LightGreenBG) !important;
+        color: var(--OffWhite) !important;
+    }
+    .ob-nIzzquk8-.fkz-MePtKwI-:hover {
+        color: var(--Maize) !important;
+    }
+    .rFKwchjD-WU-:hover,
+    .rFKwchjD-WU-:focus {
+        border-color: var(--Maize) !important;
+    }
+
+    /* Pages whose own background comes from a variable or an inline style */
+    body,
+    .react_landing_background,
+    .SaleBackground {
+        background-color: var(--DarkGreenBG) !important;
+    }
+
+    /* Community odds and ends */
+    .tabCount {
+        color: var(--Label) !important;
+    }
+    .apphub_CardContentType {
+        background: var(--DarkGreenBG) !important;
+    }
+
+    /* Community panels Steam paints with slate images */
+    .apphub_HeaderBottomBG,
+    .apphub_HeaderTop:not(.workshop),
+    .friends_header_bg,
+    .page_header_ctn,
+    .group_content,
+    .detailBox,
+    .primary_panel,
+    .apphub_CardBG:not(.workshop),
+    .forum_topic.locked {
+        background-image: none !important;
+        background-color: var(--GreenBG) !important;
+    }
+    /* Logos and artwork stay, tinted */
+    #BG_top_workshop,
+    .apphub_HeaderTop.workshop,
+    .apphub_CardBG.workshop,
+    .apphub_CardAnnouncementBG,
+    .guideInfo {
+        background-color: var(--GreenBG) !important;
+        background-blend-mode: luminosity;
+    }
+    /* On a card: same colour, clear of its top-left edge */
+    .apphub_CardBG.workshop,
+    .apphub_CardAnnouncementBG {
+        background-color: var(--DarkGreenBG) !important;
+        margin: 1px 0 0 1px;
+    }
+    .apphub_CardContentNewsFade {
+        background-image: none !important;
+    }
+    .searchApps,
+    .friends_search_text_box,
+    .groups_search_text_box,
+    .itemHolder .item {
+        background-image: none !important;
+        background-color: var(--DarkGreenBG) !important;
+        outline: var(--Inset);
+        outline-offset: -1px;
+    }
+    /* Inventory grid: five holders fill a row, so the edge adds no width */
+    .itemHolder {
+        background-image: none !important;
+        background-color: var(--DarkGreenBG) !important;
+        box-shadow: var(--BevelIn);
+    }
+    .rightbox_list_selection_background,
+    .joinchat_bg {
+        background-image: none !important;
+        background-color: var(--LightGreenBG) !important;
+        outline: var(--Outset);
+        outline-offset: -1px;
+    }
+    .grouppage_logo,
+    .workshopItemPreviewArea.accent {
+        background-image: none !important;
+    }
+    .profile_page {
+        background-image: none !important;
+        background-color: var(--DarkGreenBG) !important;
+    }
+    .apphub_BackToTopButton {
+        background-image: none !important;
+        background-color: var(--LightGreenBG) !important;
+    }
+    .group_content_rule {
+        background-image: none !important;
+        background-color: var(--BorderDark) !important;
+        height: 1px !important;
+    }
+    .badge_detail_tasks,
+    .profile_small_header_bg {
+        background-image: none !important;
+        background-color: var(--GreenBG) !important;
+    }
+    .right_controls_large_block_active_bg {
+        background-image: none !important;
+        background-color: var(--LightGreenBG) !important;
+    }
+    .recharts-area-curve {
+        stroke: var(--Maize) !important;
+    }
+    .recharts-dot {
+        fill: var(--Maize) !important;
+    }
+    .joinchat_label {
+        color: var(--Label) !important;
+    }
+    .rightbox,
+    .yLiBlmqdKqY-,
+    .MPozSm4qVFY- {
+        background: var(--DarkGreenBG) !important;
+        outline: var(--Inset);
+        outline-offset: -1px;
+    }
+
+    /* Edges: a bevel as a shadow, or as an outline 1px inside where child content covers a shadow.
+       A border would resize the box and wrap rows of fixed-width boxes. */
+    :scope {
+        --BevelOut: inset 1px 1px 0 var(--BorderBright), inset -1px -1px 0 var(--BorderDark);
+        --BevelIn: inset 1px 1px 0 var(--BorderDark), inset -1px -1px 0 var(--BorderBright);
+    }
+    .forum_topic,
+    .forum_op,
+    .commentthread_comment,
+    .apphub_HomeHeaderContent,
+    .apphub_Card,
+    .group_content,
+    .detailBox,
+    .rightDetailsBlock,
+    .review_box,
+    .blotter_block,
+    .badge_row_inner,
+    .friend_block_v2,
+    .profile_customization {
+        box-shadow: var(--BevelOut) !important;
+    }
+
+    /* More panels with no edge. An outline, so a header image or child fill cannot cover it */
+    .profile_small_header_bg,
+    .friends_header_bg,
+    .profile_friends.title_bar,
+    .home_tabs_content,
+    .primary_panel,
+    .deep_dive_key_tags,
+    .account_header_line {
+        outline: var(--Outset) !important;
+        outline-offset: -1px !important;
+    }
+    .game_purchase_action_bg {
+        outline: var(--Inset) !important;
+        outline-offset: -1px !important;
+    }
+    /* The same on the store's newer pages. These names change when Valve rebuilds the store */
+    ._5uN-ZG0AdmQ-.hBOvJNgGqZc-,
+    .-Zy1ltcQDkE-.ITm551-Itv0-,
+    .yY5kIMMmcbU-,
+    .Auch081N4Vk-,
+    .PwGZnF9BFA8-._0Yp9qPJ4rvQ-,
+    .inqz7Zdx9Xg-.ob-nIzzquk8-,
+    .ContentHubTitleCtn {
+        outline: var(--Outset) !important;
+        outline-offset: -1px !important;
+    }
+    .ContentHubTitleCtn {
+        background: var(--GreenBG) !important;
+    }
+
+    /* Store game page: section title underline */
+    body.app h2 {
+        background-image: linear-gradient(var(--BorderDark), var(--BorderDark)) !important;
+        background-size: 100% 1px !important;
+        background-position: bottom !important;
+        background-repeat: no-repeat !important;
+    }
+    .SaleSectionHeader {
+        color: var(--OffWhite) !important;
+    }
+
+    /* Discussions */
+    .forum_topic {
+        background: var(--GreenBG) !important;
+        margin-bottom: 4px !important;
+    }
+    .forum_topic:hover {
+        background: var(--LightGreenBG) !important;
+    }
+    .forum_op {
+        background: var(--GreenBG) !important;
+    }
+    .rightbox {
+        margin-bottom: 12px !important;
+    }
+    .apphub_HeaderTop {
+        padding-left: 14px !important;
+        padding-right: 14px !important;
+        box-sizing: border-box;
+    }
+    .group_content {
+        padding: 10px 14px 0 14px !important;
+    }
+    /* The member grid is edge to edge: padding would push an avatar to the next row */
+    .group_content > .membergrid {
+        margin: 0 -11px 0 -12px;
+    }
+    .apphub_HubDivider {
+        background: var(--BorderDark) !important;
+        height: 1px !important;
+    }
+    .rightbox_list_selection_background {
+        left: -14px !important;
+        right: -14px !important;
+        width: auto !important;
+    }
+
+    /* Search boxes with a blue image button */
+    .discussionSearchTextContainer,
+    .searchTextContainer {
+        background: none !important;
+        border: none !important;
+    }
+    .discussionSearchTextContainer::before,
+    .searchTextContainer::before {
+        display: none !important;
+    }
+    .discussionSearchText,
+    .searchText {
+        background: var(--DarkGreenBG) !important;
+        outline: var(--Inset) !important;
+        outline-offset: -1px !important;
+        color: var(--OffWhite) !important;
+    }
+    img[src*='searchbox_workshop_submit'] {
+        content: url('../images/search_input.png');
+        object-fit: none;
+        height: 22px !important;
+        margin-top: -1px;
+        background: var(--LightGreenBG);
+        box-shadow: var(--BevelOut);
+    }
+    img[src*='searchbox_workshop_submit']:hover {
+        background: var(--GreenBG);
+    }
+    .appHubSearchContainer {
+        background: none !important;
+        border: none !important;
+        padding: 0 !important;
+    }
+    .appHubSearchTextInput {
+        background: var(--DarkGreenBG) !important;
+        border: var(--Inset) !important;
+        box-sizing: border-box;
+        width: 200px !important;
+        height: 26px !important;
+        padding: 2px 6px !important;
+        color: var(--OffWhite) !important;
+        vertical-align: top;
+    }
+    .appHubSearchContainer img[src*='searchbox_workshop_submit'] {
+        width: 26px !important;
+        height: 26px !important;
+        margin: 0 0 0 4px !important;
+        vertical-align: top;
+    }
+
+    /* Checkout: step tabs */
+    .cart_tab_on {
+        background: var(--LightGreenBG) !important;
+        color: var(--Maize) !important;
+        box-shadow: var(--BevelOut);
+    }
+    .cart_tab_off {
+        color: var(--Label) !important;
+    }
+    .checkout_steam_rewards_banner {
+        background-image: none !important;
+        background-color: var(--GreenBG) !important;
+        box-shadow: var(--BevelOut);
+    }
+    .checkout_content input[type='text'],
+    .checkout_content input[type='password'],
+    .checkout_content input[type='tel'] {
+        background: var(--DarkGreenBG) !important;
+        border: var(--Inset) !important;
+        border-radius: 0 !important;
+        color: var(--OffWhite) !important;
+    }
+    .cart_tab_left_on,
+    .cart_tab_right_on,
+    .cart_tab_left_off,
+    .cart_tab_right_off {
+        background-image: none !important;
+    }
+
+    /* Page header in the overlay browser */
+    .header_installsteam_btn_content {
+        background-image: none !important;
+        background-color: var(--LightGreenBG) !important;
+    }
+
+    /* Price bar under capsules: pure black, which recolor.py leaves alone */
+    .CapsuleBottomBar,
+    .StoreSalePriceWidgetContainer {
+        background-color: var(--BorderDark) !important;
+    }
+    /* Compact footer (community hubs): pin it to the window bottom and align its lines */
+    div#footer.compact {
+        position: fixed !important;
+        left: 0 !important;
+        bottom: 0 !important;
+        padding: 0 0 12px 16px !important;
+    }
+    div#footer.compact .footer_content {
+        width: calc(50vw - 474px - 32px) !important;
+    }
+    div#footer.compact .footer_content #footerText {
+        display: block;
+        padding: 0 !important;
+    }
+    /* Category and sale tabs: Steam sets the blue hover inline */
+    :scope[style*='--SaleTabActiveColor'],
+    [style*='--SaleTabActiveColor'] {
+        --SaleTabActiveColor: var(--Maize) !important;
+    }
+}

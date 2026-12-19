@@ -1,0 +1,63 @@
+# Editing the theme
+
+## Files
+
+| Path                                                                   | What it holds                                                                                    |
+|------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
+| `skin.json`                                                            | Theme entry and the options shown in Millennium                                                  |
+| `libraryroot.imports.css`, `friends.imports.css`, `webkit.imports.css` | Which files make up the client windows, the friends and chat windows, and web pages, in order    |
+| `libraryroot.custom.css`, `friends.custom.css`, `webkit.css`           | Generated: those files joined, the ones Millennium loads                                         |
+| `libraryroot.custom.js`                                                | Moves the menu, top bar and bottom bar into the old layout                                       |
+| `css/universal.css`                                                    | The palette, shared by every window                                                              |
+| `css/client`, `css/library`, `css/misc`, `css/friends`, `css/webkit`   | The original OldSteam styles                                                                     |
+| `css/classic-fallback-*.css`                                           | Colours and borders from Classic Steam Library for panels OldSteam no longer matches             |
+| `css/vgui*.css`                                                        | Everything added for the current client, loaded last                                             |
+| `css/webkit/recolor.css`                                               | Generated: Steam's own store and community stylesheets with their colours moved to the palette   |
+| `css/config`                                                           | The styles behind the Millennium options                                                         |
+| `tools/recolor.py`, `tools/recolor-sources.txt`                        | The generator for `recolor.css` and the stylesheets it reads                                     |
+| `tools/gate.py`                                                        | Copies the `@scope` line that keeps customised profiles unthemed into the hand-written web files |
+| `tools/bundle.py`                                                      | Joins the files listed in `*.imports.css` into the three files Millennium loads                  |
+| `tools/class-pairs.txt`                                                | Class names that Millennium's table lacks, as `OLD NEW`; `bundle.py` writes both                 |
+| `tools/literal-names.txt`, `tools/literals.py`                         | Readable names Steam still writes as they are, and the script that finds them                    |
+| `private/`                                                             | Records encrypted with git-crypt; not part of the theme                                          |
+
+## Editing
+
+Edit the files under `css/`, then run `python3 tools/bundle.py` and reload Steam's UI. Millennium serves theme files one request at a time, so a new window (a menu, a dialog, a hover card) that loaded some twenty `@import` files was drawn late. One joined file loads in a third of the time. `python3 tools/bundle.py --check` fails when a joined file does not match its sources.
+
+Edges on store and community pages are outlines (`outline: var(--Outset); outline-offset: -1px`) or inset shadows (`--BevelOut`, `--BevelIn`). A new border makes its box bigger, and a row of fixed-width boxes then wraps.
+
+Client menus open in their own windows, and Steam sizes each window from the menu's measured box. Keep a menu's edge inside that box (`box-sizing: border-box`): Steam writes the measured width back as the menu's `min-width`, and an outer border grows the menu on every pass.
+
+## After a Steam update
+
+Since Steam's December 2026 client, class names are 12-character hashes (`CejrUD0B-k8-`) and most readable names are gone. Millennium 3.7.0 and later translate the theme as they serve it, from a table made for one Steam build: old hashes and readable names (`.DialogButton`) become the new hashes. The theme therefore needs that Millennium or a later one.
+
+When a part of the client loses its style after an update:
+
+1. Wait for the Millennium release that knows the new Steam build. Its log says `theme class remapper: active for table build N`.
+2. For a class the table lacks, add an `OLD NEW` line to `tools/class-pairs.txt`.
+3. For a readable name that Steam still writes as it is (`RadioButton`), run `tools/literals.py` and add the name to `tools/literal-names.txt`. The translation drops such a name, and `bundle.py` keeps a form that still matches.
+4. For a part that exists only in the new build, write the rule with the 12-character name in `css/vgui.css`.
+5. Run `python3 tools/bundle.py`.
+
+## Web pages
+
+The web layer loads only on Steam's own sites (`Patches` in `skin.json`). `libraryroot.custom.js` detaches Millennium from a tab that leaves them, which keeps Millennium's SDK and backend binding off outside pages. It builds that watcher in Steam's shared context, so it keeps working while the main window is closed to the tray. The same script gives the overlay browser a white canvas under a page from outside Steam: a page with no background would show its dark text on the theme's panel.
+
+Store and community pages are covered by `recolor.css`. When Valve restyles a page:
+
+1. Open the page in a browser, and in the console run
+   `copy([...document.querySelectorAll('link[rel=stylesheet]')].map(l => l.href).join('\n'))`.
+2. Add the new lines to `tools/recolor-sources.txt`.
+3. Run `uv run --with tinycss2 tools/recolor.py tools/recolor-sources.txt > css/webkit/recolor.css`.
+4. Run `python3 tools/gate.py`. It copies the opening `@scope` line into the hand-written web stylesheets.
+5. Run `python3 tools/bundle.py`.
+
+The generator skips a listed stylesheet that the CDN no longer serves: no page loads it now. Set `RECOLOR_CACHE` to a folder to keep the downloads between runs.
+
+Text that Steam paints with a gradient (`background-clip: text`) keeps its clip: the generator gives it text colours and writes the clip again after the new background.
+
+`uv run --with tinycss2 tools/recolor.py --check` tests the colour mapping. `python3 tools/gate.py --check` fails when a web stylesheet carries an old opening line.
+
+The `@scope` line turns the web layer off on customised profiles. It names each profile theme class (`SummerTheme`, `Steam3000Theme` and so on), taken from Steam's own stylesheets. Do not replace the list with `[class*="Theme"]`: inside `:has()` it makes every class change on a page restyle the whole page, about 50 ms each, and pages stutter on hover.

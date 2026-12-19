@@ -1,0 +1,165 @@
+/* General Frame =================================================================*/
+
+.client_chat_frame.ChatPopup body > .popup_chat_frame {
+    background-color: var(--GreenBG);
+    border: var(--Outset);
+    padding: 0 5px;
+    z-index: 1000;
+}
+
+.titleBarContainer.ChatTabs {
+    background-color: var(--GreenBG);
+    border: none;
+    box-shadow: none;
+}
+
+.chatTabList > div,
+.HorizontalMiniSlider,
+.HorizontalMiniSliderScroll {
+    overflow: visible;
+}
+
+.client_chat_frame.ChatPopup .chatTitleBar {
+    border-bottom: var(--Outset);
+}
+
+.chatWindow {
+    background: var(--DarkGreenBG);
+}
+
+.chatWindow .chatHeader {
+    min-height: 1px;
+    transition: none;
+    background: transparent;
+}
+
+.inviteAnotherFriendButton {
+    background: var(--GreenBG);
+    border: var(--Outset);
+    border-radius: 0%;
+    transition: none;
+}
+
+.inviteAnotherFriendButton:hover .invitePlus {
+    transition: none;
+    transform: scale(1);
+}
+
+.inviteAnotherFriendButton .SVGIcon_Button {
+    fill: var(--OffWhite);
+    transition: none;
+}
+
+.inviteAnotherFriendButton:hover .SVGIcon_Button {
+    fill: var(--Maize);
+}
+
+.inviteAnotherFriendButton .SVGIcon_Button line {
+    transition: none;
+    stroke: var(--OffWhite);
+}
+
+.inviteAnotherFriendButton:hover .SVGIcon_Button line {
+    stroke: var(--Maize);
+}
+
+/* Bottom Bar =================================================================*/
+
+.chatWindow .chatEntry {
+    background: var(--GreenBG);
+    box-shadow: none;
+    padding-left: 0;
+}
+
+.VoiceToggle:not(.Disabled),
+.VoiceToggle:not(.Disabled):hover {
+    background: var(--GreenBG);
+    color: var(--OffWhite);
+    opacity: 1;
+}
+
+.VoiceToggle,
+.VoiceToggle.Disabled:hover {
+    background: var(--GreenBG);
+    border: var(--Outset);
+    color: var(--DisabledText1);
+    opacity: 0.5;
+    transition: none;
+}
+
+.ChatMessageEntryVoice,
+.ChatMessageEntryVoice.Disabled {
+    border: none;
+    opacity: 1;
+    outline: none;
+    background: transparent;
+    box-shadow: none;
+    transition: none;
+    margin: 0;
+}
+
+.friendsui-container .SVGIcon_Button.SVGIcon_VoiceRoom,
+.VoiceToggleIconCtn {
+    fill: currentColor !important;
+    color: inherit;
+}
+
+.VoiceToggle:not(.Disabled):hover svg {
+    color: var(--Maize) !important;
+}
+
+/* Chat Content =================================================================*/
+
+.chatHistoryScroll {
+    border: var(--Inset);
+    border-top: none;
+}
+
+.speakerTimeStamp,
+.msg.timeDivision {
+    color: var(--DimListText);
+}
+
+.timeDivision .preHorizDivider,
+.timeDivision .horizDivider {
+    background-color: var(--DimListText);
+}
+
+.timeDivision.time_passes {
+    padding-top: 12px;
+}
+.timeDivision.time_passes .preHorizDivider,
+.timeDivision.time_passes .horizDivider {
+    border: 1px var(--Maize) solid;
+    margin: 0;
+}
+.timeDivision.time_passes::before {
+    content: 'New Messages';
+    margin: auto;
+    color: var(--Maize);
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, -100%);
+}
+
+.chatWindow .speaker .speakerName {
+    padding-left: 2px;
+}
+
+.MultiUserChat .isCurrentUser .msgText {
+    color: var(--OffWhite);
+}
+
+/* I hate group chats they do not get special treatment they will look like suck!!! */
+.chatRoomGroupHeader {
+    border: none;
+    background-color: var(--GreenBG);
+}
+
+.chatRoomGroupNavColumn,
+.MemberListColumn,
+.chatRoomMembers {
+    box-shadow: none;
+    background: var(--GreenBG);
+    border: none;
+}

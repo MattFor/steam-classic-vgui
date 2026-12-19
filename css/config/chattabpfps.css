@@ -1,0 +1,4 @@
+.ChatTab .avatarHolder,
+.ChatTab .ChatRoomGroupAvatar {
+    display: none;
+}

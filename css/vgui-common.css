@@ -1,0 +1,310 @@
+/* Shared by the library and friends windows. */
+
+/* Persona colours: online off-white, in game maize, away dimmed, offline dim */
+.online .playerName {
+    color: var(--OffWhite) !important;
+}
+.awayOrSnooze .playerName {
+    color: var(--Label) !important;
+}
+.ingame .playerName {
+    color: var(--Maize) !important;
+}
+.offline .playerName {
+    color: var(--DimListText) !important;
+}
+.offline .gameName,
+.offline .richPresenceLabel {
+    color: var(--DisabledText1) !important;
+}
+.SnoozeZ {
+    color: var(--DimListText) !important;
+}
+
+/* Group chat avatars */
+.ChatRoomGroupAvatar {
+    background: var(--LightGreenBG) !important;
+    border: var(--Outset) !important;
+    border-radius: 0 !important;
+    color: var(--OffWhite) !important;
+}
+
+/* Count badges */
+.requestsNumber {
+    background: var(--MaizeBG) !important;
+    color: var(--OffWhite) !important;
+    border-radius: 0 !important;
+    border: 1px solid var(--BorderDark);
+}
+
+/* Menus */
+.contextMenu,
+.contextMenuContents,
+.MenuPopup {
+    border-radius: 0 !important;
+}
+.contextMenu {
+    box-shadow: none !important;
+    border: var(--Outset) !important;
+}
+
+/* Dropdown lists: highlight rows like menus */
+.DialogDropDownMenu {
+    border: var(--Outset) !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+.DialogDropDownMenu_Item.ContextMenuAutoFocus,
+.DialogDropDownMenu_Item:hover,
+.DialogDropDownMenu_Item:focus,
+.DialogDropDownMenu_Item.ContextMenuAutoFocus *,
+.DialogDropDownMenu_Item:hover * {
+    background: var(--LightGreenBG) !important;
+    color: var(--Maize) !important;
+}
+
+/* Friend hover card */
+.FriendStatusHover {
+    background: var(--GreenBG) !important;
+    border: var(--Outset) !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    color: var(--OffWhite) !important;
+}
+
+/* Notifications */
+.PinnedTemplateDesktop,
+.AllNotificationsTemplate {
+    background: var(--DarkGreenBG) !important;
+    border: var(--Inset) !important;
+    border-radius: 0 !important;
+}
+/* Unread rows: sunken like the pinned row. Before :hover, so hover wins */
+.StandardTemplateDesktop.Unread {
+    background: var(--DarkGreenBG) !important;
+    box-shadow:
+        inset 1px 1px 0 var(--BorderDark),
+        inset -1px -1px 0 var(--BorderBright) !important;
+}
+/* Loading cover over a dropdown row; Millennium's table has no name for it */
+.BIeyjH0P840- {
+    background-color: var(--DarkGreenBG) !important;
+}
+.PinnedTemplateDesktop:hover,
+.AllNotificationsTemplate:hover,
+.StandardTemplateDesktop:hover {
+    background: var(--LightGreenBG) !important;
+}
+.PinnedTemplateDesktop :is(.PinnedBody, .Icon),
+:is(.StandardTemplateDesktop, .DesktopToastTemplate, .AllNotificationsTemplate)
+    :is(.StandardNotificationDescription, .OnlineTitle, .GroupMessageUserName) {
+    color: var(--OffWhite) !important;
+    fill: var(--OffWhite) !important;
+}
+:is(.StandardTemplateDesktop, .DesktopToastTemplate, .AllNotificationsTemplate)
+    :is(.Icon, .Icon svg, .Title, .StandardNotificationSubText, .Timestamp, .TimestampDesktop, .GroupMessageBody) {
+    color: var(--Label) !important;
+    fill: var(--Label) !important;
+}
+:is(.StandardTemplateDesktop, .DesktopToastTemplate, .AllNotificationsTemplate)
+    :is(.IngameTitle, .FriendInGameAppColor) {
+    color: var(--Maize) !important;
+}
+:is(.StandardTemplateDesktop, .DesktopToastTemplate, .AllNotificationsTemplate, .PinnedTemplateDesktop) .Count {
+    background: var(--MaizeBG) !important;
+    color: var(--OffWhite) !important;
+    border-radius: 0 !important;
+}
+.NewIndicator {
+    filter: none !important;
+}
+.NewIndicator svg {
+    color: var(--Maize) !important;
+}
+.online .gameName {
+    color: var(--Label) !important;
+}
+.contextMenuItem {
+    border-color: var(--BorderDark) !important;
+}
+.persona_menu_descriptor,
+.persona_menu_dnd_descriptor {
+    color: var(--DimListText) !important;
+}
+
+/* Dialog text Steam leaves grey */
+.DialogBody,
+.DialogBodyText {
+    color: var(--Label) !important;
+}
+.DialogBodyLabel,
+.DialogBody h3 {
+    color: var(--OffWhite) !important;
+}
+
+/* Toasts */
+.DesktopToastPopup {
+    background: var(--GreenBG) !important;
+    border: var(--Outset);
+    box-sizing: border-box;
+}
+.DesktopToastBackground {
+    display: none !important;
+}
+.DesktopToastTemplate .Body,
+.DesktopToastTemplate .Body span {
+    color: var(--Label) !important;
+}
+.DesktopToastTemplate .Body .FriendOnlineColor {
+    color: var(--OffWhite) !important;
+}
+.DesktopToastTemplate .Body .FriendInGameAppColor {
+    color: var(--Maize) !important;
+}
+.DesktopToastTemplate .AvatarStatus {
+    background: var(--DimListText) !important;
+    box-shadow: none !important;
+}
+.DesktopToastTemplate .AvatarStatus.online {
+    background: var(--OffWhite) !important;
+}
+.DesktopToastTemplate .AvatarStatus.ingame {
+    background: var(--FullGreen) !important;
+}
+.DesktopToastTemplate .GroupMessageTitle,
+.DesktopToastTemplate .Desc {
+    color: var(--Label) !important;
+}
+.DesktopToastTemplate .Name {
+    color: var(--OffWhite) !important;
+}
+
+/* Sliders and round checkboxes */
+.DialogSlider_Slider {
+    background: var(--DarkGreenBG) !important;
+    border: var(--Inset) !important;
+    border-radius: 0 !important;
+}
+.DialogSlider_Value {
+    background: var(--MaizeBG) !important;
+    border-radius: 0 !important;
+}
+.DialogSlider_Grabber {
+    background: var(--LightGreenBG) !important;
+    border: var(--Outset) !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+.DialogRoundCheckboxField_OuterCircle {
+    background: var(--DarkGreenBG) !important;
+}
+.DesktopToastPopup .BottomBar {
+    background: var(--DarkGreenBG) !important;
+    color: var(--Label) !important;
+}
+
+/* Steam's newer switches and fields (achievements page, overlay) */
+[role='switch'].Root {
+    width: 21px !important;
+    min-width: 21px !important;
+    height: 21px !important;
+    border-radius: 0 !important;
+    background: url('../images/checkbox.png') center / 21px 21px no-repeat !important;
+}
+[role='switch'][aria-checked='true'].Root {
+    background-image: url('../images/checkbox_checked.png') !important;
+}
+[role='switch'].Root > * {
+    display: none !important;
+}
+[role='switch'].Root:hover,
+.ControlBox:hover,
+.ControlBox:focus-within {
+    outline-color: var(--BorderBright) !important;
+}
+.ControlBox {
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+.ControlBox.Variant-inset {
+    background: var(--DarkGreenBG) !important;
+    border: var(--Inset) !important;
+}
+.ControlBox.Variant-inset input {
+    color: var(--OffWhite) !important;
+}
+.ControlBox.Variant-basic {
+    background: var(--LightGreenBG) !important;
+    border: var(--Outset) !important;
+}
+
+/* Friend context menu: game row and play icons */
+.contextMenuGameName {
+    color: var(--OffWhite) !important;
+}
+.contextMenuItem .SVGIcon_Play {
+    border-color: var(--Label) !important;
+}
+.contextMenuItem .SVGIcon_Play .playTriangle {
+    fill: var(--Label) !important;
+}
+
+/* Friend hover card. A miniprofile background still plays on top. */
+.miniProfile {
+    border: 1px solid;
+    border-color: var(--BorderBright) var(--BorderDark) var(--BorderDark) var(--BorderBright);
+    box-shadow: 0 0 0 1px var(--BorderDark) !important;
+}
+.miniProfileBackground {
+    background: var(--GreenBG) !important;
+}
+.miniProfileBottom {
+    background: rgba(40, 46, 34, 0.8) !important;
+    border-top: 1px solid var(--BorderDark);
+}
+.miniProfile .PlaytimeSection {
+    background: rgba(62, 70, 55, 0.92) !important;
+    border-top: 1px solid var(--BorderDark);
+}
+.miniProfilePlayer .persona {
+    color: var(--Label) !important;
+}
+.miniProfilePlayer.online .persona {
+    color: var(--OffWhite) !important;
+}
+.miniProfilePlayer.ingame .persona,
+.miniProfilePlayer.ingame .gameName {
+    color: var(--Maize) !important;
+}
+.miniProfile .awayStatusLabel,
+.miniProfile .featuredTitle,
+.miniProfile .PlaytimeContent,
+.miniProfile .richPresenceLabel {
+    color: var(--Label) !important;
+}
+.miniProfile .friendPlayerLevelNum {
+    color: var(--OffWhite) !important;
+}
+.miniProfile .TimePlayed {
+    color: var(--Maize) !important;
+}
+.miniProfile .mutualFriends {
+    background: rgba(40, 46, 34, 0.8) !important;
+    color: var(--Label) !important;
+}
+
+/* Menus: popup windows are sized to the menu, so the bevel stays inside.
+   border-box: Steam writes the measured width back as min-width, and a border grew it each pass. */
+html .contextMenu.contextMenu {
+    box-sizing: border-box !important;
+    border: 1px solid !important;
+    border-color: var(--BorderBright) var(--BorderDark) var(--BorderDark) var(--BorderBright) !important;
+    box-shadow: none !important;
+}
+/* Etched separators */
+.contextMenu hr.Separator {
+    height: 1px !important;
+    background: var(--BorderDark) !important;
+    border: 0 !important;
+    border-bottom: 1px solid var(--LightGreenBG) !important;
+}

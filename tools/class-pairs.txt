@@ -1,0 +1,8 @@
+# Classes that Millennium's table does not translate: OLD NEW [what it is]
+# tools/bundle.py writes each as :is(.OLD, .NEW).
+_3VQUewWB8g6Z5qB4C7dGFr CejrUD0B-k8- library home container
+_2gSXCB6PbOlMxslr8hm6dm _4jbG0oe2QO4- library home container (second class)
+_2-p7shAZYrRijpaTU9bAFR elUsDdX4Q6k- What's New card, options button holder
+_28IqrZIgxpqkUQyhdaLDUN l-LiNZMxAiU- What's New card, game name
+XTpoZLWc4Qj5P6VF4s1_X -pCoRG3JSeM- shelf header rule, left half
+_2_vG6TwMW2XtyLlTEaODH9 bhfWNpXbH4Q- slider track (Settings)

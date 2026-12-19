@@ -1,0 +1,277 @@
+/* Friends and chat windows. Loaded last. */
+
+/* "Drag friends here" hint and its dismiss button */
+.quickAccessFriendsMessage {
+    color: var(--Label) !important;
+    border: 1px dashed var(--BorderBright) !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+}
+.quickAccessFriendsMessageDismiss {
+    background: var(--LightGreenBG) !important;
+    border: var(--Outset) !important;
+    border-radius: 0 !important;
+    color: var(--OffWhite) !important;
+}
+.quickAccessFriendsMessageDismiss:hover {
+    color: var(--Maize) !important;
+}
+
+/* Drag-and-drop target outline */
+.dropTargetBox {
+    border-color: var(--Maize) !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+}
+
+/* Chat window */
+.chatEntryControls,
+.chatSubmitButton,
+.VoiceToggle,
+.chatentry_chatTextarea {
+    border-radius: 0 !important;
+}
+.nameWidthLabel {
+    color: var(--Label) !important;
+}
+.ScrollToBottomButton,
+.ScrollToBottomButton > span {
+    background: var(--GreenBG) !important;
+    border: var(--Outset);
+    border-radius: 0 !important;
+    color: var(--OffWhite) !important;
+}
+
+/* Friends list odds and ends */
+.SteamPlayerGroupLines {
+    border-color: var(--DimListText) !important;
+}
+.plusCircle {
+    fill: var(--Label) !important;
+}
+.Arrow1,
+.Arrow2 {
+    stroke: var(--Label) !important;
+}
+.chatDialogs {
+    background: var(--DarkGreenBG) !important;
+}
+.ChatTab {
+    background-color: var(--DarkGreenBG) !important;
+}
+
+/* Group chat: header, channel list, member list */
+.chatRoomGroupHeaderName,
+.statMembersOnline {
+    color: var(--OffWhite) !important;
+}
+.statMembersTotal,
+.ChannelTypeLabel,
+.LoadingOlderMessages span {
+    color: var(--Label) !important;
+}
+.statMembersOnline .statCircle {
+    background: var(--OffWhite) !important;
+}
+.statMembersTotal .statCircle {
+    background: var(--Label) !important;
+}
+.chatRoomButton svg,
+.chatRoomButton svg *,
+.chatRoomGroupNavCollapseExpand svg * {
+    fill: var(--Label) !important;
+}
+.chatRoomButton:hover svg,
+.chatRoomButton:hover svg *,
+.chatRoomGroupNavCollapseExpand:hover svg * {
+    fill: var(--Maize) !important;
+}
+.chatRoomGroupNavCollapseExpand svg * {
+    stroke: var(--Label) !important;
+}
+.ChatRoomAddRoomBtn svg * {
+    stroke: var(--Label) !important;
+}
+.ChatRoomAddRoomBtn:hover svg * {
+    stroke: var(--Maize) !important;
+}
+.ChatTab .CloseButton svg line {
+    stroke: var(--Label) !important;
+}
+.ChatTab .CloseButton:hover svg line {
+    stroke: var(--Maize) !important;
+}
+.chatRoomTextChannel.ActiveTextChannel,
+.chatRoomVoiceChannel.ActiveVoiceChannel {
+    background: var(--LightGreenBG) !important;
+    border: var(--Outset);
+}
+.chatRoomTextChannelName,
+.chatRoomVoiceChannelName {
+    color: var(--OffWhite) !important;
+}
+.ActiveTextChannel .chatRoomTextChannelName,
+.chatRoomTextChannel:hover .chatRoomTextChannelName,
+.chatRoomVoiceChannel:hover .chatRoomVoiceChannelName {
+    color: var(--Maize) !important;
+}
+.ChatRoomGroupOGGAvatar {
+    border-color: var(--BorderDark) !important;
+}
+.friendSearchInput {
+    color: var(--OffWhite) !important;
+}
+.friendSearchInput::placeholder {
+    color: var(--Label) !important;
+}
+.awayOrSnooze .gameName,
+.awayOrSnooze .richPresenceLabel {
+    color: var(--DimListText) !important;
+}
+
+/* Chat history */
+.msgText,
+.msgText span {
+    color: var(--OffWhite) !important;
+}
+.serverMsg .msgText {
+    color: var(--Label) !important;
+}
+.msg:hover {
+    background: var(--GreenBG) !important;
+}
+.msg .Addons {
+    background: var(--LightGreenBG) !important;
+    border: var(--Outset);
+    border-radius: 0 !important;
+}
+.msg .Addons svg * {
+    fill: var(--OffWhite) !important;
+}
+.msg .Addons .Emoticon:hover svg * {
+    fill: var(--Maize) !important;
+}
+.speakerName.SpeakerName_Online {
+    color: var(--OffWhite) !important;
+}
+.speakerName.SpeakerName_InGame {
+    color: var(--Maize) !important;
+}
+.speakerName.SpeakerName_Default {
+    color: var(--Label) !important;
+}
+.msgText .mention {
+    background: var(--LightGreenBG) !important;
+    border-color: var(--BorderBright) !important;
+    border-radius: 0 !important;
+    color: var(--OffWhite) !important;
+}
+.msgText .mention.me {
+    background: var(--MaizeBG) !important;
+}
+
+/* Emoticon and sticker picker */
+.Picker,
+.Picker .Item {
+    border-radius: 0 !important;
+}
+.Picker .Tabs {
+    border-color: var(--BorderDark) !important;
+}
+.Picker .Tab.Active {
+    border-bottom-color: var(--Maize) !important;
+}
+.Picker .Tab svg,
+.Picker .Tab svg * {
+    fill: var(--Label) !important;
+}
+.Picker .Tab.Active svg,
+.Picker .Tab.Active svg *,
+.Picker .Tab:hover svg,
+.Picker .Tab:hover svg * {
+    fill: var(--Maize) !important;
+}
+.Picker .DialogInput {
+    background: var(--DarkGreenBG) !important;
+    border: var(--Inset) !important;
+    border-radius: 0 !important;
+    color: var(--OffWhite) !important;
+}
+.Picker .Item:hover {
+    background: var(--LightGreenBG) !important;
+}
+.Picker .HoverPosition {
+    background: var(--LightGreenBG) !important;
+    border: 1px solid var(--BorderDark);
+    border-radius: 0 !important;
+}
+.Picker .HoverPosition .Name {
+    color: var(--OffWhite) !important;
+}
+.Picker .HoverPosition .AppName {
+    color: var(--Label) !important;
+}
+.Picker .FilterInputContainer .DialogInput:hover,
+.Picker .FilterInputContainer .DialogInput:focus {
+    background: var(--DarkGreenBG) !important;
+}
+.AddonPickerMessage {
+    color: var(--Label) !important;
+}
+.AddonPickerMessage a {
+    color: var(--Maize) !important;
+}
+
+/* Keep the status arrow clear of the window buttons */
+.currentUserContainer .labelHolder {
+    margin-right: 92px !important;
+    min-width: 0;
+}
+
+/* Group chat invite cards in the chat log */
+.ChatMessageInvite,
+.ChatMessageInvite.InviteExpired {
+    background: var(--DarkGreenBG) !important;
+    border: 1px solid;
+    border-color: var(--BorderDark) var(--BorderBright) var(--BorderBright) var(--BorderDark);
+    border-radius: 0 !important;
+}
+.ChatMessageInvite .groupName {
+    color: var(--OffWhite) !important;
+}
+.ChatMessageInvite .inviteURLLink {
+    color: var(--Label) !important;
+}
+.ChatMessageInvite .Invite_ExpireTime,
+.postedExpiredInvite {
+    color: var(--DimListText) !important;
+}
+.ChatMessageInvite .copyInviteLink .line {
+    stroke: var(--Label) !important;
+}
+.ChatMessageInvite .copyInviteLink:hover .line {
+    stroke: var(--Maize) !important;
+}
+.ChatMessageInvite .inviteButton {
+    background: var(--LightGreenBG) !important;
+    border: 1px solid;
+    border-color: var(--BorderBright) var(--BorderDark) var(--BorderDark) var(--BorderBright);
+    border-radius: 0 !important;
+    color: var(--OffWhite) !important;
+}
+.ChatMessageInvite .inviteButton:hover {
+    color: var(--Maize) !important;
+}
+
+/* Rich presence: Steam's dim green is unreadable here */
+.ingame .richPresenceLabel {
+    color: var(--FullGreen) !important;
+}
+
+/* Add-friend icon: the head is a circle inside .friendHead */
+.addFriendButton .SVGIcon_AddFriend :is(.friendHead, .friendBody) * {
+    fill: var(--Label) !important;
+}
+.addFriendButton:hover .SVGIcon_AddFriend :is(.friendHead, .friendBody) * {
+    fill: var(--OffWhite) !important;
+}
