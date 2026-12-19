@@ -23,12 +23,25 @@ The green look of old Steam on today's Steam client, as a Millennium theme.
 
 ## Install
 
+Clone the theme into Millennium's themes folder, then open Steam → Millennium → Themes and pick Classic VGUI. Without Git, extract the zip from the latest [release](https://github.com/MattFor/steam-classic-vgui/releases/latest) into that folder. If Steam is installed elsewhere, use the folder that Show in folder opens for any theme in Millennium.
+
+### Linux
+
 ```sh
 cd ~/.local/share/Steam/millennium/themes
 git clone https://github.com/MattFor/steam-classic-vgui.git
 ```
 
-Then open Steam → Millennium → Themes and pick Classic VGUI. With Flatpak Steam, clone into `~/.var/app/com.valvesoftware.Steam/.local/share/Steam/millennium/themes`. On other systems, use the folder that Show in folder opens for any theme in Millennium. Each [release](https://github.com/MattFor/steam-classic-vgui/releases/latest) also has a zip to extract there.
+With Flatpak Steam, clone into `~/.var/app/com.valvesoftware.Steam/.local/share/Steam/millennium/themes`.
+
+### Windows
+
+In PowerShell:
+
+```powershell
+cd "C:\Program Files (x86)\Steam\millennium\themes"
+git clone https://github.com/MattFor/steam-classic-vgui.git
+```
 
 ## Usage
 
