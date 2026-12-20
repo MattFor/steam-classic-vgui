@@ -10,7 +10,7 @@ The green look of old Steam on today's Steam client, as a Millennium theme.
 
 ## Features
 
-- The library, downloads, settings, game properties, friends list, chat, menus, notifications and in-game overlay in the olive VGUI look, hover and selected states included.
+- The library, downloads, settings, game properties, friends list, chat, menus, notifications and in-game overlay in the olive VGUI look, with their hover and selected states.
 - Store, community and checkout pages recoloured from Steam's own stylesheets, so every button, tab and panel state follows the palette.
 - Profiles with their own background or theme keep the look their owner chose.
 - Steam's logos and artwork stay, tinted to the palette.
