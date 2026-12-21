@@ -19,7 +19,9 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       - name: Check the tag against skin.json
         run: |
@@ -38,7 +40,7 @@ jobs:
           cp -R skin.json libraryroot.custom.css libraryroot.custom.js friends.custom.css webkit.css LICENSE css images "dist/$d/"
           (cd dist && zip -qr "$d-${GITHUB_REF_NAME#v}.zip" "$d")
 
-      - uses: softprops/action-gh-release@v3
+      - uses: softprops/action-gh-release@b8fc24e13ab96efed5a0dd7ec0e96411a26065e3 # v3.1.0
         with:
           body_path: notes.md
           files: dist/*.zip
