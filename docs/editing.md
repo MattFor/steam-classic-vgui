@@ -56,6 +56,8 @@ Store and community pages are covered by `recolor.css`. When Valve restyles a pa
 
 The generator skips a listed stylesheet that the CDN no longer serves: no page loads it now. Set `RECOLOR_CACHE` to a folder to keep the downloads between runs.
 
+The generator writes nested rules out in full, and keeps only the last copy of a rule that several stylesheets repeat. It also keeps Steam's own resets (`background: none`), because without them a recoloured rule that they undo would win.
+
 Text that Steam paints with a gradient (`background-clip: text`) keeps its clip: the generator gives it text colours and writes the clip again after the new background.
 
 `uv run --with tinycss2 tools/recolor.py --check` tests the colour mapping. `python3 tools/gate.py --check` fails when a web stylesheet carries an old opening line.

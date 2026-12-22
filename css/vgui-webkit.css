@@ -464,7 +464,8 @@
         background-image: none !important;
         background-color: var(--GreenBG) !important;
     }
-    .right_controls_large_block_active_bg {
+    .right_controls_large_block_active_bg,
+    .right_controls_secondary_active_bg {
         background-image: none !important;
         background-color: var(--LightGreenBG) !important;
     }
@@ -498,7 +499,6 @@
     .apphub_Card,
     .group_content,
     .detailBox,
-    .rightDetailsBlock,
     .review_box,
     .blotter_block,
     .badge_row_inner,
@@ -582,6 +582,65 @@
         left: -14px !important;
         right: -14px !important;
         width: auto !important;
+    }
+
+    /* Guides: Steam leaves no room between the text and the panel edge */
+    .guide > .detailBox,
+    .guide ~ .detailBox,
+    .apphub_ContentGuides > .detailBox,
+    .detailBox:has(> .commentthread_area) {
+        padding-left: 9px !important;
+        padding-right: 9px !important;
+        box-sizing: border-box;
+    }
+
+    /* Rating stars: the empty ones are blue */
+    .fileRating {
+        mix-blend-mode: luminosity;
+    }
+
+    /* A single review */
+    #BG_bottom,
+    .bluefade,
+    .primary_panel_border {
+        background-image: none !important;
+    }
+    .review_award,
+    .commentthread_area,
+    .commentthread_header {
+        border-radius: 0 !important;
+    }
+    #ReviewReportBtn {
+        background: var(--LightGreenBG)
+            url('https://community.fastly.steamstatic.com/public/shared/images/buttons/report_ico_tiled.png') 8px -4px
+            no-repeat !important;
+    }
+
+    .ico16.funny {
+        filter: grayscale(1) brightness(2.6);
+    }
+
+    /* Curators: Steam paints this band black */
+    .curator_buttons_ctn {
+        background: var(--DarkGreenBG) !important;
+        box-shadow: var(--BevelIn);
+    }
+
+    /* Community messages: lines above and below the side panel */
+    .rightSectionHeader,
+    .rightSectionFooter {
+        background-image: none !important;
+    }
+
+    /* The title band ends above the page, which Steam pulls up 30px into its fade. The hashed names (notification
+       settings) change when Valve rebuilds the store */
+    body:not(.checkout, .checkout_microtxn) .page_header_ctn:not(.tabs, .salebg, .no_gradient_header_ctn),
+    .RfRd5Or3ySA- {
+        background: linear-gradient(var(--GreenBG) 0 0) no-repeat 0 0 / 100% calc(100% - 42px) !important;
+    }
+    .two_column .nav_item::after,
+    .PCL0HJzDkR8-::after {
+        background: var(--Maize) !important;
     }
 
     /* Search boxes with a blue image button */

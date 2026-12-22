@@ -84,8 +84,8 @@ def remap(role, r, g, b, a):
 	bluish = 170 <= h * 360 <= 265 and not neutral
 	if not (neutral or bluish):
 		return None  # keep greens, reds and golds: sale tags, reviews
-	if neutral and lum < 0.07:
-		return None  # keep black: shadows, overlays
+	if neutral and lum < 0.07 and not (role == 'bg' and a > 0.9 and b - r > 8):
+		return None  # keep black: shadows, overlays. A solid blue-black is a surface
 	accent = bluish and s > 0.45 and 0.38 <= lum <= 0.78
 	if role == 'shadow':
 		return (r, g, b, 0)  # drop coloured glows
@@ -146,6 +146,17 @@ def fmt(r, g, b, a):
 	return f'#{r:02x}{g:02x}{b:02x}' if a >= 1 else f'rgba({r},{g},{b},{f"{a:.3f}".rstrip("0").rstrip(".")})'
 
 
+def remap_var_alpha(role, tok):
+	"""Theme colour for rgba(R, G, B, var(--x)), keeping the variable, or None."""
+	if tok.type != 'function' or tok.lower_name not in ('rgb', 'rgba'):
+		return None
+	args = [t for t in tok.arguments if t.type != 'whitespace' and t != ',' and t != '/']
+	if [t.type for t in args] != ['number'] * 3 + ['function']:
+		return None
+	n = remap(role, *(round(t.value) for t in args[:3]), 0.5)
+	return n and (fmt(*n) if n[3] == 0 else f'rgba({n[0]},{n[1]},{n[2]},{args[3].serialize()})')
+
+
 def recolor_value(role, tokens):
 	"""Return the value with Steam colours replaced, and whether it changed."""
 	out, changed = [], False
@@ -167,6 +178,9 @@ def recolor_value(role, tokens):
 				changed = True
 			else:
 				out.append(t.serialize())
+		elif v := remap_var_alpha(role, t):
+			out.append(v)
+			changed = True
 		elif t.type == 'function':  # gradients, drop-shadow(), var() fallbacks
 			inner, ch = recolor_value('shadow' if t.lower_name == 'drop-shadow' else role, t.arguments)
 			out.append(t.name + '(' + inner + ')')
@@ -224,10 +238,25 @@ TEXT_CLIP = re.compile(r'(?:^|;)\s*(?:-webkit-)?background-clip\s*:\s*text\b', r
 BG_PAINT = re.compile(r'^background(-image)?$')
 
 
+# Steam's own resets: without them, a recoloured rule they undo would win inside @scope
+RESET_PROPS = re.compile(r'^(background(-color|-image)?|color)$')
+RESET_WORDS = {'none', 'transparent', 'inherit', 'unset', 'initial'}
+
+
+def is_reset(d):
+	value = [t for t in d.value if t.type != 'whitespace']
+	if not RESET_PROPS.match(d.lower_name) or len(value) != 1:
+		return False
+	if value[0].type == 'ident':
+		return value[0].lower_value in RESET_WORDS
+	colour = parse_color(value[0])
+	return colour is not None and colour[3] == 0
+
+
 def recolor_block(content, keep_all=False):
 	decls, any_changed = [], False
 	text_clip = bool(TEXT_CLIP.search(tinycss2.serialize(content)))
-	for d in tinycss2.parse_declaration_list(content, skip_comments=True, skip_whitespace=True):
+	for d in tinycss2.parse_blocks_contents(content, skip_comments=True, skip_whitespace=True):
 		if d.type != 'declaration':
 			continue
 		if re.search(r'-(moz|o|ms)-|progid:', tinycss2.serialize(d.value)):
@@ -238,7 +267,8 @@ def recolor_block(content, keep_all=False):
 		value, changed = recolor_value(role, d.value) if role else (tinycss2.serialize(d.value), False)
 		if role == 'shadow' and d.lower_name.endswith('filter') and 'drop-shadow' not in value:
 			changed = False
-		any_changed |= changed
+		reset = is_reset(d)
+		any_changed |= changed or reset
 		name = d.name
 		if changed and not keep_all and BORDER_SHORTHAND.match(d.lower_name):
 			colour = border_color(value)
@@ -246,7 +276,7 @@ def recolor_block(content, keep_all=False):
 				name, value = d.name + '-color', colour
 			else:
 				print(f'border shorthand kept whole: {d.name}:{value.strip()}', file=sys.stderr)
-		if changed or keep_all:
+		if changed or reset or keep_all:
 			decls.append('{}:{}{}'.format(name, value.strip(), '!important' if d.important else ''))
 		if changed and text_clip and d.lower_name == 'background':
 			decls.append('-webkit-background-clip:text;background-clip:text')
@@ -280,14 +310,29 @@ def root_relative(sel):
 ACCENT_HOVER = re.compile(r'--hover-background\s*:\s*var\(--color-(accent|blue)-1[0-2]\)')
 
 
+def flatten(rule):
+	"""Rules nested in a rule, with their full selectors."""
+	parents = split_selectors(tinycss2.serialize(rule.prelude))
+	out = []
+	for n in tinycss2.parse_blocks_contents(rule.content, skip_comments=True, skip_whitespace=True):
+		if n.type == 'qualified-rule':
+			sels = [
+				s.replace('&', p) if '&' in s else f'{p} {s}'
+				for s in split_selectors(tinycss2.serialize(n.prelude))
+				for p in parents
+			]
+			out += tinycss2.parse_rule_list(
+				','.join(sels) + '{' + tinycss2.serialize(n.content) + '}', skip_comments=True, skip_whitespace=True
+			)
+	return out
+
+
 def recolor_rules(rules, keyframes):
 	out = []
 	for r in rules:
 		if r.type == 'qualified-rule':
 			body = recolor_block(r.content)
 			accent = ACCENT_HOVER.search(tinycss2.serialize(r.content))
-			if not body and not accent:
-				continue
 			sels = split_selectors(re.sub(r'\s+', ' ', tinycss2.serialize(r.prelude)))
 			sels = [x for s in sels for x in root_relative(s)]
 			if body:
@@ -295,6 +340,7 @@ def recolor_rules(rules, keyframes):
 			hover = [s + ':hover' for s in sels if '::' not in s]
 			if accent and hover:
 				out.append(','.join(hover) + '{{color:{}}}'.format(fmt(*PALETTE['border_dark'], 1)))
+			out += recolor_rules(flatten(r), keyframes)
 		elif r.type == 'at-rule' and r.content is not None:
 			kw, head = (
 				r.lower_at_keyword,
@@ -329,6 +375,19 @@ def recolor_rules(rules, keyframes):
 						+ '}'
 					)
 	return out
+
+
+def drop_repeats(layers):
+	"""Keep only the last copy of each rule: it wins over the earlier ones anyway."""
+	seen, out = set(), []
+	for name, rules in reversed(layers):
+		kept = []
+		for r in reversed(rules):
+			if r not in seen:
+				seen.add(r)
+				kept.append(r)
+		out.append((name, kept[::-1]))
+	return out[::-1]
 
 
 def fetch(src):
@@ -388,6 +447,28 @@ def selfcheck():
 		':scope.onroot .c,.onroot .c,.other .c{color:#d8ded3}',
 	], recolor_rules(rule, [])
 	ROOT_CLASSES.discard('onroot')
+	assert remap('bg', 11, 16, 23, 1) == PALETTE['dark'] + (1,)
+	assert remap('bg', 11, 16, 23, 0.5) is None
+	assert remap('bg', 10, 10, 12, 1) is None
+	glow = tinycss2.parse_stylesheet(
+		'.i{background:rgba(94, 174, 255, var(--g,.35))} .j{background:rgb(0, 0, 0, var(--g))}'
+	)
+	assert recolor_rules(glow, []) == ['.i{background:rgba(90,106,80,var(--g,.35))}'], recolor_rules(glow, [])
+	assert drop_repeats([('a', ['x', 'y', 'x']), ('b', ['y', 'z'])]) == [('a', ['x']), ('b', ['y', 'z'])]
+	nested = tinycss2.parse_stylesheet(
+		'.n,.m{margin:0;&::after{background:#1a9fff} b{color:#fff} &:hover{color:#66c0f4}}'
+	)
+	assert recolor_rules(nested, []) == [
+		'.n::after,.m::after{background:#5a6a50}',
+		'.n b,.m b{color:#d8ded3}',
+		'.n:hover,.m:hover{color:#c4b550}',
+	], recolor_rules(nested, [])
+	resets = tinycss2.parse_stylesheet(
+		'.f img{margin:0;background:none} .g{background-color:#0000} .h{background:0 0;color:#0f0}'
+	)
+	assert recolor_rules(resets, []) == ['.f img{background:none}', '.g{background-color:#0000}'], recolor_rules(
+		resets, []
+	)
 	clip = tinycss2.parse_stylesheet(
 		'.t{background:-webkit-linear-gradient(180deg, rgb(60,141,214), rgb(125,176,215));-webkit-background-clip:text;-webkit-text-fill-color:transparent}'
 	)
@@ -413,6 +494,7 @@ def main():
 	for _, css in sheets:
 		ROOT_CLASSES.update(re.findall(r'html\.([\w-]+)', css))
 	print(gate.line(gate.themes('\n'.join(css for _, css in sheets))))
+	layers = []
 	for src, css in sheets:
 		BASE[0] = src if re.match(r'https?://', src) else ''
 		digest = hashlib.sha1(css.encode()).digest()
@@ -421,10 +503,12 @@ def main():
 		seen.add(digest)
 		name = re.sub(r'[?#].*', '', src).rsplit('/', 1)[-1]
 		rules = recolor_rules(tinycss2.parse_stylesheet(css, skip_comments=True, skip_whitespace=True), keyframes)
+		layers.append((name, rules))
+		print(f'{name[:48]:<48} {len(rules):5d} rules', file=sys.stderr)
+	for name, rules in drop_repeats(layers):
 		total += len(rules)
 		if rules:
 			print('\n/* {} */\n{}'.format(name, '\n'.join(rules)))
-		print(f'{name[:48]:<48} {len(rules):5d} rules', file=sys.stderr)
 	print('}\n\n/* keyframes are global: outside the scope */\n' + '\n'.join(keyframes))
 	print('total', total, file=sys.stderr)
 

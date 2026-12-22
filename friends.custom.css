@@ -88,7 +88,7 @@
 }
 
 .title-area-icon *,
-.title-area-icon :is(.SVGIcon_X_Line, [class~="SVGIcon_X_Line"]) line {
+.title-area-icon :is(.SVGIcon_X_Line, .\000053VGIcon_X_Line) line {
     stroke: var(--label-master);
 }
 
@@ -210,7 +210,7 @@
     color: var(--Text-master) !important;
 }
 
-.groupName:is(.Panel, [class~="Panel"]) {
+.groupName:is(.Panel, .\000050anel) {
     background-image: linear-gradient(to right, var(--buttonface2-master) 0%, transparent 90%) !important;
 }
 
@@ -230,7 +230,7 @@
     color: var(--Text-master);
 }
 
-:is(.avatar, [class~="avatar"]) {
+:is(.avatar, .\000061vatar) {
     border: none !important;
     border-radius: 0 !important;
     background-image: linear-gradient(
@@ -242,16 +242,16 @@
     background-position-y: -4px !important;
 }
 
-.online :is(.avatar, [class~="avatar"]),
-.awayOrSnooze :is(.avatar, [class~="avatar"]) {
+.online :is(.avatar, .\000061vatar),
+.awayOrSnooze :is(.avatar, .\000061vatar) {
     background-image: none !important;
 }
 
-.offline :is(.avatar, [class~="avatar"]) {
+.offline :is(.avatar, .\000061vatar) {
     background-image: linear-gradient(to bottom, var(--buttonface-master), var(--buttonbordersubtle-master)) !important;
 }
 
-:is(.ingame, [class~="ingame"]) :is(.avatar, [class~="avatar"]) {
+:is(.ingame, .\000069ngame) :is(.avatar, .\000061vatar) {
     background-image: linear-gradient(
         to bottom,
         var(--FriendsInGameColor-master),
@@ -286,7 +286,7 @@
     border-radius: 2px !important;
 }
 
-._1n7Wloe5jZ6fSuvV18NNWI:is(.contextMenuItem, [class~="contextMenuItem"]),
+._1n7Wloe5jZ6fSuvV18NNWI:is(.contextMenuItem, .\000063ontextMenuItem),
 ._1n7Wloe5jZ6fSuvV18NNWI {
     color: var(--Text-master);
 }
@@ -335,12 +335,12 @@
     border-bottom: 1px solid var(--BorderDark);
 }
 
-.displayRow:is(.minHeightZero, [class~="minHeightZero"]):is(.Panel, [class~="Panel"]),
-.chatEntry:is(.Panel, [class~="Panel"]) {
+.displayRow:is(.minHeightZero, .\00006dinHeightZero):is(.Panel, .\000050anel),
+.chatEntry:is(.Panel, .\000050anel) {
     background: var(--dialogbg-master);
 }
 
-.displayRow:is(.minHeightZero, [class~="minHeightZero"]):is(.Panel, [class~="Panel"]) {
+.displayRow:is(.minHeightZero, .\00006dinHeightZero):is(.Panel, .\000050anel) {
     background: linear-gradient(to bottom, var(--dialogbg-master), #3e4637, var(--dialogbg-master));
     border-top: 1px solid var(--buttonface-master);
 }
@@ -357,12 +357,12 @@
     border: 1px solid var(--buttonborder-master);
 }
 
-.inviteAnotherFriendButton :is(.SVGIcon_Button, [class~="SVGIcon_Button"]) {
+.inviteAnotherFriendButton :is(.SVGIcon_Button, .\000053VGIcon_Button) {
     fill: var(--label-master);
 }
 
-.inviteAnotherFriendButton :is(.SVGIcon_Button, [class~="SVGIcon_Button"]) line,
-.chatRoomButton :is(.SVGIcon_Button, [class~="SVGIcon_Button"]) line {
+.inviteAnotherFriendButton :is(.SVGIcon_Button, .\000053VGIcon_Button) line,
+.chatRoomButton :is(.SVGIcon_Button, .\000053VGIcon_Button) line {
     stroke: var(--label-master);
 }
 
@@ -379,21 +379,21 @@ form._3Ule3rolhZJiBN4yNNtk1s,
 }
 
 .friendsui-container .SVGIcon_TextRoom,
-.friendsui-container :is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_TextRoom,
+.friendsui-container :is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_TextRoom,
 .friendsui-container .SVGIcon_VoiceRoom,
-.friendsui-container :is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_VoiceRoom {
+.friendsui-container :is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_VoiceRoom {
     fill: var(--label2-master) !important;
     stroke: var(--label2-master) !important;
 }
 
-.VoiceToggleIconCtn .SVGIcon_VoiceRoom :is(.Microphone, [class~="Microphone"]) {
+.VoiceToggleIconCtn .SVGIcon_VoiceRoom :is(.Microphone, .\00004dicrophone) {
     fill: var(--label2-master) !important;
 }
 
-.VoiceToggle:not(:is(.Disabled, [class~="Disabled"])):focus .SVGIcon_VoiceRoom :is(.Microphone, [class~="Microphone"]),
-.VoiceToggle:not(:is(.Disabled, [class~="Disabled"])):hover .SVGIcon_VoiceRoom :is(.Microphone, [class~="Microphone"]),
-.VoiceToggle:not(:is(.Disabled, [class~="Disabled"])):focus .SVGIcon_VoiceRoom .AudioLines,
-.VoiceToggle:not(:is(.Disabled, [class~="Disabled"])):hover .SVGIcon_VoiceRoom .AudioLines {
+.VoiceToggle:not(:is(.Disabled, .\000044isabled)):focus .SVGIcon_VoiceRoom :is(.Microphone, .\00004dicrophone),
+.VoiceToggle:not(:is(.Disabled, .\000044isabled)):hover .SVGIcon_VoiceRoom :is(.Microphone, .\00004dicrophone),
+.VoiceToggle:not(:is(.Disabled, .\000044isabled)):focus .SVGIcon_VoiceRoom .AudioLines,
+.VoiceToggle:not(:is(.Disabled, .\000044isabled)):hover .SVGIcon_VoiceRoom .AudioLines {
     fill: var(--Maize) !important;
 }
 
@@ -421,7 +421,7 @@ form._3Ule3rolhZJiBN4yNNtk1s,
     stroke: var(--label2-master);
 }
 
-.friendlist:is(.compactView, [class~="compactView"])::before {
+.friendlist:is(.compactView, .\000063ompactView)::before {
     background: var(--DarkGreenBG);
     color: var(--OffWhite);
 }
@@ -599,16 +599,16 @@ form._3Ule3rolhZJiBN4yNNtk1s,
     filter: brightness(1);
 }
 
-.quickAccessFriends .favoriteElement .friend :is(.avatarHolder, [class~="avatarHolder"]) img,
-.quickAccessFriends .favoriteElement .friend :is(.playerName, [class~="playerName"]) {
+.quickAccessFriends .favoriteElement .friend :is(.avatarHolder, .\000061vatarHolder) img,
+.quickAccessFriends .favoriteElement .friend :is(.playerName, .\000070layerName) {
     transition: none;
 }
 
-.quickAccessFriends .favoriteElement:hover .friend :is(.avatarHolder, [class~="avatarHolder"]) {
+.quickAccessFriends .favoriteElement:hover .friend :is(.avatarHolder, .\000061vatarHolder) {
     transform: scale(0.86);
 }
 
-.quickAccessFriends .favoriteElement:hover .friend :is(.playerName, [class~="playerName"]) {
+.quickAccessFriends .favoriteElement:hover .friend :is(.playerName, .\000070layerName) {
     color: var(--Maize);
 }
 
@@ -617,7 +617,7 @@ form._3Ule3rolhZJiBN4yNNtk1s,
 }
 
 :not(.friendInviteContainer) .online .ContextMenuButton:hover .SVGIcon_DownArrowContextMenu,
-:not(.friendInviteContainer) :is(.ingame, [class~="ingame"]) .ContextMenuButton .SVGIcon_DownArrowContextMenu {
+:not(.friendInviteContainer) :is(.ingame, .\000069ngame) .ContextMenuButton .SVGIcon_DownArrowContextMenu {
     fill: var(--Maize);
 }
 
@@ -688,7 +688,7 @@ form._3Ule3rolhZJiBN4yNNtk1s,
     border-top: 1px solid var(--Maize);
 }
 
-.friend:is(.ingame, [class~="ingame"]) {
+.friend:is(.ingame, .\000069ngame) {
     color: var(--Maize);
 }
 
@@ -696,18 +696,18 @@ form._3Ule3rolhZJiBN4yNNtk1s,
     color: var(--OffWhite);
 }
 
-:is(.ingame, [class~="ingame"]) :is(.avatarStatus, [class~="avatarStatus"]) {
+:is(.ingame, .\000069ngame) :is(.avatarStatus, .\000061vatarStatus) {
     background: var(--Maize);
 }
 
 .groupName .gameGroupContainer .groupIcon,
-:is(.GameIcon, [class~="GameIcon"]) img {
+:is(.GameIcon, .\000047ameIcon) img {
     border-radius: 0;
     box-shadow: none;
 }
 
-.friendStatusHover:is(.ingame, [class~="ingame"]):hover,
-.friendStatusHover:is(.ingame, [class~="ingame"]).Friend_ContextMenuActive,
+.friendStatusHover:is(.ingame, .\000069ngame):hover,
+.friendStatusHover:is(.ingame, .\000069ngame).Friend_ContextMenuActive,
 .friendStatusHover.online:hover,
 .friendStatusHover.online.Friend_ContextMenuActive,
 .friendStatusHover.offline:hover,
@@ -732,11 +732,11 @@ form._3Ule3rolhZJiBN4yNNtk1s,
     color: inherit !important;
 }
 
-.FriendPicker_ChosenFriend :is(.SVGIcon_X_Line, [class~="SVGIcon_X_Line"]) line {
+.FriendPicker_ChosenFriend :is(.SVGIcon_X_Line, .\000053VGIcon_X_Line) line {
     stroke: currentColor !important;
 }
 
-.FriendPicker_Focus .FriendPicker_SuggestedFriend:is(.Focus, [class~="Focus"]) {
+.FriendPicker_Focus .FriendPicker_SuggestedFriend:is(.Focus, .\000046ocus) {
     background: transparent;
 }
 
@@ -779,14 +779,14 @@ form._3Ule3rolhZJiBN4yNNtk1s,
 /* Right click popup =================================================================*/
 
 .contextMenuUnselectable,
-.contextMenuUnselectable:is(.disabled, [class~="disabled"]),
+.contextMenuUnselectable:is(.disabled, .\000064isabled),
 .contextMenuGameTitle,
 .contextMenuBroadcast,
 .contextMenuGameOptions {
     background: transparent;
 }
 
-:is(.contextMenuItem, [class~="contextMenuItem"]):hover {
+:is(.contextMenuItem, .\000063ontextMenuItem):hover {
     background: var(--GreenBG) !important;
     color: var(--Maize);
 }
@@ -839,21 +839,21 @@ form._3Ule3rolhZJiBN4yNNtk1s,
     transform: scale(1);
 }
 
-.inviteAnotherFriendButton :is(.SVGIcon_Button, [class~="SVGIcon_Button"]) {
+.inviteAnotherFriendButton :is(.SVGIcon_Button, .\000053VGIcon_Button) {
     fill: var(--OffWhite);
     transition: none;
 }
 
-.inviteAnotherFriendButton:hover :is(.SVGIcon_Button, [class~="SVGIcon_Button"]) {
+.inviteAnotherFriendButton:hover :is(.SVGIcon_Button, .\000053VGIcon_Button) {
     fill: var(--Maize);
 }
 
-.inviteAnotherFriendButton :is(.SVGIcon_Button, [class~="SVGIcon_Button"]) line {
+.inviteAnotherFriendButton :is(.SVGIcon_Button, .\000053VGIcon_Button) line {
     transition: none;
     stroke: var(--OffWhite);
 }
 
-.inviteAnotherFriendButton:hover :is(.SVGIcon_Button, [class~="SVGIcon_Button"]) line {
+.inviteAnotherFriendButton:hover :is(.SVGIcon_Button, .\000053VGIcon_Button) line {
     stroke: var(--Maize);
 }
 
@@ -865,15 +865,15 @@ form._3Ule3rolhZJiBN4yNNtk1s,
     padding-left: 0;
 }
 
-.VoiceToggle:not(:is(.Disabled, [class~="Disabled"])),
-.VoiceToggle:not(:is(.Disabled, [class~="Disabled"])):hover {
+.VoiceToggle:not(:is(.Disabled, .\000044isabled)),
+.VoiceToggle:not(:is(.Disabled, .\000044isabled)):hover {
     background: var(--GreenBG);
     color: var(--OffWhite);
     opacity: 1;
 }
 
 .VoiceToggle,
-.VoiceToggle:is(.Disabled, [class~="Disabled"]):hover {
+.VoiceToggle:is(.Disabled, .\000044isabled):hover {
     background: var(--GreenBG);
     border: var(--Outset);
     color: var(--DisabledText1);
@@ -882,7 +882,7 @@ form._3Ule3rolhZJiBN4yNNtk1s,
 }
 
 .ChatMessageEntryVoice,
-.ChatMessageEntryVoice:is(.Disabled, [class~="Disabled"]) {
+.ChatMessageEntryVoice:is(.Disabled, .\000044isabled) {
     border: none;
     opacity: 1;
     outline: none;
@@ -892,13 +892,13 @@ form._3Ule3rolhZJiBN4yNNtk1s,
     margin: 0;
 }
 
-.friendsui-container :is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_VoiceRoom,
+.friendsui-container :is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_VoiceRoom,
 .VoiceToggleIconCtn {
     fill: currentColor !important;
     color: inherit;
 }
 
-.VoiceToggle:not(:is(.Disabled, [class~="Disabled"])):hover svg {
+.VoiceToggle:not(:is(.Disabled, .\000044isabled)):hover svg {
     color: var(--Maize) !important;
 }
 
@@ -962,19 +962,19 @@ form._3Ule3rolhZJiBN4yNNtk1s,
 /* Shared by the library and friends windows. */
 
 /* Persona colours: online off-white, in game maize, away dimmed, offline dim */
-.online :is(.playerName, [class~="playerName"]) {
+.online :is(.playerName, .\000070layerName) {
     color: var(--OffWhite) !important;
 }
-.awayOrSnooze :is(.playerName, [class~="playerName"]) {
+.awayOrSnooze :is(.playerName, .\000070layerName) {
     color: var(--Label) !important;
 }
-:is(.ingame, [class~="ingame"]) :is(.playerName, [class~="playerName"]) {
+:is(.ingame, .\000069ngame) :is(.playerName, .\000070layerName) {
     color: var(--Maize) !important;
 }
-.offline :is(.playerName, [class~="playerName"]) {
+.offline :is(.playerName, .\000070layerName) {
     color: var(--DimListText) !important;
 }
-.offline :is(.gameName, [class~="gameName"]),
+.offline :is(.gameName, .\000067ameName),
 .offline .richPresenceLabel {
     color: var(--DisabledText1) !important;
 }
@@ -999,12 +999,12 @@ form._3Ule3rolhZJiBN4yNNtk1s,
 }
 
 /* Menus */
-:is(.contextMenu, [class~="contextMenu"]),
-:is(.contextMenuContents, [class~="contextMenuContents"]),
+:is(.contextMenu, .\000063ontextMenu),
+:is(.contextMenuContents, .\000063ontextMenuContents),
 .MenuPopup {
     border-radius: 0 !important;
 }
-:is(.contextMenu, [class~="contextMenu"]) {
+:is(.contextMenu, .\000063ontextMenu) {
     box-shadow: none !important;
     border: var(--Outset) !important;
 }
@@ -1056,14 +1056,14 @@ form._3Ule3rolhZJiBN4yNNtk1s,
 .StandardTemplateDesktop:hover {
     background: var(--LightGreenBG) !important;
 }
-.PinnedTemplateDesktop :is(.PinnedBody, :is(.Icon, [class~="Icon"])),
+.PinnedTemplateDesktop :is(.PinnedBody, :is(.Icon, .\000049con)),
 :is(.StandardTemplateDesktop, .DesktopToastTemplate, .AllNotificationsTemplate)
     :is(.StandardNotificationDescription, .OnlineTitle, .GroupMessageUserName) {
     color: var(--OffWhite) !important;
     fill: var(--OffWhite) !important;
 }
 :is(.StandardTemplateDesktop, .DesktopToastTemplate, .AllNotificationsTemplate)
-    :is(:is(.Icon, [class~="Icon"]), :is(.Icon, [class~="Icon"]) svg, :is(.Title, [class~="Title"]), .StandardNotificationSubText, :is(.Timestamp, [class~="Timestamp"]), .TimestampDesktop, .GroupMessageBody) {
+    :is(:is(.Icon, .\000049con), :is(.Icon, .\000049con) svg, :is(.Title, .\000054itle), .StandardNotificationSubText, :is(.Timestamp, .\000054imestamp), .TimestampDesktop, .GroupMessageBody) {
     color: var(--Label) !important;
     fill: var(--Label) !important;
 }
@@ -1071,7 +1071,7 @@ form._3Ule3rolhZJiBN4yNNtk1s,
     :is(.IngameTitle, .FriendInGameAppColor) {
     color: var(--Maize) !important;
 }
-:is(.StandardTemplateDesktop, .DesktopToastTemplate, .AllNotificationsTemplate, .PinnedTemplateDesktop) :is(.Count, [class~="Count"]) {
+:is(.StandardTemplateDesktop, .DesktopToastTemplate, .AllNotificationsTemplate, .PinnedTemplateDesktop) :is(.Count, .\000043ount) {
     background: var(--MaizeBG) !important;
     color: var(--OffWhite) !important;
     border-radius: 0 !important;
@@ -1082,10 +1082,10 @@ form._3Ule3rolhZJiBN4yNNtk1s,
 .NewIndicator svg {
     color: var(--Maize) !important;
 }
-.online :is(.gameName, [class~="gameName"]) {
+.online :is(.gameName, .\000067ameName) {
     color: var(--Label) !important;
 }
-:is(.contextMenuItem, [class~="contextMenuItem"]) {
+:is(.contextMenuItem, .\000063ontextMenuItem) {
     border-color: var(--BorderDark) !important;
 }
 .persona_menu_descriptor,
@@ -1094,12 +1094,12 @@ form._3Ule3rolhZJiBN4yNNtk1s,
 }
 
 /* Dialog text Steam leaves grey */
-:is(.DialogBody, [class~="DialogBody"]),
-:is(.DialogBodyText, [class~="DialogBodyText"]) {
+:is(.DialogBody, .\000044ialogBody),
+:is(.DialogBodyText, .\000044ialogBodyText) {
     color: var(--Label) !important;
 }
 .DialogBodyLabel,
-:is(.DialogBody, [class~="DialogBody"]) h3 {
+:is(.DialogBody, .\000044ialogBody) h3 {
     color: var(--OffWhite) !important;
 }
 
@@ -1112,14 +1112,14 @@ form._3Ule3rolhZJiBN4yNNtk1s,
 .DesktopToastBackground {
     display: none !important;
 }
-.DesktopToastTemplate :is(.Body, [class~="Body"]),
-.DesktopToastTemplate :is(.Body, [class~="Body"]) span {
+.DesktopToastTemplate :is(.Body, .\000042ody),
+.DesktopToastTemplate :is(.Body, .\000042ody) span {
     color: var(--Label) !important;
 }
-.DesktopToastTemplate :is(.Body, [class~="Body"]) .FriendOnlineColor {
+.DesktopToastTemplate :is(.Body, .\000042ody) .FriendOnlineColor {
     color: var(--OffWhite) !important;
 }
-.DesktopToastTemplate :is(.Body, [class~="Body"]) .FriendInGameAppColor {
+.DesktopToastTemplate :is(.Body, .\000042ody) .FriendInGameAppColor {
     color: var(--Maize) !important;
 }
 .DesktopToastTemplate .AvatarStatus {
@@ -1129,19 +1129,19 @@ form._3Ule3rolhZJiBN4yNNtk1s,
 .DesktopToastTemplate .AvatarStatus.online {
     background: var(--OffWhite) !important;
 }
-.DesktopToastTemplate .AvatarStatus:is(.ingame, [class~="ingame"]) {
+.DesktopToastTemplate .AvatarStatus:is(.ingame, .\000069ngame) {
     background: var(--FullGreen) !important;
 }
 .DesktopToastTemplate .GroupMessageTitle,
 .DesktopToastTemplate .Desc {
     color: var(--Label) !important;
 }
-.DesktopToastTemplate :is(.Name, [class~="Name"]) {
+.DesktopToastTemplate :is(.Name, .\00004eame) {
     color: var(--OffWhite) !important;
 }
 
 /* Sliders and round checkboxes */
-:is(.DialogSlider_Slider, [class~="DialogSlider_Slider"]) {
+:is(.DialogSlider_Slider, .\000044ialogSlider_Slider) {
     background: var(--DarkGreenBG) !important;
     border: var(--Inset) !important;
     border-radius: 0 !important;
@@ -1165,36 +1165,36 @@ form._3Ule3rolhZJiBN4yNNtk1s,
 }
 
 /* Steam's newer switches and fields (achievements page, overlay) */
-[role='switch']:is(.Root, [class~="Root"]) {
+[role='switch']:is(.Root, .\000052oot) {
     width: 21px !important;
     min-width: 21px !important;
     height: 21px !important;
     border-radius: 0 !important;
     background: url('images/checkbox.png') center / 21px 21px no-repeat !important;
 }
-[role='switch'][aria-checked='true']:is(.Root, [class~="Root"]) {
+[role='switch'][aria-checked='true']:is(.Root, .\000052oot) {
     background-image: url('images/checkbox_checked.png') !important;
 }
-[role='switch']:is(.Root, [class~="Root"]) > * {
+[role='switch']:is(.Root, .\000052oot) > * {
     display: none !important;
 }
-[role='switch']:is(.Root, [class~="Root"]):hover,
-:is(.ControlBox, [class~="ControlBox"]):hover,
-:is(.ControlBox, [class~="ControlBox"]):focus-within {
+[role='switch']:is(.Root, .\000052oot):hover,
+:is(.ControlBox, .\000043ontrolBox):hover,
+:is(.ControlBox, .\000043ontrolBox):focus-within {
     outline-color: var(--BorderBright) !important;
 }
-:is(.ControlBox, [class~="ControlBox"]) {
+:is(.ControlBox, .\000043ontrolBox) {
     border-radius: 0 !important;
     box-shadow: none !important;
 }
-:is(.ControlBox, [class~="ControlBox"]):is(.Variant-inset, [class~="Variant-inset"]) {
+:is(.ControlBox, .\000043ontrolBox):is(.Variant-inset, .\000056ariant-inset) {
     background: var(--DarkGreenBG) !important;
     border: var(--Inset) !important;
 }
-:is(.ControlBox, [class~="ControlBox"]):is(.Variant-inset, [class~="Variant-inset"]) input {
+:is(.ControlBox, .\000043ontrolBox):is(.Variant-inset, .\000056ariant-inset) input {
     color: var(--OffWhite) !important;
 }
-:is(.ControlBox, [class~="ControlBox"]):is(.Variant-basic, [class~="Variant-basic"]) {
+:is(.ControlBox, .\000043ontrolBox):is(.Variant-basic, .\000056ariant-basic) {
     background: var(--LightGreenBG) !important;
     border: var(--Outset) !important;
 }
@@ -1203,10 +1203,10 @@ form._3Ule3rolhZJiBN4yNNtk1s,
 .contextMenuGameName {
     color: var(--OffWhite) !important;
 }
-:is(.contextMenuItem, [class~="contextMenuItem"]) .SVGIcon_Play {
+:is(.contextMenuItem, .\000063ontextMenuItem) .SVGIcon_Play {
     border-color: var(--Label) !important;
 }
-:is(.contextMenuItem, [class~="contextMenuItem"]) .SVGIcon_Play .playTriangle {
+:is(.contextMenuItem, .\000063ontextMenuItem) .SVGIcon_Play .playTriangle {
     fill: var(--Label) !important;
 }
 
@@ -1227,14 +1227,14 @@ form._3Ule3rolhZJiBN4yNNtk1s,
     background: rgba(62, 70, 55, 0.92) !important;
     border-top: 1px solid var(--BorderDark);
 }
-.miniProfilePlayer :is(.persona, [class~="persona"]) {
+.miniProfilePlayer :is(.persona, .\000070ersona) {
     color: var(--Label) !important;
 }
-.miniProfilePlayer.online :is(.persona, [class~="persona"]) {
+.miniProfilePlayer.online :is(.persona, .\000070ersona) {
     color: var(--OffWhite) !important;
 }
-.miniProfilePlayer:is(.ingame, [class~="ingame"]) :is(.persona, [class~="persona"]),
-.miniProfilePlayer:is(.ingame, [class~="ingame"]) :is(.gameName, [class~="gameName"]) {
+.miniProfilePlayer:is(.ingame, .\000069ngame) :is(.persona, .\000070ersona),
+.miniProfilePlayer:is(.ingame, .\000069ngame) :is(.gameName, .\000067ameName) {
     color: var(--Maize) !important;
 }
 .miniProfile .awayStatusLabel,
@@ -1256,14 +1256,14 @@ form._3Ule3rolhZJiBN4yNNtk1s,
 
 /* Menus: popup windows are sized to the menu, so the bevel stays inside.
    border-box: Steam writes the measured width back as min-width, and a border grew it each pass. */
-html :is(.contextMenu, [class~="contextMenu"]):is(.contextMenu, [class~="contextMenu"]) {
+html :is(.contextMenu, .\000063ontextMenu):is(.contextMenu, .\000063ontextMenu) {
     box-sizing: border-box !important;
     border: 1px solid !important;
     border-color: var(--BorderBright) var(--BorderDark) var(--BorderDark) var(--BorderBright) !important;
     box-shadow: none !important;
 }
 /* Etched separators */
-:is(.contextMenu, [class~="contextMenu"]) hr:is(.Separator, [class~="Separator"]) {
+:is(.contextMenu, .\000063ontextMenu) hr:is(.Separator, .\000053eparator) {
     height: 1px !important;
     background: var(--BorderDark) !important;
     border: 0 !important;
@@ -1397,7 +1397,7 @@ html :is(.contextMenu, [class~="contextMenu"]):is(.contextMenu, [class~="context
 .friendSearchInput::placeholder {
     color: var(--Label) !important;
 }
-.awayOrSnooze :is(.gameName, [class~="gameName"]),
+.awayOrSnooze :is(.gameName, .\000067ameName),
 .awayOrSnooze .richPresenceLabel {
     color: var(--DimListText) !important;
 }
@@ -1421,7 +1421,7 @@ html :is(.contextMenu, [class~="contextMenu"]):is(.contextMenu, [class~="context
 .msg .Addons svg * {
     fill: var(--OffWhite) !important;
 }
-.msg .Addons :is(.Emoticon, [class~="Emoticon"]):hover svg * {
+.msg .Addons :is(.Emoticon, .\000045moticon):hover svg * {
     fill: var(--Maize) !important;
 }
 .speakerName.SpeakerName_Online {
@@ -1444,48 +1444,48 @@ html :is(.contextMenu, [class~="contextMenu"]):is(.contextMenu, [class~="context
 }
 
 /* Emoticon and sticker picker */
-:is(.Picker, [class~="Picker"]),
-:is(.Picker, [class~="Picker"]) :is(.Item, [class~="Item"]) {
+:is(.Picker, .\000050icker),
+:is(.Picker, .\000050icker) :is(.Item, .\000049tem) {
     border-radius: 0 !important;
 }
-:is(.Picker, [class~="Picker"]) :is(.Tabs, [class~="Tabs"]) {
+:is(.Picker, .\000050icker) :is(.Tabs, .\000054abs) {
     border-color: var(--BorderDark) !important;
 }
-:is(.Picker, [class~="Picker"]) :is(.Tab, [class~="Tab"]):is(.Active, [class~="Active"]) {
+:is(.Picker, .\000050icker) :is(.Tab, .\000054ab):is(.Active, .\000041ctive) {
     border-bottom-color: var(--Maize) !important;
 }
-:is(.Picker, [class~="Picker"]) :is(.Tab, [class~="Tab"]) svg,
-:is(.Picker, [class~="Picker"]) :is(.Tab, [class~="Tab"]) svg * {
+:is(.Picker, .\000050icker) :is(.Tab, .\000054ab) svg,
+:is(.Picker, .\000050icker) :is(.Tab, .\000054ab) svg * {
     fill: var(--Label) !important;
 }
-:is(.Picker, [class~="Picker"]) :is(.Tab, [class~="Tab"]):is(.Active, [class~="Active"]) svg,
-:is(.Picker, [class~="Picker"]) :is(.Tab, [class~="Tab"]):is(.Active, [class~="Active"]) svg *,
-:is(.Picker, [class~="Picker"]) :is(.Tab, [class~="Tab"]):hover svg,
-:is(.Picker, [class~="Picker"]) :is(.Tab, [class~="Tab"]):hover svg * {
+:is(.Picker, .\000050icker) :is(.Tab, .\000054ab):is(.Active, .\000041ctive) svg,
+:is(.Picker, .\000050icker) :is(.Tab, .\000054ab):is(.Active, .\000041ctive) svg *,
+:is(.Picker, .\000050icker) :is(.Tab, .\000054ab):hover svg,
+:is(.Picker, .\000050icker) :is(.Tab, .\000054ab):hover svg * {
     fill: var(--Maize) !important;
 }
-:is(.Picker, [class~="Picker"]) .DialogInput {
+:is(.Picker, .\000050icker) .DialogInput {
     background: var(--DarkGreenBG) !important;
     border: var(--Inset) !important;
     border-radius: 0 !important;
     color: var(--OffWhite) !important;
 }
-:is(.Picker, [class~="Picker"]) :is(.Item, [class~="Item"]):hover {
+:is(.Picker, .\000050icker) :is(.Item, .\000049tem):hover {
     background: var(--LightGreenBG) !important;
 }
-:is(.Picker, [class~="Picker"]) .HoverPosition {
+:is(.Picker, .\000050icker) .HoverPosition {
     background: var(--LightGreenBG) !important;
     border: 1px solid var(--BorderDark);
     border-radius: 0 !important;
 }
-:is(.Picker, [class~="Picker"]) .HoverPosition :is(.Name, [class~="Name"]) {
+:is(.Picker, .\000050icker) .HoverPosition :is(.Name, .\00004eame) {
     color: var(--OffWhite) !important;
 }
-:is(.Picker, [class~="Picker"]) .HoverPosition .AppName {
+:is(.Picker, .\000050icker) .HoverPosition .AppName {
     color: var(--Label) !important;
 }
-:is(.Picker, [class~="Picker"]) .FilterInputContainer .DialogInput:hover,
-:is(.Picker, [class~="Picker"]) .FilterInputContainer .DialogInput:focus {
+:is(.Picker, .\000050icker) .FilterInputContainer .DialogInput:hover,
+:is(.Picker, .\000050icker) .FilterInputContainer .DialogInput:focus {
     background: var(--DarkGreenBG) !important;
 }
 .AddonPickerMessage {
@@ -1537,7 +1537,7 @@ html :is(.contextMenu, [class~="contextMenu"]):is(.contextMenu, [class~="context
 }
 
 /* Rich presence: Steam's dim green is unreadable here */
-:is(.ingame, [class~="ingame"]) .richPresenceLabel {
+:is(.ingame, .\000069ngame) .richPresenceLabel {
     color: var(--FullGreen) !important;
 }
 

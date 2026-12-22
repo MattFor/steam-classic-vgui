@@ -12,6 +12,14 @@
     "repo_name": "steam-classic-vgui"
   },
 
+  "discord_support": {
+    "inviteCodeExcludingLink": "T2yNra8A9x"
+  },
+
+  "funding": {
+    "kofi": "mattfor"
+  },
+
   "tags": ["Green", "Classic"],
 
   "Conditions": {

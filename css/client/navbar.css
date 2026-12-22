@@ -92,10 +92,18 @@
 ._3LKQ3S_yqrebeNLF6aeiog:hover,
 ._3lRfTo8Wo3phXfE1DvK6QW:hover,
 ._5wILZhsLODVwGfcJ0hKmJ:hover,
-.RtSv39ZoBOySnb8XQ5hJf:hover {
-    background-color: var(--GreenBG) !important;
-    border: var(--Outset);
-    color: #fff !important;
+.RtSv39ZoBOySnb8XQ5hJf:hover,
+.Utdt7JrpIm5JlpQmqyj1v:hover {
+    color: var(--Maize) !important;
+}
+
+._3LKQ3S_yqrebeNLF6aeiog:active,
+._3lRfTo8Wo3phXfE1DvK6QW:active,
+._5wILZhsLODVwGfcJ0hKmJ:active,
+.RtSv39ZoBOySnb8XQ5hJf:active,
+.Utdt7JrpIm5JlpQmqyj1v:active {
+    background-color: var(--DarkGreenBG) !important;
+    border: var(--Inset);
 }
 
 .RtSv39ZoBOySnb8XQ5hJf._3L1c8C0o_xXzPy26aoLBFd,
@@ -105,15 +113,6 @@
 
 .Utdt7JrpIm5JlpQmqyj1v.Playing svg.Icon {
     color: var(--Maize);
-}
-
-.Utdt7JrpIm5JlpQmqyj1v:active {
-    background: var(--DarkGreenBG) !important;
-    border: var(--Inset);
-}
-
-.Utdt7JrpIm5JlpQmqyj1v:hover {
-    background: transparent;
 }
 
 ._3LKQ3S_yqrebeNLF6aeiog svg {

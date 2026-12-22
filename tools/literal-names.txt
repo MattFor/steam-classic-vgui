@@ -1,5 +1,5 @@
 # Class names that Millennium rewrites but Steam still writes as they are. From tools/literals.py.
-# tools/bundle.py matches each by class and by attribute.
+# tools/bundle.py also matches each one as it stands.
 Active
 AddShowcase
 Alert

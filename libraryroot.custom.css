@@ -166,7 +166,7 @@ div._3m_zjRTQBqcfzCjXLXUHcR,
 ._3pS8kMrtScuY1Qf-W8tmRV ._1nfJNsQjTOXSQQyFahGnRi,
 span._2sNDjgK9EWiPLdNGkjun-w,
 button,
-:is(.DialogHeader, [class~="DialogHeader"]),
+:is(.DialogHeader, .\000044ialogHeader),
 ._2b6WkTnmJxMuX1biL7aS3C::after,
 ._1HS4twEHtDJ_8MWgJT4VBd,
 .DesktopUI ._2Sj4-UDM-dHSxtxwQ_Pwwz._2Sj4-UDM-dHSxtxwQ_Pwwz ._DialogInputContainer,
@@ -231,7 +231,7 @@ button,
     background-image: linear-gradient(var(--buttonface-master), var(--buttonbordersubtle-master));
 }
 
-img._3h-QRJGxnVOIExtHD1R0f2:is(.avatar, [class~="avatar"]) {
+img._3h-QRJGxnVOIExtHD1R0f2:is(.avatar, .\000061vatar) {
     border: none !important;
     border-radius: 0 !important;
     background-image: linear-gradient(
@@ -243,16 +243,16 @@ img._3h-QRJGxnVOIExtHD1R0f2:is(.avatar, [class~="avatar"]) {
     background-position-y: -4px !important;
 }
 
-.online img._3h-QRJGxnVOIExtHD1R0f2:is(.avatar, [class~="avatar"]),
-.awayOrSnooze img._3h-QRJGxnVOIExtHD1R0f2:is(.avatar, [class~="avatar"]) {
+.online img._3h-QRJGxnVOIExtHD1R0f2:is(.avatar, .\000061vatar),
+.awayOrSnooze img._3h-QRJGxnVOIExtHD1R0f2:is(.avatar, .\000061vatar) {
     background-image: linear-gradient(to bottom, var(--FriendsOnlineColor-master), var(--stblue-master)) !important;
 }
 
-.offline img._3h-QRJGxnVOIExtHD1R0f2:is(.avatar, [class~="avatar"]) {
+.offline img._3h-QRJGxnVOIExtHD1R0f2:is(.avatar, .\000061vatar) {
     background-image: linear-gradient(to bottom, var(--buttonface-master), var(--buttonbordersubtle-master)) !important;
 }
 
-:is(.ingame, [class~="ingame"]) img._3h-QRJGxnVOIExtHD1R0f2:is(.avatar, [class~="avatar"]) {
+:is(.ingame, .\000069ngame) img._3h-QRJGxnVOIExtHD1R0f2:is(.avatar, .\000061vatar) {
     background-image: linear-gradient(
         to bottom,
         var(--FriendsInGameColor-master),
@@ -260,7 +260,7 @@ img._3h-QRJGxnVOIExtHD1R0f2:is(.avatar, [class~="avatar"]) {
     ) !important;
 }
 
-button:is(.DialogButton, [class~="DialogButton"])._3Cdin80d-hVsakHUZboheb._3nJyYxGQ3kdwwabPmxNnMe:hover,
+button:is(.DialogButton, .\000044ialogButton)._3Cdin80d-hVsakHUZboheb._3nJyYxGQ3kdwwabPmxNnMe:hover,
 ._1EC1xjjUGqI7fqX6PVzJA3:hover,
 ._7k4qmaN8SUMvv6u-L81uk ._1b6LYWVijW-9E4YV0keDWZ:hover {
     background-color: transparent !important;
@@ -268,10 +268,10 @@ button:is(.DialogButton, [class~="DialogButton"])._3Cdin80d-hVsakHUZboheb._3nJyY
 
 ._28eIRmQ229ntDIyQXTn3Ub,
 ._3mCrTKGesl-jD-k-buQ13_,
-button:is(.DialogButton, [class~="DialogButton"]),
+button:is(.DialogButton, .\000044ialogButton),
 ._1EC1xjjUGqI7fqX6PVzJA3,
 .DialogDropDown,
-.DialogCheckbox_Container._DialogLayout._2V2nc3qHRjg_726Zc2HT28:is(.Panel, [class~="Panel"]),
+.DialogCheckbox_Container._DialogLayout._2V2nc3qHRjg_726Zc2HT28:is(.Panel, .\000050anel),
 ._23SnllqT_AqZ1C_QHcNQ4Z ._3sz4Ldugm_cV_JaHOErVR8,
 ._23SnllqT_AqZ1C_QHcNQ4Z ._29NTOneobxPjUfxHUk9N8Y ._3uMa3icVa3JTCGQKPeUikO,
 ._23SnllqT_AqZ1C_QHcNQ4Z ._29NTOneobxPjUfxHUk9N8Y ._2kWWyBO7w_F76NB8sBw86c,
@@ -283,7 +283,7 @@ button:is(.DialogButton, [class~="DialogButton"]),
 
 ._28eIRmQ229ntDIyQXTn3Ub:hover,
 ._3mCrTKGesl-jD-k-buQ13_:hover,
-button:is(.DialogButton, [class~="DialogButton"]):hover,
+button:is(.DialogButton, .\000044ialogButton):hover,
 ._1EC1xjjUGqI7fqX6PVzJA3:hover,
 .DialogDropDown:hover,
 ._23SnllqT_AqZ1C_QHcNQ4Z ._3sz4Ldugm_cV_JaHOErVR8:hover,
@@ -297,7 +297,7 @@ button:is(.DialogButton, [class~="DialogButton"]):hover,
     color: var(--label-master);
 }
 
-._1W34WpqfvufNgueNdZozwC:is(.Panel, [class~="Panel"]),
+._1W34WpqfvufNgueNdZozwC:is(.Panel, .\000050anel),
 ._1KR5XpPLCIid-SJBY4jFIp {
     color: var(--label-master) !important;
 }
@@ -319,13 +319,13 @@ button:is(.DialogButton, [class~="DialogButton"]):hover,
     background: none;
 }
 
-.PopupFullWindow :is(.TitleBar, [class~="TitleBar"]),
-.FullModalOverlay :is(.DialogContent, [class~="DialogContent"]) {
+.PopupFullWindow :is(.TitleBar, .\000054itleBar),
+.FullModalOverlay :is(.DialogContent, .\000044ialogContent) {
     background-color: transparent !important;
     background-image: none !important;
 }
 
-.FullModalOverlay :is(.DialogContent, [class~="DialogContent"]) {
+.FullModalOverlay :is(.DialogContent, .\000044ialogContent) {
     background-repeat: no-repeat !important;
     background-size: 100% 32px !important;
 }
@@ -372,7 +372,7 @@ button:is(.DialogButton, [class~="DialogButton"]):hover,
     border-radius: 2px !important;
 }
 
-._1n7Wloe5jZ6fSuvV18NNWI:is(.contextMenuItem, [class~="contextMenuItem"]),
+._1n7Wloe5jZ6fSuvV18NNWI:is(.contextMenuItem, .\000063ontextMenuItem),
 ._1n7Wloe5jZ6fSuvV18NNWI {
     color: var(--label-master);
 }
@@ -434,11 +434,11 @@ span._3rpUkswF6xc_ste4Ros_xM {
     color: var(--Text-master);
 }
 
-.OINnOU8K5HzPe2nzczpZi:is(.Panel, [class~="Panel"]) {
+.OINnOU8K5HzPe2nzczpZi:is(.Panel, .\000050anel) {
     border: 0 !important;
 }
 
-.OINnOU8K5HzPe2nzczpZi:is(.Panel, [class~="Panel"]) {
+.OINnOU8K5HzPe2nzczpZi:is(.Panel, .\000050anel) {
     background: var(--DarkGreenBG);
 }
 
@@ -592,7 +592,7 @@ div._25YVDTaClw6Y2COPsU0UaV._1vMU1vG5ZtLihr3mfXUymR {
     border: 1px solid var(--buttonborder-master);
 }
 
-.DialogDropDown._DialogInputContainer:is(.Panel, [class~="Panel"]),
+.DialogDropDown._DialogInputContainer:is(.Panel, .\000050anel),
 .DialogDropDown_CurrentDisplay,
 ._2X6Uf9dpYzWmrq3hGfefrI,
 ._3twsgFT0Ba--9DybmydSI8,
@@ -617,8 +617,8 @@ div._25YVDTaClw6Y2COPsU0UaV._1vMU1vG5ZtLihr3mfXUymR {
     background-color: transparent;
 }
 
-._20QAC4WMXm8qFE8waUT5oo ._12vo5L1hsNGdao6_ssuirS :is(.DialogTextInputBase, [class~="DialogTextInputBase"]),
-._20QAC4WMXm8qFE8waUT5oo ._12vo5L1hsNGdao6_ssuirS :is(.DialogTextInputBase, [class~="DialogTextInputBase"]):hover {
+._20QAC4WMXm8qFE8waUT5oo ._12vo5L1hsNGdao6_ssuirS :is(.DialogTextInputBase, .\000044ialogTextInputBase),
+._20QAC4WMXm8qFE8waUT5oo ._12vo5L1hsNGdao6_ssuirS :is(.DialogTextInputBase, .\000044ialogTextInputBase):hover {
     background-color: transparent !important;
 }
 
@@ -688,21 +688,6 @@ div._25YVDTaClw6Y2COPsU0UaV._1vMU1vG5ZtLihr3mfXUymR {
     background-color: rgba(56, 54, 53, 0.5);
 }
 
-._2Szzh5sKyGgnLUR870zbDE._3LKQ3S_yqrebeNLF6aeiog {
-    background: none;
-    background-position-x: 1px;
-}
-
-._2Szzh5sKyGgnLUR870zbDE._3LKQ3S_yqrebeNLF6aeiog:hover {
-    background: none;
-    background-position-x: 1px;
-}
-
-._2Szzh5sKyGgnLUR870zbDE._3LKQ3S_yqrebeNLF6aeiog:active {
-    background: none;
-    background-position-x: 1px;
-}
-
 ::placeholder {
     color: var(--label2-master) !important;
 }
@@ -728,30 +713,12 @@ div._25YVDTaClw6Y2COPsU0UaV._1vMU1vG5ZtLihr3mfXUymR {
     background-blend-mode: normal;
 }
 
-._2Szzh5sKyGgnLUR870zbDE:not(._3LKQ3S_yqrebeNLF6aeiog) {
-    border: none;
-    background: none;
-    border-top-left-radius: 0;
-    border-top-right-radius: 0;
-    border-bottom-left-radius: var(--buttonradius);
-    border-bottom-right-radius: var(--buttonradius);
-}
-
 ._1TdaAqMFadi0UTqilrkelR ._3OhUxFVlQYr9W5ThxstR8k::after {
     color: var(--label-master);
 }
 
-.RtSv39ZoBOySnb8XQ5hJf._9YK5IY219Pm_F53DAxyYp ._34bQcTHo5QKzuujoEyU1tm,
-.RtSv39ZoBOySnb8XQ5hJf._3qhGkQ5qLVNQQ-J2-uPoHt ._34bQcTHo5QKzuujoEyU1tm,
 svg._34bQcTHo5QKzuujoEyU1tm {
     color: var(--label-master);
-}
-
-.RtSv39ZoBOySnb8XQ5hJf._9YK5IY219Pm_F53DAxyYp:not(._1QQWjaXmb1eTHZpeIhQA_5):hover,
-.RtSv39ZoBOySnb8XQ5hJf._3qhGkQ5qLVNQQ-J2-uPoHt:not(._1QQWjaXmb1eTHZpeIhQA_5):hover,
-._5wILZhsLODVwGfcJ0hKmJ:hover,
-.Utdt7JrpIm5JlpQmqyj1v:not(._1QQWjaXmb1eTHZpeIhQA_5):hover {
-    background: none;
 }
 
 .DesktopUI .title-area-icon:hover,
@@ -862,7 +829,7 @@ body:not(._1UJDmU3N-pkv7oTJ_Zf9nK) {
 }
 
 ._9Ql-oVe_j8E-vsDdyVdWo.yLrDAetGoWx0GYqA6ShfS,
-.DialogCheckbox:is(.Active, [class~="Active"]) {
+.DialogCheckbox:is(.Active, .\000041ctive) {
     background-image: url('images/checkbox_active.png') !important;
 }
 
@@ -877,21 +844,21 @@ body:not(._1UJDmU3N-pkv7oTJ_Zf9nK) {
     background: transparent;
 }
 
-.HijmccPB1BKyhOwhX1EVl:is(.RadioButton, [class~="RadioButton"]):not(._3-_jME_xsuvgT3Dvq4bw_q)::before {
+.HijmccPB1BKyhOwhX1EVl:is(.RadioButton, .\000052adioButton):not(._3-_jME_xsuvgT3Dvq4bw_q)::before {
     background: none !important;
 }
 
-.HijmccPB1BKyhOwhX1EVl:is(.RadioButton, [class~="RadioButton"])::before {
+.HijmccPB1BKyhOwhX1EVl:is(.RadioButton, .\000052adioButton)::before {
     border: 1.5px solid var(--buttonface-master);
     border-radius: 100%;
 }
 
-.HijmccPB1BKyhOwhX1EVl:is(.RadioButton, [class~="RadioButton"])._3-_jME_xsuvgT3Dvq4bw_q::before {
+.HijmccPB1BKyhOwhX1EVl:is(.RadioButton, .\000052adioButton)._3-_jME_xsuvgT3Dvq4bw_q::before {
     background-color: var(--label-master);
     background-clip: content-box;
 }
 
-input.DialogInput.DialogInputPlaceholder:is(.DialogTextInputBase, [class~="DialogTextInputBase"]) {
+input.DialogInput.DialogInputPlaceholder:is(.DialogTextInputBase, .\000044ialogTextInputBase) {
     background: none;
     border: 1px solid var(--buttonborder-master);
 }
@@ -904,16 +871,16 @@ div._20QAC4WMXm8qFE8waUT5oo > div._12vo5L1hsNGdao6_ssuirS > div > input {
     background: none !important;
 }
 
-:is(.DialogContent, [class~="DialogContent"]),
+:is(.DialogContent, .\000044ialogContent),
 .DialogContentTransition {
     background: linear-gradient(to bottom, var(--dialogbg-master), var(--PropertySheetBG-master)) !important;
 }
 
-._2kwFFHckg8jvnwJfg9-la8:is(.PageListColumn, [class~="PageListColumn"]):is(.Panel, [class~="Panel"]) {
+._2kwFFHckg8jvnwJfg9-la8:is(.PageListColumn, .\000050ageListColumn):is(.Panel, .\000050anel) {
     background: linear-gradient(to bottom, var(--dialogbg-master), var(--almostBlack-master) 95%);
 }
 
-._2kwFFHckg8jvnwJfg9-la8:is(.PageListColumn, [class~="PageListColumn"]):is(.Panel, [class~="Panel"])::before {
+._2kwFFHckg8jvnwJfg9-la8:is(.PageListColumn, .\000050ageListColumn):is(.Panel, .\000050anel)::before {
     background: linear-gradient(to right, var(--buttonface2-master), var(--darkclientbg-master));
 }
 
@@ -939,11 +906,11 @@ div._20QAC4WMXm8qFE8waUT5oo > div._12vo5L1hsNGdao6_ssuirS > div > input {
     background-color: var(--label2-master);
 }
 
-._12aBP1DmpEKuMxfFuCMbiN._3C0_9jaNnt5q4FIeMdf6C9:is(.Panel, [class~="Panel"]) svg {
+._12aBP1DmpEKuMxfFuCMbiN._3C0_9jaNnt5q4FIeMdf6C9:is(.Panel, .\000050anel) svg {
     color: var(--label2-master);
 }
 
-._12aBP1DmpEKuMxfFuCMbiN._3C0_9jaNnt5q4FIeMdf6C9:is(.Panel, [class~="Panel"]):hover svg {
+._12aBP1DmpEKuMxfFuCMbiN._3C0_9jaNnt5q4FIeMdf6C9:is(.Panel, .\000050anel):hover svg {
     color: var(--label-master);
 }
 
@@ -1114,7 +1081,7 @@ div._20QAC4WMXm8qFE8waUT5oo > div._12vo5L1hsNGdao6_ssuirS > div > input {
     border-color: var(--label2-master);
 }
 
-:is(.DialogBody, [class~="DialogBody"]) a {
+:is(.DialogBody, .\000044ialogBody) a {
     color: inherit !important;
     text-decoration: underline !important;
 }
@@ -1153,12 +1120,12 @@ button._1iFnR7cGRa1kepep433pGx.h782PaUbu8xm3afLFh83E:hover svg path {
     fill: var(--Text-master) !important;
 }
 
-button._1iFnR7cGRa1kepep433pGx.h782PaUbu8xm3afLFh83E.Upr_VRmq8Pb8RWegwuVYb:is(.DialogButton, [class~="DialogButton"])._DialogLayout:is(.Secondary, [class~="Secondary"]) {
+button._1iFnR7cGRa1kepep433pGx.h782PaUbu8xm3afLFh83E.Upr_VRmq8Pb8RWegwuVYb:is(.DialogButton, .\000044ialogButton)._DialogLayout:is(.Secondary, .\000053econdary) {
     border: 3px solid var(--label-master) !important;
     border-radius: 100% !important;
 }
 
-button._1iFnR7cGRa1kepep433pGx.h782PaUbu8xm3afLFh83E.Upr_VRmq8Pb8RWegwuVYb:is(.DialogButton, [class~="DialogButton"])._DialogLayout:is(.Secondary, [class~="Secondary"]):hover {
+button._1iFnR7cGRa1kepep433pGx.h782PaUbu8xm3afLFh83E.Upr_VRmq8Pb8RWegwuVYb:is(.DialogButton, .\000044ialogButton)._DialogLayout:is(.Secondary, .\000053econdary):hover {
     border-color: var(--Text-master) !important;
 }
 
@@ -1175,7 +1142,7 @@ button._1iFnR7cGRa1kepep433pGx.h782PaUbu8xm3afLFh83E.Upr_VRmq8Pb8RWegwuVYb:is(.D
     background-color: var(--label-master);
 }
 
-.fMMMDD_7bJ5hugXub44ER:is(.Panel, [class~="Panel"]) > button:nth-child(2),
+.fMMMDD_7bJ5hugXub44ER:is(.Panel, .\000050anel) > button:nth-child(2),
 ._20v4MHXd0kP4rRu6ZTAGQU > button:nth-child(2) {
     background: linear-gradient(to bottom, #3e4637 12px, #3e4637 128px) !important;
 }
@@ -1191,7 +1158,7 @@ button._1iFnR7cGRa1kepep433pGx.h782PaUbu8xm3afLFh83E.Upr_VRmq8Pb8RWegwuVYb:is(.D
 }
 
 .SoundtrackPlayer,
-:is(.DialogContent, [class~="DialogContent"])._DialogLayout._31Kkeb6BIUOVu8QL-dgtY-,
+:is(.DialogContent, .\000044ialogContent)._DialogLayout._31Kkeb6BIUOVu8QL-dgtY-,
 ._20v4MHXd0kP4rRu6ZTAGQU {
     background-image: none !important;
     background-repeat: no-repeat !important;
@@ -1318,30 +1285,12 @@ button._1iFnR7cGRa1kepep433pGx.h782PaUbu8xm3afLFh83E.Upr_VRmq8Pb8RWegwuVYb:is(.D
     color: var(--label-master);
 }
 
-.RtSv39ZoBOySnb8XQ5hJf._3L1c8C0o_xXzPy26aoLBFd {
-    background: none !important;
-    border: none;
-    border-bottom-left-radius: var(--buttonradius);
-    border-bottom-right-radius: var(--buttonradius);
-    background-position: center !important;
-    background-repeat: no-repeat !important;
-}
-
-._2Szzh5sKyGgnLUR870zbDE.RtSv39ZoBOySnb8XQ5hJf:not(._3L1c8C0o_xXzPy26aoLBFd) {
-    border: none;
-}
-
-._2Szzh5sKyGgnLUR870zbDE.Utdt7JrpIm5JlpQmqyj1v._1nKxf9MhTV5zdB5iUjAgYb:hover {
-    background: var(--GameDetailsBlue-master) !important;
-    border-color: var(--GameDetailsBlue-master) !important;
-}
-
 ._2foCkpRXhqq0UGVE50BWqj:hover *,
 ._1TdaAqMFadi0UTqilrkelR:hover * {
     color: var(--Text-master) !important;
 }
 
-._2kwFFHckg8jvnwJfg9-la8:is(.PageListColumn, [class~="PageListColumn"]):is(.Panel, [class~="Panel"])::after {
+._2kwFFHckg8jvnwJfg9-la8:is(.PageListColumn, .\000050ageListColumn):is(.Panel, .\000050anel)::after {
     background: linear-gradient(to top, rgba(0, 0, 0, 0.3) 25%, transparent);
 }
 
@@ -1353,7 +1302,7 @@ button._1iFnR7cGRa1kepep433pGx.h782PaUbu8xm3afLFh83E.Upr_VRmq8Pb8RWegwuVYb:is(.D
     fill: var(--Text-master);
 }
 
-._1EC1xjjUGqI7fqX6PVzJA3:is(.Panel, [class~="Panel"]) {
+._1EC1xjjUGqI7fqX6PVzJA3:is(.Panel, .\000050anel) {
     color: var(--Text-master) !important;
 }
 
@@ -1365,21 +1314,21 @@ button._1iFnR7cGRa1kepep433pGx.h782PaUbu8xm3afLFh83E.Upr_VRmq8Pb8RWegwuVYb:is(.D
 .Z5iAXBkRFGnwpXsO8ANTl.Connect,
 .Z5iAXBkRFGnwpXsO8ANTl.Launch,
 .Z5iAXBkRFGnwpXsO8ANTl.PlayMusic,
-.Z5iAXBkRFGnwpXsO8ANTl:is(.Play, [class~="Play"]),
-.Z5iAXBkRFGnwpXsO8ANTl:is(.Download, [class~="Download"]),
-.Z5iAXBkRFGnwpXsO8ANTl:is(.Update, [class~="Update"]),
+.Z5iAXBkRFGnwpXsO8ANTl:is(.Play, .\000050lay),
+.Z5iAXBkRFGnwpXsO8ANTl:is(.Download, .\000044ownload),
+.Z5iAXBkRFGnwpXsO8ANTl:is(.Update, .\000055pdate),
 .Z5iAXBkRFGnwpXsO8ANTl.PreLoad,
 .Z5iAXBkRFGnwpXsO8ANTl.Resume,
 .Z5iAXBkRFGnwpXsO8ANTl.Pause,
 .Z5iAXBkRFGnwpXsO8ANTl.BorrowApp,
-.Z5iAXBkRFGnwpXsO8ANTl:is(.Stop, [class~="Stop"]),
+.Z5iAXBkRFGnwpXsO8ANTl:is(.Stop, .\000053top),
 .Z5iAXBkRFGnwpXsO8ANTl.Cancel,
-.Z5iAXBkRFGnwpXsO8ANTl:is(.Install, [class~="Install"]),
+.Z5iAXBkRFGnwpXsO8ANTl:is(.Install, .\000049nstall),
 .Z5iAXBkRFGnwpXsO8ANTl.PurchaseApp {
     background: none !important;
 }
 
-svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu,
+svg:is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_DownArrowContextMenu,
 ._3S8RX620BmLdH407KK505 .Htkkt1r5GiHi-0US69HQ_ svg,
 ._3aB-C2eTsfVtvZR5sC9N_r svg {
     fill: transparent !important;
@@ -1388,59 +1337,28 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu,
     background-repeat: no-repeat;
 }
 
-._5wILZhsLODVwGfcJ0hKmJ._1oEwirQksXfZ-3RWWslbAR {
-    background: none !important;
-}
-
-._5wILZhsLODVwGfcJ0hKmJ._1oEwirQksXfZ-3RWWslbAR:hover {
-    background: none !important;
-}
-
-._5wILZhsLODVwGfcJ0hKmJ._1oEwirQksXfZ-3RWWslbAR svg {
-    color: var(--Text-master) !important;
-}
-
-._2Szzh5sKyGgnLUR870zbDE.RtSv39ZoBOySnb8XQ5hJf {
-    background-image: none;
-    background-repeat: no-repeat !important;
-    background-position: center !important;
-}
-
-._2Szzh5sKyGgnLUR870zbDE.RtSv39ZoBOySnb8XQ5hJf:hover {
-    background-image: none !important;
-    background-color: transparent !important;
-    background-repeat: no-repeat !important;
-    background-position: center !important;
-}
-
-.RtSv39ZoBOySnb8XQ5hJf._3L1c8C0o_xXzPy26aoLBFd:hover {
-    background: none !important;
-    background-repeat: no-repeat !important;
-    background-position: center !important;
-}
-
-._3ydigb6zZAjJ0JCDgHwSYA._2AzIX5kl9k6JnxLfR5H4kX:hover svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_Play,
-._3AjoLnMNKxYmNTGTJCLfgs._3VOR2AeYATx3qSE0I-Pm-5:hover svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_Play {
+._3ydigb6zZAjJ0JCDgHwSYA._2AzIX5kl9k6JnxLfR5H4kX:hover svg:is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_Play,
+._3AjoLnMNKxYmNTGTJCLfgs._3VOR2AeYATx3qSE0I-Pm-5:hover svg:is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_Play {
     background-image: none;
 }
 
-._3ydigb6zZAjJ0JCDgHwSYA._2AzIX5kl9k6JnxLfR5H4kX svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_Download,
-._3AjoLnMNKxYmNTGTJCLfgs._3VOR2AeYATx3qSE0I-Pm-5 svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_Download {
+._3ydigb6zZAjJ0JCDgHwSYA._2AzIX5kl9k6JnxLfR5H4kX svg:is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_Download,
+._3AjoLnMNKxYmNTGTJCLfgs._3VOR2AeYATx3qSE0I-Pm-5 svg:is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_Download {
     background-image: none;
 }
 
-._3ydigb6zZAjJ0JCDgHwSYA._2AzIX5kl9k6JnxLfR5H4kX:hover svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_Download,
-._3AjoLnMNKxYmNTGTJCLfgs._3VOR2AeYATx3qSE0I-Pm-5:hover svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_Download {
+._3ydigb6zZAjJ0JCDgHwSYA._2AzIX5kl9k6JnxLfR5H4kX:hover svg:is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_Download,
+._3AjoLnMNKxYmNTGTJCLfgs._3VOR2AeYATx3qSE0I-Pm-5:hover svg:is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_Download {
     background-image: none;
 }
 
-._3ydigb6zZAjJ0JCDgHwSYA._2AzIX5kl9k6JnxLfR5H4kX svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_Pause,
-._3AjoLnMNKxYmNTGTJCLfgs._3VOR2AeYATx3qSE0I-Pm-5 svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_Pause {
+._3ydigb6zZAjJ0JCDgHwSYA._2AzIX5kl9k6JnxLfR5H4kX svg:is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_Pause,
+._3AjoLnMNKxYmNTGTJCLfgs._3VOR2AeYATx3qSE0I-Pm-5 svg:is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_Pause {
     background-image: none;
 }
 
-._3ydigb6zZAjJ0JCDgHwSYA._2AzIX5kl9k6JnxLfR5H4kX:hover svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_Pause,
-._3AjoLnMNKxYmNTGTJCLfgs._3VOR2AeYATx3qSE0I-Pm-5:hover svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_Pause {
+._3ydigb6zZAjJ0JCDgHwSYA._2AzIX5kl9k6JnxLfR5H4kX:hover svg:is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_Pause,
+._3AjoLnMNKxYmNTGTJCLfgs._3VOR2AeYATx3qSE0I-Pm-5:hover svg:is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_Pause {
     background-image: none;
 }
 
@@ -1484,13 +1402,13 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu,
     border-bottom: 1px solid var(--buttonborderdisabled-master);
 }
 
-._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, [class~="DialogBody"]) ._3lj3-GDYOlcoIFB3fFo1ko {
+._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, .\000044ialogBody) ._3lj3-GDYOlcoIFB3fFo1ko {
     background: linear-gradient(to bottom, var(--dialogbg-master), var(--almostBlack-master) 95%);
     border: 1px solid var(--buttonbordersubtle-master);
 }
 
 ._1FyBL6obxHQ2Z2CsaV2Gbz
-    :is(.DialogBody, [class~="DialogBody"])
+    :is(.DialogBody, .\000044ialogBody)
     ._3lj3-GDYOlcoIFB3fFo1ko
     .nsJRdcmwAO0dIk0dR87fv
     ._3QVsc21O3y-P2jJiD5t6-s._11Gq_4A3cMXdDfUnoeM14v {
@@ -1513,7 +1431,7 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu,
     color: var(--label2-master) !important;
 }
 
-._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, [class~="DialogBody"]) ._3ZhiKhciPyiGGxDFuGOYpc .pht3SaejGcAJEjNG8d6nd {
+._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, .\000044ialogBody) ._3ZhiKhciPyiGGxDFuGOYpc .pht3SaejGcAJEjNG8d6nd {
     background: var(--dialogbg-master);
 }
 
@@ -1780,7 +1698,7 @@ svg._17z_pd5KtnIoB7X3ydiPR6 * {
     background: var(--GreenBG) !important;
 }
 
-._2_86QNCjVvJTL3Qe6Xztx_:is(.Visible, [class~="Visible"]) {
+._2_86QNCjVvJTL3Qe6Xztx_:is(.Visible, .\000056isible) {
     background: transparent;
     border-top: var(--Inset);
 }
@@ -1815,7 +1733,7 @@ svg._17z_pd5KtnIoB7X3ydiPR6 * {
     border: var(--Inset);
 }
 
-.DeckVerifiedModalDialogClient :is(.DialogContent, [class~="DialogContent"]) {
+.DeckVerifiedModalDialogClient :is(.DialogContent, .\000044ialogContent) {
     background: var(--GreenBG) !important;
     border: var(--Outset);
 }
@@ -1835,7 +1753,7 @@ svg._17z_pd5KtnIoB7X3ydiPR6 * {
 }
 
 ._3qDWQGB0rtwM3qpXTb11Q- svg,
-._3qDWQGB0rtwM3qpXTb11Q- :is(.SVGIcon_Button, [class~="SVGIcon_Button"]) path,
+._3qDWQGB0rtwM3qpXTb11Q- :is(.SVGIcon_Button, .\000053VGIcon_Button) path,
 ._3qDWQGB0rtwM3qpXTb11Q- .zvLq1GUCH3yLuqv_TXBJ1 {
     fill: currentColor !important;
     color: inherit !important;
@@ -2105,12 +2023,12 @@ svg._17z_pd5KtnIoB7X3ydiPR6 * {
     background-color: var(--DarkGreenBG) !important;
 }
 
-._1yWgPveQ73QeYCdLcs6oFQ .LikeButton.CanClick :is(.Count, [class~="Count"]),
+._1yWgPveQ73QeYCdLcs6oFQ .LikeButton.CanClick :is(.Count, .\000043ount),
 ._1yWgPveQ73QeYCdLcs6oFQ .LikeButton.CanClick path {
     color: var(--DimListText);
 }
 
-._1yWgPveQ73QeYCdLcs6oFQ .LikeButton :is(.Count, [class~="Count"]),
+._1yWgPveQ73QeYCdLcs6oFQ .LikeButton :is(.Count, .\000043ount),
 ._1yWgPveQ73QeYCdLcs6oFQ .LikeIcon path {
     color: var(--Maize);
 }
@@ -2353,12 +2271,12 @@ svg._17z_pd5KtnIoB7X3ydiPR6 * {
     filter: var(--DisabledText1Filter);
 }
 
-._3lh8aaHNMcFvupuNhQDfFt ._1GfHtX6GRZ_5BukahmkQp4 ._3AoQ6Gu9jJ6BCK8TiMic30:is(.Selected, [class~="Selected"]),
+._3lh8aaHNMcFvupuNhQDfFt ._1GfHtX6GRZ_5BukahmkQp4 ._3AoQ6Gu9jJ6BCK8TiMic30:is(.Selected, .\000053elected),
 ._3lh8aaHNMcFvupuNhQDfFt ._1GfHtX6GRZ_5BukahmkQp4 ._3AoQ6Gu9jJ6BCK8TiMic30:active {
     filter: var(--MaizeFilter);
 }
 
-._3lh8aaHNMcFvupuNhQDfFt ._1GfHtX6GRZ_5BukahmkQp4:has(:is(.Selected, [class~="Selected"])),
+._3lh8aaHNMcFvupuNhQDfFt ._1GfHtX6GRZ_5BukahmkQp4:has(:is(.Selected, .\000053elected)),
 ._3lh8aaHNMcFvupuNhQDfFt ._1GfHtX6GRZ_5BukahmkQp4:active {
     border: var(--Inset);
     background-color: var(--DarkGreenBG);
@@ -2457,8 +2375,8 @@ svg._17z_pd5KtnIoB7X3ydiPR6 * {
     text-transform: none;
 }
 
-._3eEbSktrstBdLk0dVpnKVI:is(.Selected, [class~="Selected"]),
-._3Ebb3ha_Q86-lxguhjfyE1:is(.Selected, [class~="Selected"]):hover {
+._3eEbSktrstBdLk0dVpnKVI:is(.Selected, .\000053elected),
+._3Ebb3ha_Q86-lxguhjfyE1:is(.Selected, .\000053elected):hover {
     background: var(--DarkGreenBG);
     border: var(--Inset);
 }
@@ -2510,7 +2428,7 @@ svg._17z_pd5KtnIoB7X3ydiPR6 * {
     border: var(--Inset);
 }
 
-.gioyPMOZttYFcnmgLnsWf :is(.SVGIcon_Button, [class~="SVGIcon_Button"]) line {
+.gioyPMOZttYFcnmgLnsWf :is(.SVGIcon_Button, .\000053VGIcon_Button) line {
     fill: currentColor !important;
     stroke: currentColor !important;
 }
@@ -2546,13 +2464,13 @@ svg._17z_pd5KtnIoB7X3ydiPR6 * {
     display: none;
 }
 
-._37Lk82ESPo7El4__sqZgOV :is(.Unlocked, [class~="Unlocked"]) {
+._37Lk82ESPo7El4__sqZgOV :is(.Unlocked, .\000055nlocked) {
     background: var(--DarkGreenBG);
     border: var(--Inset);
     color: var(--Label);
 }
 
-._37Lk82ESPo7El4__sqZgOV :is(.Unlocked, [class~="Unlocked"]) ._1eZi9D2dwrPAL_LgwE0KVv {
+._37Lk82ESPo7El4__sqZgOV :is(.Unlocked, .\000055nlocked) ._1eZi9D2dwrPAL_LgwE0KVv {
     color: var(--Maize);
     border: none;
 }
@@ -2611,7 +2529,7 @@ svg._17z_pd5KtnIoB7X3ydiPR6 * {
     background: var(--OffWhite) !important;
 }
 
-:is(.Selected, [class~="Selected"]) ._2tyaVs9BpqcW068aaOrO56,
+:is(.Selected, .\000053elected) ._2tyaVs9BpqcW068aaOrO56,
 ._30KGSfPjPskFlnrSxBfkiK:hover ._2tyaVs9BpqcW068aaOrO56 {
     background: var(--OffWhite) !important;
 }
@@ -2664,7 +2582,7 @@ svg._17z_pd5KtnIoB7X3ydiPR6 * {
     display: none;
 }
 
-._170Npw5h84elypMSQ8zNDI ._1bqGAcZx1C71VYj14hz0po:hover :is(.SVGIcon_Button, [class~="SVGIcon_Button"]) {
+._170Npw5h84elypMSQ8zNDI ._1bqGAcZx1C71VYj14hz0po:hover :is(.SVGIcon_Button, .\000053VGIcon_Button) {
     fill: var(--Maize);
 }
 
@@ -2714,7 +2632,7 @@ svg._17z_pd5KtnIoB7X3ydiPR6 * {
     fill: var(--OffWhite);
 }
 
-:is(.Extended, [class~="Extended"]) ._1TxHdzOt3OD9ikR3xIseKe {
+:is(.Extended, .\000045xtended) ._1TxHdzOt3OD9ikR3xIseKe {
     background-color: var(--DarkGreenBG) !important;
     border: var(--Inset);
 }
@@ -2775,7 +2693,7 @@ svg._17z_pd5KtnIoB7X3ydiPR6 * {
     box-shadow: none;
 }
 
-._1UBpAXP408Ez_L_mXhW5Q9._2-O4ZG0KrnSrzISHBKctFQ :is(.CloudError, [class~="CloudError"]) {
+._1UBpAXP408Ez_L_mXhW5Q9._2-O4ZG0KrnSrzISHBKctFQ :is(.CloudError, .\000043loudError) {
     background: transparent;
     color: var(--Maize);
 }
@@ -2828,7 +2746,7 @@ svg._17z_pd5KtnIoB7X3ydiPR6 * {
     border-radius: 0%;
 }
 
-.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl:is(.Play, [class~="Play"]) {
+.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl:is(.Play, .\000050lay) {
     text-transform: none;
 }
 
@@ -2837,7 +2755,7 @@ svg._17z_pd5KtnIoB7X3ydiPR6 * {
     color: var(--Maize);
 }
 
-.DesktopUI :is(.contextMenuItem, [class~="contextMenuItem"]):hover {
+.DesktopUI :is(.contextMenuItem, .\000063ontextMenuItem):hover {
     color: var(--Maize);
     background: transparent;
 }
@@ -2849,14 +2767,14 @@ svg._17z_pd5KtnIoB7X3ydiPR6 * {
 
 /* css/library/home.css */
 /* Disable tilt on hover =====================================================================*/
-._54PuCatl_tYG836TOs4Mv .WYgDg9NyCcMIVuMyZ_NBC:hover:not(:is(.Landscape, [class~="Landscape"])) {
+._54PuCatl_tYG836TOs4Mv .WYgDg9NyCcMIVuMyZ_NBC:hover:not(:is(.Landscape, .\00004candscape)) {
     transform: rotateX(0deg) translateZ(0px);
     box-shadow: none;
     filter: brightness(1) contrast(1) saturate(1);
 }
 
 /* Disable zoom & shine =====================================================================*/
-._54PuCatl_tYG836TOs4Mv .WYgDg9NyCcMIVuMyZ_NBC:hover:not(:is(.Portrait, [class~="Portrait"])) img {
+._54PuCatl_tYG836TOs4Mv .WYgDg9NyCcMIVuMyZ_NBC:hover:not(:is(.Portrait, .\000050ortrait)) img {
     transform: scale(1) !important;
     filter: brightness(1) contrast(1) saturate(1) !important;
 }
@@ -3020,7 +2938,7 @@ svg._17z_pd5KtnIoB7X3ydiPR6 * {
     box-shadow: none;
 }
 
-:is(.Draggable, [class~="Draggable"]):is(.HoversEnabled, [class~="HoversEnabled"]):not(.cooZdx-qHovBnYBsOuBdr):hover ._2jj5TjFhHD1lvxMlpJYek6 {
+:is(.Draggable, .\000044raggable):is(.HoversEnabled, .\000048oversEnabled):not(.cooZdx-qHovBnYBsOuBdr):hover ._2jj5TjFhHD1lvxMlpJYek6 {
     transform: translateZ(0);
 }
 
@@ -3096,7 +3014,7 @@ svg._17z_pd5KtnIoB7X3ydiPR6 * {
     box-shadow: none;
 }
 
-button:is(.DialogButton, [class~="DialogButton"]).MXh6nju1KU9_oaQCaR06e::before {
+button:is(.DialogButton, .\000044ialogButton).MXh6nju1KU9_oaQCaR06e::before {
     box-shadow: none;
 }
 
@@ -3105,16 +3023,16 @@ button:is(.DialogButton, [class~="DialogButton"]).MXh6nju1KU9_oaQCaR06e::before 
     box-shadow: none;
 }
 
-._54PuCatl_tYG836TOs4Mv .WYgDg9NyCcMIVuMyZ_NBC:is(.Portrait, [class~="Portrait"]) {
+._54PuCatl_tYG836TOs4Mv .WYgDg9NyCcMIVuMyZ_NBC:is(.Portrait, .\000050ortrait) {
     border: var(--Inset);
     box-shadow: none;
 }
 
-._54PuCatl_tYG836TOs4Mv .WYgDg9NyCcMIVuMyZ_NBC:is(.Landscape, [class~="Landscape"]) {
+._54PuCatl_tYG836TOs4Mv .WYgDg9NyCcMIVuMyZ_NBC:is(.Landscape, .\00004candscape) {
     box-shadow: none;
 }
 
-._2IYf7aM4eYQ2Oh-ntmzHbm :is(.Landscape, [class~="Landscape"]) {
+._2IYf7aM4eYQ2Oh-ntmzHbm :is(.Landscape, .\00004candscape) {
     border: var(--Inset);
     border-bottom: none;
 }
@@ -3146,31 +3064,31 @@ button:is(.DialogButton, [class~="DialogButton"]).MXh6nju1KU9_oaQCaR06e::before 
     box-shadow: none;
 }
 
-._3AjoLnMNKxYmNTGTJCLfgs.PlayMusic:not(:is(.Disabled, [class~="Disabled"])),
-._3AjoLnMNKxYmNTGTJCLfgs.DownloadArrow:not(:is(.Disabled, [class~="Disabled"])) {
+._3AjoLnMNKxYmNTGTJCLfgs.PlayMusic:not(:is(.Disabled, .\000044isabled)),
+._3AjoLnMNKxYmNTGTJCLfgs.DownloadArrow:not(:is(.Disabled, .\000044isabled)) {
     background: var(--LightGreenBG);
     box-shadow: none;
     border-radius: 0%;
     border: var(--Outset);
 }
 
-._54PuCatl_tYG836TOs4Mv ._3AjoLnMNKxYmNTGTJCLfgs.PlayMusic:not(:is(.Disabled, [class~="Disabled"])):hover,
-._54PuCatl_tYG836TOs4Mv ._3AjoLnMNKxYmNTGTJCLfgs.DownloadArrow:not(:is(.Disabled, [class~="Disabled"])):not(.PlayMusic):hover {
+._54PuCatl_tYG836TOs4Mv ._3AjoLnMNKxYmNTGTJCLfgs.PlayMusic:not(:is(.Disabled, .\000044isabled)):hover,
+._54PuCatl_tYG836TOs4Mv ._3AjoLnMNKxYmNTGTJCLfgs.DownloadArrow:not(:is(.Disabled, .\000044isabled)):not(.PlayMusic):hover {
     background: var(--LightGreenBG);
 }
 
-._3AjoLnMNKxYmNTGTJCLfgs.PlayMusic:not(:is(.Disabled, [class~="Disabled"])) svg,
-._3AjoLnMNKxYmNTGTJCLfgs.DownloadArrow:not(:is(.Disabled, [class~="Disabled"])) svg {
+._3AjoLnMNKxYmNTGTJCLfgs.PlayMusic:not(:is(.Disabled, .\000044isabled)) svg,
+._3AjoLnMNKxYmNTGTJCLfgs.DownloadArrow:not(:is(.Disabled, .\000044isabled)) svg {
     fill: var(--OffWhite);
     transition: none;
 }
 
-._54PuCatl_tYG836TOs4Mv ._3AjoLnMNKxYmNTGTJCLfgs.PlayMusic:not(:is(.Disabled, [class~="Disabled"])):hover svg {
+._54PuCatl_tYG836TOs4Mv ._3AjoLnMNKxYmNTGTJCLfgs.PlayMusic:not(:is(.Disabled, .\000044isabled)):hover svg {
     fill: var(--Maize);
     transform: scale(1);
 }
 
-._54PuCatl_tYG836TOs4Mv ._3AjoLnMNKxYmNTGTJCLfgs.DownloadArrow:not(:is(.Disabled, [class~="Disabled"])):not(.PlayMusic):hover svg {
+._54PuCatl_tYG836TOs4Mv ._3AjoLnMNKxYmNTGTJCLfgs.DownloadArrow:not(:is(.Disabled, .\000044isabled)):not(.PlayMusic):hover svg {
     color: var(--Maize);
     transform: scale(0.9);
 }
@@ -3404,7 +3322,7 @@ button:is(.DialogButton, [class~="DialogButton"]).MXh6nju1KU9_oaQCaR06e::before 
     color: var(--OffWhite);
     transition: none;
 }
-._33bWWYKdaxI_uMvK0TPjm4 ._3vDq3loNLE6O8iHtj6rOfX:is(.Disabled, [class~="Disabled"]) ._25n_zgE_sgrYzl4G-YE8VN {
+._33bWWYKdaxI_uMvK0TPjm4 ._3vDq3loNLE6O8iHtj6rOfX:is(.Disabled, .\000044isabled) ._25n_zgE_sgrYzl4G-YE8VN {
     background: var(--DarkGreenBG) !important;
     filter: saturate(1);
     color: var(--DisabledText1);
@@ -3527,7 +3445,7 @@ button:is(.DialogButton, [class~="DialogButton"]).MXh6nju1KU9_oaQCaR06e::before 
 
 /* Up Next & Scheduled =====================================================================*/
 
-.qq2xItSXjpCsNrcxyPJtO .TitleAndCount :is(.TitleBar, [class~="TitleBar"]),
+.qq2xItSXjpCsNrcxyPJtO .TitleAndCount :is(.TitleBar, .\000054itleBar),
 .mw7VZNUZJWOhSrh3-kiym .TitleAndCount [Class*='Title'] {
     color: var(--OffWhite);
 }
@@ -3675,8 +3593,8 @@ button:is(.DialogButton, [class~="DialogButton"]).MXh6nju1KU9_oaQCaR06e::before 
     background-color: var(--DarkGreenBG);
 }
 
-._1c7FWVusLDkD_Lv6ZB0uTY .ContentHubMainCarouselCapsule .RightColumn .TrackListContainer :is(.Disc, [class~="Disc"]),
-._1c7FWVusLDkD_Lv6ZB0uTY .ContentHubMainCarouselCapsule .RightColumn .TrackListContainer .TrackListing:is(.Playing, [class~="Playing"]),
+._1c7FWVusLDkD_Lv6ZB0uTY .ContentHubMainCarouselCapsule .RightColumn .TrackListContainer :is(.Disc, .\000044isc),
+._1c7FWVusLDkD_Lv6ZB0uTY .ContentHubMainCarouselCapsule .RightColumn .TrackListContainer .TrackListing:is(.Playing, .\000050laying),
 ._1c7FWVusLDkD_Lv6ZB0uTY .ContentHubMainCarouselCapsule .RightColumn .TrackListContainer .TrackListing:hover {
     border: var(--Outset);
     background: var(--GreenBG);
@@ -3702,7 +3620,7 @@ button._1iFnR7cGRa1kepep433pGx:active {
 
 /* css/misc/launchopt.css */
 .LclHwcOfHFpwObYMD1HLa,
-:is(.DialogContent, [class~="DialogContent"]) {
+:is(.DialogContent, .\000044ialogContent) {
     background: var(--GreenBG);
     border: var(--Outset);
 }
@@ -3763,7 +3681,7 @@ button._1iFnR7cGRa1kepep433pGx:active {
     background: var(--LightGreenBG);
 }
 
-.zhaKeChn9HPNSMtk0ami_ .kOsdHFGVApmVzmcTgOixo button:is(.DialogButton, [class~="DialogButton"]):hover::before {
+.zhaKeChn9HPNSMtk0ami_ .kOsdHFGVApmVzmcTgOixo button:is(.DialogButton, .\000044ialogButton):hover::before {
     display: none;
 }
 
@@ -3823,19 +3741,19 @@ button._1iFnR7cGRa1kepep433pGx:active {
     background-color: var(--DarkGreenBG);
 }
 
-._39nnaT_CLE0m_WXVIrAwaG :is(.Comment, [class~="Comment"]) .CommentHeader .CommentTime {
+._39nnaT_CLE0m_WXVIrAwaG :is(.Comment, .\000043omment) .CommentHeader .CommentTime {
     color: var(--Label);
 }
 
-._39nnaT_CLE0m_WXVIrAwaG :is(.Comment, [class~="Comment"]) .CommentBody .CommentText {
+._39nnaT_CLE0m_WXVIrAwaG :is(.Comment, .\000043omment) .CommentBody .CommentText {
     color: var(--OffWhite);
 }
 
-._39nnaT_CLE0m_WXVIrAwaG :is(.Comment, [class~="Comment"]) .CommentBody .CommentControls .CommentRatingButton .CommentRating {
+._39nnaT_CLE0m_WXVIrAwaG :is(.Comment, .\000043omment) .CommentBody .CommentControls .CommentRatingButton .CommentRating {
     color: inherit;
 }
 
-._39nnaT_CLE0m_WXVIrAwaG :is(.Comment, [class~="Comment"]) .CommentBody .CommentControls .CommentRatingButton {
+._39nnaT_CLE0m_WXVIrAwaG :is(.Comment, .\000043omment) .CommentBody .CommentControls .CommentRatingButton {
     color: var(--DimListText);
     background: var(--GreenBG);
     border: var(--Outset);
@@ -3843,30 +3761,30 @@ button._1iFnR7cGRa1kepep433pGx:active {
     transition: none;
 }
 
-._39nnaT_CLE0m_WXVIrAwaG :is(.Comment, [class~="Comment"]) .CommentBody .CommentControls .CommentRatingButton:hover {
+._39nnaT_CLE0m_WXVIrAwaG :is(.Comment, .\000043omment) .CommentBody .CommentControls .CommentRatingButton:hover {
     color: var(--OffWhite);
     background: var(--GreenBG);
 }
 
 /* Hopeful wishing that they eventually add :has support lol */
-._39nnaT_CLE0m_WXVIrAwaG :is(.Comment, [class~="Comment"]) .CommentBody .CommentControls .CommentRatingButton:has(.UserRated),
-._39nnaT_CLE0m_WXVIrAwaG :is(.Comment, [class~="Comment"]) .CommentBody .CommentControls .CommentRatingButton:active {
+._39nnaT_CLE0m_WXVIrAwaG :is(.Comment, .\000043omment) .CommentBody .CommentControls .CommentRatingButton:has(.UserRated),
+._39nnaT_CLE0m_WXVIrAwaG :is(.Comment, .\000043omment) .CommentBody .CommentControls .CommentRatingButton:active {
     color: var(--Maize);
     background: var(--DarkGreenBG);
     border: var(--Inset);
 }
 
-._39nnaT_CLE0m_WXVIrAwaG :is(.Comment, [class~="Comment"]) .CommentBody .CommentControls .CommentRatingButton .UserRated {
+._39nnaT_CLE0m_WXVIrAwaG :is(.Comment, .\000043omment) .CommentBody .CommentControls .CommentRatingButton .UserRated {
     color: var(--Maize);
 }
 
-._39nnaT_CLE0m_WXVIrAwaG :is(.Comment, [class~="Comment"]) .CommentBody .CommentControls .CommentRating svg path {
+._39nnaT_CLE0m_WXVIrAwaG :is(.Comment, .\000043omment) .CommentBody .CommentControls .CommentRating svg path {
     fill: currentColor;
     stroke: currentColor;
     color: inherit;
 }
 
-._39nnaT_CLE0m_WXVIrAwaG :is(.Comment, [class~="Comment"]) .CommentBody .CommentControls .CommentRating svg {
+._39nnaT_CLE0m_WXVIrAwaG :is(.Comment, .\000043omment) .CommentBody .CommentControls .CommentRating svg {
     opacity: 1 !important;
 }
 
@@ -3899,30 +3817,30 @@ button._1iFnR7cGRa1kepep433pGx:active {
     color: var(--Maize);
 }
 
-._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, [class~="DialogBody"]) ._3zuICQ63IRympzZ6qgs-5O {
+._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, .\000044ialogBody) ._3zuICQ63IRympzZ6qgs-5O {
     color: var(--OffWhite);
     text-transform: none;
     font-size: 20px;
 }
 
-._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, [class~="DialogBody"]) ._1KmR8MOpvgQ9OO2AmwOCca {
+._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, .\000044ialogBody) ._1KmR8MOpvgQ9OO2AmwOCca {
     color: var(--Maize);
 }
 
-._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, [class~="DialogBody"]) ._3lj3-GDYOlcoIFB3fFo1ko {
+._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, .\000044ialogBody) ._3lj3-GDYOlcoIFB3fFo1ko {
     background: var(--DarkGreenBG);
     border: var(--Inset);
     border-radius: 0%;
 }
 
-._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, [class~="DialogBody"]) ._3sXdOJ9DEh5zdS54_ptwgW {
+._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, .\000044ialogBody) ._3sXdOJ9DEh5zdS54_ptwgW {
     border: 1px transparent;
     box-shadow: none;
     background: var(--DarkGreenBG);
 }
 
-._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, [class~="DialogBody"]) ._3sXdOJ9DEh5zdS54_ptwgW ._1SKB0Xc7OpWlOlr-wSi8ho,
-._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, [class~="DialogBody"]) ._3sXdOJ9DEh5zdS54_ptwgW ._1SKB0Xc7OpWlOlr-wSi8ho:hover {
+._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, .\000044ialogBody) ._3sXdOJ9DEh5zdS54_ptwgW ._1SKB0Xc7OpWlOlr-wSi8ho,
+._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, .\000044ialogBody) ._3sXdOJ9DEh5zdS54_ptwgW ._1SKB0Xc7OpWlOlr-wSi8ho:hover {
     background: var(--GreenBG);
     border: var(--Outset);
     text-transform: none;
@@ -3930,28 +3848,28 @@ button._1iFnR7cGRa1kepep433pGx:active {
     border-right: none;
 }
 
-._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, [class~="DialogBody"]) ._3sXdOJ9DEh5zdS54_ptwgW ._1SKB0Xc7OpWlOlr-wSi8ho:first-of-type {
+._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, .\000044ialogBody) ._3sXdOJ9DEh5zdS54_ptwgW ._1SKB0Xc7OpWlOlr-wSi8ho:first-of-type {
     border-left: var(--Outset);
 }
 
-._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, [class~="DialogBody"]) ._3sXdOJ9DEh5zdS54_ptwgW ._1SKB0Xc7OpWlOlr-wSi8ho:nth-of-type(4) {
+._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, .\000044ialogBody) ._3sXdOJ9DEh5zdS54_ptwgW ._1SKB0Xc7OpWlOlr-wSi8ho:nth-of-type(4) {
     border-right: var(--Outset);
 }
 
-._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, [class~="DialogBody"]) ._3sXdOJ9DEh5zdS54_ptwgW ._2nXS1OQvhODwzoAc75AEKR {
+._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, .\000044ialogBody) ._3sXdOJ9DEh5zdS54_ptwgW ._2nXS1OQvhODwzoAc75AEKR {
     border-left: var(--Inset);
     border-bottom: var(--Inset);
     margin: 0;
 }
 
-._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, [class~="DialogBody"]) ._3sXdOJ9DEh5zdS54_ptwgW ._2tvvLzzndDzD9b0ORuVNjk {
+._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, .\000044ialogBody) ._3sXdOJ9DEh5zdS54_ptwgW ._2tvvLzzndDzD9b0ORuVNjk {
     border-right: var(--Inset);
     border-bottom: var(--Inset);
     margin: 0;
 }
 
-._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, [class~="DialogBody"]) ._3sXdOJ9DEh5zdS54_ptwgW a,
-._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, [class~="DialogBody"]) ._3sXdOJ9DEh5zdS54_ptwgW .dR1gzt2Xg4CjsE9T0Q4Lc {
+._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, .\000044ialogBody) ._3sXdOJ9DEh5zdS54_ptwgW a,
+._1FyBL6obxHQ2Z2CsaV2Gbz :is(.DialogBody, .\000044ialogBody) ._3sXdOJ9DEh5zdS54_ptwgW .dR1gzt2Xg4CjsE9T0Q4Lc {
     border-bottom: var(--Inset);
     margin: 0;
 }
@@ -3974,7 +3892,7 @@ button._1iFnR7cGRa1kepep433pGx:active {
     color: var(--Maize);
 }
 
-.BRmrC-jnwpXqye4oYB21C button:is(.DialogButton, [class~="DialogButton"]) {
+.BRmrC-jnwpXqye4oYB21C button:is(.DialogButton, .\000044ialogButton) {
     background: transparent;
     color: var(--OffWhite);
 }
@@ -3984,12 +3902,12 @@ button._1iFnR7cGRa1kepep433pGx:active {
     -webkit-mask-image: none;
 }
 
-:is(.DialogBody, [class~="DialogBody"]) a {
+:is(.DialogBody, .\000044ialogBody) a {
     text-decoration: underline;
     color: var(--Label);
 }
 
-:is(.DialogBody, [class~="DialogBody"]) a:hover {
+:is(.DialogBody, .\000044ialogBody) a:hover {
     color: var(--Maize);
 }
 
@@ -4179,22 +4097,22 @@ button._1iFnR7cGRa1kepep433pGx:active {
     gap: 0;
 }
 
-._2rxrVvbku0AC8Qbequ4-z9 button:is(.DialogButton, [class~="DialogButton"]) svg {
+._2rxrVvbku0AC8Qbequ4-z9 button:is(.DialogButton, .\000044ialogButton) svg {
     color: inherit;
 }
 
-._2rxrVvbku0AC8Qbequ4-z9 ._2X_ZpO2X_CIOIEfml3ZTcX button:is(.DialogButton, [class~="DialogButton"]).Search {
+._2rxrVvbku0AC8Qbequ4-z9 ._2X_ZpO2X_CIOIEfml3ZTcX button:is(.DialogButton, .\000044ialogButton).Search {
     margin: 0;
     width: 44px;
     justify-content: center;
     padding: 0;
 }
-._2rxrVvbku0AC8Qbequ4-z9 ._2X_ZpO2X_CIOIEfml3ZTcX button:is(.DialogButton, [class~="DialogButton"]) {
+._2rxrVvbku0AC8Qbequ4-z9 ._2X_ZpO2X_CIOIEfml3ZTcX button:is(.DialogButton, .\000044ialogButton) {
     margin: 10px 0 0 0;
     border-bottom: none !important;
 }
 
-._2rxrVvbku0AC8Qbequ4-z9 ._2X_ZpO2X_CIOIEfml3ZTcX button:is(.DialogButton, [class~="DialogButton"]):is(.Selected, [class~="Selected"]) {
+._2rxrVvbku0AC8Qbequ4-z9 ._2X_ZpO2X_CIOIEfml3ZTcX button:is(.DialogButton, .\000044ialogButton):is(.Selected, .\000053elected) {
     color: var(--Maize) !important;
     margin-top: 5px;
     position: relative;
@@ -4355,7 +4273,7 @@ button._1iFnR7cGRa1kepep433pGx:active {
 ._5wILZhsLODVwGfcJ0hKmJ,
 .RtSv39ZoBOySnb8XQ5hJf,
 .Utdt7JrpIm5JlpQmqyj1v,
-.Utdt7JrpIm5JlpQmqyj1v:is(.Playing, [class~="Playing"]) {
+.Utdt7JrpIm5JlpQmqyj1v:is(.Playing, .\000050laying) {
     background-color: var(--GreenBG) !important;
     border: var(--Outset);
     border-radius: 0%;
@@ -4376,10 +4294,18 @@ button._1iFnR7cGRa1kepep433pGx:active {
 ._3LKQ3S_yqrebeNLF6aeiog:hover,
 ._3lRfTo8Wo3phXfE1DvK6QW:hover,
 ._5wILZhsLODVwGfcJ0hKmJ:hover,
-.RtSv39ZoBOySnb8XQ5hJf:hover {
-    background-color: var(--GreenBG) !important;
-    border: var(--Outset);
-    color: #fff !important;
+.RtSv39ZoBOySnb8XQ5hJf:hover,
+.Utdt7JrpIm5JlpQmqyj1v:hover {
+    color: var(--Maize) !important;
+}
+
+._3LKQ3S_yqrebeNLF6aeiog:active,
+._3lRfTo8Wo3phXfE1DvK6QW:active,
+._5wILZhsLODVwGfcJ0hKmJ:active,
+.RtSv39ZoBOySnb8XQ5hJf:active,
+.Utdt7JrpIm5JlpQmqyj1v:active {
+    background-color: var(--DarkGreenBG) !important;
+    border: var(--Inset);
 }
 
 .RtSv39ZoBOySnb8XQ5hJf._3L1c8C0o_xXzPy26aoLBFd,
@@ -4387,17 +4313,8 @@ button._1iFnR7cGRa1kepep433pGx:active {
     color: var(--Maize) !important;
 }
 
-.Utdt7JrpIm5JlpQmqyj1v:is(.Playing, [class~="Playing"]) svg:is(.Icon, [class~="Icon"]) {
+.Utdt7JrpIm5JlpQmqyj1v:is(.Playing, .\000050laying) svg:is(.Icon, .\000049con) {
     color: var(--Maize);
-}
-
-.Utdt7JrpIm5JlpQmqyj1v:active {
-    background: var(--DarkGreenBG) !important;
-    border: var(--Inset);
-}
-
-.Utdt7JrpIm5JlpQmqyj1v:hover {
-    background: transparent;
 }
 
 ._3LKQ3S_yqrebeNLF6aeiog svg {
@@ -4421,7 +4338,7 @@ button._1iFnR7cGRa1kepep433pGx:active {
     color: var(--OffWhite);
     font-weight: 100;
 }
-._3yD46y5pd3zOGR7CzKs0mC:is(.ingame, [class~="ingame"]) div {
+._3yD46y5pd3zOGR7CzKs0mC:is(.ingame, .\000069ngame) div {
     color: var(--Maize);
     font-weight: 100;
 }
@@ -4542,7 +4459,7 @@ input[type='radio']:focus {
     outline: transparent;
 }
 
-:is(.DialogBodyText, [class~="DialogBodyText"]) {
+:is(.DialogBodyText, .\000044ialogBodyText) {
     color: var(--OffWhite);
 }
 
@@ -4555,7 +4472,7 @@ input[type='radio']:focus {
     background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAVCAYAAACpF6WWAAABhGlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw0AcxV/TSkUqBe0g4pChOtlFRRxLFYtgobQVWnUwufQLmjQkKS6OgmvBwY/FqoOLs64OroIg+AHi7OCk6CIl/i8ptIjx4Lgf7+497t4BQqvGVDMQB1TNMjLJhJgvrIrBV/gRQBgihiRm6qnsYg6e4+sePr7exXiW97k/x6BSNBngE4njTDcs4g3i2U1L57xPHGEVSSE+J5406ILEj1yXXX7jXHZY4JkRI5eZJ44Qi+UelnuYVQyVeIY4qqga5Qt5lxXOW5zVWoN17slfGCpqK1mu0xxDEktIIU0dyWigihosxGjVSDGRof2Eh3/U8afJJZOrCkaOBdShQnL84H/wu1uzND3lJoUSQN+LbX+MA8FdoN207e9j226fAP5n4Err+ustYO6T9GZXix4B4W3g4rqryXvA5Q4w8qRLhuRIfppCqQS8n9E3FYDhW2Bgze2ts4/TByBHXS3fAAeHwESZstc93t3f29u/Zzr9/QBxkHKmIgHJ5AAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB+gDBA8nIBT2C1gAAABaSURBVDjLY2AY0YARmVOQEZ/JwMAwjQxzsibMWDgdxmFBk5yGroAQQHLIdFwK/pPjXXR9TLQI01FDRw0dNRQtLzOQmPdRAHqBksXAwDCtICOe1JIqi2EUwAAAwMkWMIiZzjgAAAAASUVORK5CYII=) !important;
 }
 
-.DialogCheckbox:is(.Active, [class~="Active"]) {
+.DialogCheckbox:is(.Active, .\000041ctive) {
     box-shadow: none;
     border-radius: 0%;
     background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAVCAYAAACpF6WWAAABhGlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw0AcxV/TSkUqBe0g4pChOtlFRRxLFYtgobQVWnUwufQLmjQkKS6OgmvBwY/FqoOLs64OroIg+AHi7OCk6CIl/i8ptIjx4Lgf7+497t4BQqvGVDMQB1TNMjLJhJgvrIrBV/gRQBgihiRm6qnsYg6e4+sePr7exXiW97k/x6BSNBngE4njTDcs4g3i2U1L57xPHGEVSSE+J5406ILEj1yXXX7jXHZY4JkRI5eZJ44Qi+UelnuYVQyVeIY4qqga5Qt5lxXOW5zVWoN17slfGCpqK1mu0xxDEktIIU0dyWigihosxGjVSDGRof2Eh3/U8afJJZOrCkaOBdShQnL84H/wu1uzND3lJoUSQN+LbX+MA8FdoN207e9j226fAP5n4Err+ustYO6T9GZXix4B4W3g4rqryXvA5Q4w8qRLhuRIfppCqQS8n9E3FYDhW2Bgze2ts4/TByBHXS3fAAeHwESZstc93t3f29u/Zzr9/QBxkHKmIgHJ5AAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB+gDBA8pLxrKO0cAAAEuSURBVDjL7ZSxdYMwEIaFpPdAomIFVsAjwApu3Tqu3GWGdKlw2rReAUYwK7ACFZJ4TyelQXmEZ2FMyuS6k07f3f2SDqE/bcHUOR8PLwihcgPn9P7xeXEOnW2W84BHNink4guwW9qdn8O/0W4Yhtd765ugxpik7/tKa52vhmqtc6115gNKKSsAyH1JvZVKKas5GABSIcQNALKlTrxQa22ilLoCQOqAUsrKGJO6mDAM357W1BiTKqWuWutcCHFzwCAIOs55QSmtV0MppTUhpBkrzIQQlbU2cUDGmBe4WCljrHDg72CMW875jlLabNIUY9xFUbTHGLcOOCZqHz25RU0JIW0URXtCSM05360B3oWOf3mqbxPHcYEx7hb+/s87mU8bhFB5Ph6enVQn9G/OvgCMcoYwTsJ1lAAAAABJRU5ErkJggg==) !important;
@@ -4565,7 +4482,7 @@ input[type='radio']:focus {
     visibility: hidden;
 }
 
-:is(.DialogButton, [class~="DialogButton"]) {
+:is(.DialogButton, .\000044ialogButton) {
     box-shadow: none !important;
     background: var(--GreenBG) !important;
     border-radius: 0% !important;
@@ -4574,30 +4491,30 @@ input[type='radio']:focus {
     transition: none !important;
 }
 
-:is(.DialogButton, [class~="DialogButton"])::before {
+:is(.DialogButton, .\000044ialogButton)::before {
     box-shadow: none;
     display: none !important;
 }
 
-:is(.DialogButton, [class~="DialogButton"]):hover {
+:is(.DialogButton, .\000044ialogButton):hover {
     color: var(--Maize) !important;
 }
 
-:is(.DialogButton, [class~="DialogButton"]):active {
+:is(.DialogButton, .\000044ialogButton):active {
     border: var(--Inset) !important;
     background: var(--DarkGreenBG) !important;
 }
 
-:is(.DialogButton, [class~="DialogButton"]):is(.disabled, [class~="disabled"]),
-:is(.DialogButton, [class~="DialogButton"]):is(.Disabled, [class~="Disabled"]),
-:is(.DialogButton, [class~="DialogButton"]):is(.disabled, [class~="disabled"]):hover,
-:is(.DialogButton, [class~="DialogButton"]):is(.Disabled, [class~="Disabled"]):hover {
+:is(.DialogButton, .\000044ialogButton):is(.disabled, .\000064isabled),
+:is(.DialogButton, .\000044ialogButton):is(.Disabled, .\000044isabled),
+:is(.DialogButton, .\000044ialogButton):is(.disabled, .\000064isabled):hover,
+:is(.DialogButton, .\000044ialogButton):is(.Disabled, .\000044isabled):hover {
     color: var(--DisabledText1) !important;
     background-color: var(--DarkGreenBG) !important;
 }
 
 .DialogInput,
-:is(.DialogTextInputBase, [class~="DialogTextInputBase"]) {
+:is(.DialogTextInputBase, .\000044ialogTextInputBase) {
     background-color: var(--DarkGreenBG) !important;
     box-shadow: none !important;
     border-radius: 0% !important;
@@ -4639,8 +4556,8 @@ input[type='radio']:focus {
     display: none;
 }
 
-.DesktopUI :is(.DialogHeader, [class~="DialogHeader"]),
-.DesktopUI :is(.DialogBody, [class~="DialogBody"]) {
+.DesktopUI :is(.DialogHeader, .\000044ialogHeader),
+.DesktopUI :is(.DialogBody, .\000044ialogBody) {
     color: var(--OffWhite);
 }
 
@@ -4688,7 +4605,7 @@ input[type='radio']:focus {
     transition: none;
 }
 
-:is(.Checkbox, [class~="Checkbox"]) stop {
+:is(.Checkbox, .\000043heckbox) stop {
     stop-color: var(--Maize) !important;
 }
 
@@ -4761,19 +4678,19 @@ input[type='radio']:focus {
 /* Shared by the library and friends windows. */
 
 /* Persona colours: online off-white, in game maize, away dimmed, offline dim */
-.online :is(.playerName, [class~="playerName"]) {
+.online :is(.playerName, .\000070layerName) {
     color: var(--OffWhite) !important;
 }
-.awayOrSnooze :is(.playerName, [class~="playerName"]) {
+.awayOrSnooze :is(.playerName, .\000070layerName) {
     color: var(--Label) !important;
 }
-:is(.ingame, [class~="ingame"]) :is(.playerName, [class~="playerName"]) {
+:is(.ingame, .\000069ngame) :is(.playerName, .\000070layerName) {
     color: var(--Maize) !important;
 }
-.offline :is(.playerName, [class~="playerName"]) {
+.offline :is(.playerName, .\000070layerName) {
     color: var(--DimListText) !important;
 }
-.offline :is(.gameName, [class~="gameName"]),
+.offline :is(.gameName, .\000067ameName),
 .offline .richPresenceLabel {
     color: var(--DisabledText1) !important;
 }
@@ -4798,12 +4715,12 @@ input[type='radio']:focus {
 }
 
 /* Menus */
-:is(.contextMenu, [class~="contextMenu"]),
-:is(.contextMenuContents, [class~="contextMenuContents"]),
+:is(.contextMenu, .\000063ontextMenu),
+:is(.contextMenuContents, .\000063ontextMenuContents),
 .MenuPopup {
     border-radius: 0 !important;
 }
-:is(.contextMenu, [class~="contextMenu"]) {
+:is(.contextMenu, .\000063ontextMenu) {
     box-shadow: none !important;
     border: var(--Outset) !important;
 }
@@ -4855,14 +4772,14 @@ input[type='radio']:focus {
 .StandardTemplateDesktop:hover {
     background: var(--LightGreenBG) !important;
 }
-.PinnedTemplateDesktop :is(.PinnedBody, :is(.Icon, [class~="Icon"])),
+.PinnedTemplateDesktop :is(.PinnedBody, :is(.Icon, .\000049con)),
 :is(.StandardTemplateDesktop, .DesktopToastTemplate, .AllNotificationsTemplate)
     :is(.StandardNotificationDescription, .OnlineTitle, .GroupMessageUserName) {
     color: var(--OffWhite) !important;
     fill: var(--OffWhite) !important;
 }
 :is(.StandardTemplateDesktop, .DesktopToastTemplate, .AllNotificationsTemplate)
-    :is(:is(.Icon, [class~="Icon"]), :is(.Icon, [class~="Icon"]) svg, :is(.Title, [class~="Title"]), .StandardNotificationSubText, :is(.Timestamp, [class~="Timestamp"]), .TimestampDesktop, .GroupMessageBody) {
+    :is(:is(.Icon, .\000049con), :is(.Icon, .\000049con) svg, :is(.Title, .\000054itle), .StandardNotificationSubText, :is(.Timestamp, .\000054imestamp), .TimestampDesktop, .GroupMessageBody) {
     color: var(--Label) !important;
     fill: var(--Label) !important;
 }
@@ -4870,7 +4787,7 @@ input[type='radio']:focus {
     :is(.IngameTitle, .FriendInGameAppColor) {
     color: var(--Maize) !important;
 }
-:is(.StandardTemplateDesktop, .DesktopToastTemplate, .AllNotificationsTemplate, .PinnedTemplateDesktop) :is(.Count, [class~="Count"]) {
+:is(.StandardTemplateDesktop, .DesktopToastTemplate, .AllNotificationsTemplate, .PinnedTemplateDesktop) :is(.Count, .\000043ount) {
     background: var(--MaizeBG) !important;
     color: var(--OffWhite) !important;
     border-radius: 0 !important;
@@ -4881,10 +4798,10 @@ input[type='radio']:focus {
 .NewIndicator svg {
     color: var(--Maize) !important;
 }
-.online :is(.gameName, [class~="gameName"]) {
+.online :is(.gameName, .\000067ameName) {
     color: var(--Label) !important;
 }
-:is(.contextMenuItem, [class~="contextMenuItem"]) {
+:is(.contextMenuItem, .\000063ontextMenuItem) {
     border-color: var(--BorderDark) !important;
 }
 .persona_menu_descriptor,
@@ -4893,12 +4810,12 @@ input[type='radio']:focus {
 }
 
 /* Dialog text Steam leaves grey */
-:is(.DialogBody, [class~="DialogBody"]),
-:is(.DialogBodyText, [class~="DialogBodyText"]) {
+:is(.DialogBody, .\000044ialogBody),
+:is(.DialogBodyText, .\000044ialogBodyText) {
     color: var(--Label) !important;
 }
 .DialogBodyLabel,
-:is(.DialogBody, [class~="DialogBody"]) h3 {
+:is(.DialogBody, .\000044ialogBody) h3 {
     color: var(--OffWhite) !important;
 }
 
@@ -4911,14 +4828,14 @@ input[type='radio']:focus {
 .DesktopToastBackground {
     display: none !important;
 }
-.DesktopToastTemplate :is(.Body, [class~="Body"]),
-.DesktopToastTemplate :is(.Body, [class~="Body"]) span {
+.DesktopToastTemplate :is(.Body, .\000042ody),
+.DesktopToastTemplate :is(.Body, .\000042ody) span {
     color: var(--Label) !important;
 }
-.DesktopToastTemplate :is(.Body, [class~="Body"]) .FriendOnlineColor {
+.DesktopToastTemplate :is(.Body, .\000042ody) .FriendOnlineColor {
     color: var(--OffWhite) !important;
 }
-.DesktopToastTemplate :is(.Body, [class~="Body"]) .FriendInGameAppColor {
+.DesktopToastTemplate :is(.Body, .\000042ody) .FriendInGameAppColor {
     color: var(--Maize) !important;
 }
 .DesktopToastTemplate .AvatarStatus {
@@ -4928,19 +4845,19 @@ input[type='radio']:focus {
 .DesktopToastTemplate .AvatarStatus.online {
     background: var(--OffWhite) !important;
 }
-.DesktopToastTemplate .AvatarStatus:is(.ingame, [class~="ingame"]) {
+.DesktopToastTemplate .AvatarStatus:is(.ingame, .\000069ngame) {
     background: var(--FullGreen) !important;
 }
 .DesktopToastTemplate .GroupMessageTitle,
 .DesktopToastTemplate .Desc {
     color: var(--Label) !important;
 }
-.DesktopToastTemplate :is(.Name, [class~="Name"]) {
+.DesktopToastTemplate :is(.Name, .\00004eame) {
     color: var(--OffWhite) !important;
 }
 
 /* Sliders and round checkboxes */
-:is(.DialogSlider_Slider, [class~="DialogSlider_Slider"]) {
+:is(.DialogSlider_Slider, .\000044ialogSlider_Slider) {
     background: var(--DarkGreenBG) !important;
     border: var(--Inset) !important;
     border-radius: 0 !important;
@@ -4964,36 +4881,36 @@ input[type='radio']:focus {
 }
 
 /* Steam's newer switches and fields (achievements page, overlay) */
-[role='switch']:is(.Root, [class~="Root"]) {
+[role='switch']:is(.Root, .\000052oot) {
     width: 21px !important;
     min-width: 21px !important;
     height: 21px !important;
     border-radius: 0 !important;
     background: url('images/checkbox.png') center / 21px 21px no-repeat !important;
 }
-[role='switch'][aria-checked='true']:is(.Root, [class~="Root"]) {
+[role='switch'][aria-checked='true']:is(.Root, .\000052oot) {
     background-image: url('images/checkbox_checked.png') !important;
 }
-[role='switch']:is(.Root, [class~="Root"]) > * {
+[role='switch']:is(.Root, .\000052oot) > * {
     display: none !important;
 }
-[role='switch']:is(.Root, [class~="Root"]):hover,
-:is(.ControlBox, [class~="ControlBox"]):hover,
-:is(.ControlBox, [class~="ControlBox"]):focus-within {
+[role='switch']:is(.Root, .\000052oot):hover,
+:is(.ControlBox, .\000043ontrolBox):hover,
+:is(.ControlBox, .\000043ontrolBox):focus-within {
     outline-color: var(--BorderBright) !important;
 }
-:is(.ControlBox, [class~="ControlBox"]) {
+:is(.ControlBox, .\000043ontrolBox) {
     border-radius: 0 !important;
     box-shadow: none !important;
 }
-:is(.ControlBox, [class~="ControlBox"]):is(.Variant-inset, [class~="Variant-inset"]) {
+:is(.ControlBox, .\000043ontrolBox):is(.Variant-inset, .\000056ariant-inset) {
     background: var(--DarkGreenBG) !important;
     border: var(--Inset) !important;
 }
-:is(.ControlBox, [class~="ControlBox"]):is(.Variant-inset, [class~="Variant-inset"]) input {
+:is(.ControlBox, .\000043ontrolBox):is(.Variant-inset, .\000056ariant-inset) input {
     color: var(--OffWhite) !important;
 }
-:is(.ControlBox, [class~="ControlBox"]):is(.Variant-basic, [class~="Variant-basic"]) {
+:is(.ControlBox, .\000043ontrolBox):is(.Variant-basic, .\000056ariant-basic) {
     background: var(--LightGreenBG) !important;
     border: var(--Outset) !important;
 }
@@ -5002,10 +4919,10 @@ input[type='radio']:focus {
 .contextMenuGameName {
     color: var(--OffWhite) !important;
 }
-:is(.contextMenuItem, [class~="contextMenuItem"]) .SVGIcon_Play {
+:is(.contextMenuItem, .\000063ontextMenuItem) .SVGIcon_Play {
     border-color: var(--Label) !important;
 }
-:is(.contextMenuItem, [class~="contextMenuItem"]) .SVGIcon_Play .playTriangle {
+:is(.contextMenuItem, .\000063ontextMenuItem) .SVGIcon_Play .playTriangle {
     fill: var(--Label) !important;
 }
 
@@ -5026,14 +4943,14 @@ input[type='radio']:focus {
     background: rgba(62, 70, 55, 0.92) !important;
     border-top: 1px solid var(--BorderDark);
 }
-.miniProfilePlayer :is(.persona, [class~="persona"]) {
+.miniProfilePlayer :is(.persona, .\000070ersona) {
     color: var(--Label) !important;
 }
-.miniProfilePlayer.online :is(.persona, [class~="persona"]) {
+.miniProfilePlayer.online :is(.persona, .\000070ersona) {
     color: var(--OffWhite) !important;
 }
-.miniProfilePlayer:is(.ingame, [class~="ingame"]) :is(.persona, [class~="persona"]),
-.miniProfilePlayer:is(.ingame, [class~="ingame"]) :is(.gameName, [class~="gameName"]) {
+.miniProfilePlayer:is(.ingame, .\000069ngame) :is(.persona, .\000070ersona),
+.miniProfilePlayer:is(.ingame, .\000069ngame) :is(.gameName, .\000067ameName) {
     color: var(--Maize) !important;
 }
 .miniProfile .awayStatusLabel,
@@ -5055,14 +4972,14 @@ input[type='radio']:focus {
 
 /* Menus: popup windows are sized to the menu, so the bevel stays inside.
    border-box: Steam writes the measured width back as min-width, and a border grew it each pass. */
-html :is(.contextMenu, [class~="contextMenu"]):is(.contextMenu, [class~="contextMenu"]) {
+html :is(.contextMenu, .\000063ontextMenu):is(.contextMenu, .\000063ontextMenu) {
     box-sizing: border-box !important;
     border: 1px solid !important;
     border-color: var(--BorderBright) var(--BorderDark) var(--BorderDark) var(--BorderBright) !important;
     box-shadow: none !important;
 }
 /* Etched separators */
-:is(.contextMenu, [class~="contextMenu"]) hr:is(.Separator, [class~="Separator"]) {
+:is(.contextMenu, .\000063ontextMenu) hr:is(.Separator, .\000053eparator) {
     height: 1px !important;
     background: var(--BorderDark) !important;
     border: 0 !important;
@@ -5104,16 +5021,16 @@ html :is(.contextMenu, [class~="contextMenu"]):is(.contextMenu, [class~="context
 .DialogDropDown_Arrow svg {
     display: none !important;
 }
-svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu > * {
+svg:is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_DownArrowContextMenu > * {
     display: none;
 }
-svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu {
+svg:is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_DownArrowContextMenu {
     fill: transparent !important;
     stroke: none !important;
     background: url('images/dropdown.png') center / 9px 6px no-repeat !important;
 }
-:hover > svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu,
-:hover > * > svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu {
+:hover > svg:is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_DownArrowContextMenu,
+:hover > * > svg:is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_DownArrowContextMenu {
     background-image: url('images/dropdown_hover.png') !important;
 }
 
@@ -5154,8 +5071,8 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
 }
 
 /* Game page hero: Steam draws it in 3D behind these layers, so keep them clear */
-.AppDetailsMain ._2l416KfEtI4CL0mCUEmOBw:is(.ScrollContainer, [class~="ScrollContainer"]),
-.AppDetailsMain :is(.TopCapsule, [class~="TopCapsule"]) {
+.AppDetailsMain ._2l416KfEtI4CL0mCUEmOBw:is(.ScrollContainer, .\000053crollContainer),
+.AppDetailsMain :is(.TopCapsule, .\000054opCapsule) {
     background: transparent !important;
 }
 
@@ -5163,35 +5080,35 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
 .MenuButton,
 .MenuButton:hover,
 .ViewName,
-:is(.CollectionLabel, [class~="CollectionLabel"]),
-:is(.CollectionLabel, [class~="CollectionLabel"]) *,
-:is(.CollectionLabelCount, [class~="CollectionLabelCount"]) {
+:is(.CollectionLabel, .\000043ollectionLabel),
+:is(.CollectionLabel, .\000043ollectionLabel) *,
+:is(.CollectionLabelCount, .\000043ollectionLabelCount) {
     text-shadow: none !important;
 }
-:is(.Showcase, [class~="Showcase"]),
+:is(.Showcase, .\000053howcase),
 .DialogDropDown_CurrentDisplay,
 .AccountMenu,
 .LocalContentContainer,
 .AdvancedSearchContainer,
 .AppDetailsSectionContainer,
-:is(.GameIconAndName, [class~="GameIconAndName"]),
-:is(.Portrait, [class~="Portrait"]),
+:is(.GameIconAndName, .\000047ameIconAndName),
+:is(.Portrait, .\000050ortrait),
 .ZoomInButton,
 .PostButton,
 .EmoticonButton,
-:is(.Alert, [class~="Alert"]),
+:is(.Alert, .\000041lert),
 .AlertButton,
 .SectionList,
 .TextToolTip,
 .SVGIcon_DynamicCollection,
-._2Szzh5sKyGgnLUR870zbDE:is(.Button, [class~="Button"]) {
+._2Szzh5sKyGgnLUR870zbDE:is(.Button, .\000042utton) {
     border-radius: 0 !important;
 }
 
 /* Maize hover, as in menus */
 .MenuButton:hover,
-:is(.SteamButton, [class~="SteamButton"]):hover,
-.MenuWrapper:hover :is(.SteamButton, [class~="SteamButton"]),
+:is(.SteamButton, .\000053teamButton):hover,
+.MenuWrapper:hover :is(.SteamButton, .\000053teamButton),
 ._2-O4ZG0KrnSrzISHBKctFQ:hover,
 ._2-O4ZG0KrnSrzISHBKctFQ:hover span,
 .ViewName:hover,
@@ -5199,7 +5116,7 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
     color: var(--Maize) !important;
 }
 .ViewName,
-._3O48LaKWcabKx07xdrt1TH:is(.Label, [class~="Label"]) {
+._3O48LaKWcabKx07xdrt1TH:is(.Label, .\00004cabel) {
     color: var(--OffWhite) !important;
 }
 .WalletBalance {
@@ -5208,35 +5125,35 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
 
 /* Text Steam leaves white or grey */
 .AddedDate,
-:is(.Date, [class~="Date"]),
+:is(.Date, .\000044ate),
 .PartnerEventTextOnly_Title,
 .EventTimeSpan span,
-._2j8Xh4pPOOgF4MF6FVUI28:is(.Name, [class~="Name"]) {
+._2j8Xh4pPOOgF4MF6FVUI28:is(.Name, .\00004eame) {
     color: var(--Label) !important;
 }
-._2hfibYuzyMOQ0sj2egsHh0:is(.Name, [class~="Name"]),
-._1VoVzLPXjhlaguJLgO8htG:is(.Label, [class~="Label"]),
+._2hfibYuzyMOQ0sj2egsHh0:is(.Name, .\00004eame),
+._1VoVzLPXjhlaguJLgO8htG:is(.Label, .\00004cabel),
 .LegendText,
-:is(.Value, [class~="Value"])._3WavcSX0NkHlBh5fICWKyB {
+:is(.Value, .\000056alue)._3WavcSX0NkHlBh5fICWKyB {
     color: var(--OffWhite) !important;
 }
-:is(.AddShowcase, [class~="AddShowcase"]),
-:is(.AddShowcase, [class~="AddShowcase"]) * {
+:is(.AddShowcase, .\000041ddShowcase),
+:is(.AddShowcase, .\000041ddShowcase) * {
     color: var(--Label) !important;
 }
 
 /* Update banner */
-:is(.Alert, [class~="Alert"]),
-:is(.Alert, [class~="Alert"])._2T8739wyg0K9mokTXWytuZ {
+:is(.Alert, .\000041lert),
+:is(.Alert, .\000041lert)._2T8739wyg0K9mokTXWytuZ {
     background: var(--GreenBG) !important;
     border: var(--Outset) !important;
     color: var(--OffWhite) !important;
 }
-:is(.Alert, [class~="Alert"]) .PrimaryMessage {
+:is(.Alert, .\000041lert) .PrimaryMessage {
     color: var(--Maize) !important;
 }
-:is(.Alert, [class~="Alert"]) .SecondaryMessage,
-:is(.Alert, [class~="Alert"]) .PatchNotesLink {
+:is(.Alert, .\000041lert) .SecondaryMessage,
+:is(.Alert, .\000041lert) .PatchNotesLink {
     color: var(--OffWhite) !important;
 }
 .AlertButton {
@@ -5252,13 +5169,13 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
 }
 
 /* Scroll-to-top button */
-:is(.ScrollToTop, [class~="ScrollToTop"]),
-:is(.ScrollToTop, [class~="ScrollToTop"]) > div {
+:is(.ScrollToTop, .\000053crollToTop),
+:is(.ScrollToTop, .\000053crollToTop) > div {
     background: var(--GreenBG) !important;
     border: var(--Outset) !important;
     color: var(--OffWhite) !important;
 }
-:is(.ScrollToTop, [class~="ScrollToTop"]) svg * {
+:is(.ScrollToTop, .\000053crollToTop) svg * {
     stroke: var(--OffWhite) !important;
 }
 
@@ -5272,30 +5189,30 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
 }
 
 /* Collections page tiles */
-:is(.CollectionBG, [class~="CollectionBG"]) {
+:is(.CollectionBG, .\000043ollectionBG) {
     display: none !important;
 }
-:is(.CollectionImage, [class~="CollectionImage"]) :is(.CapsuleImage, [class~="CapsuleImage"]) {
+:is(.CollectionImage, .\000043ollectionImage) :is(.CapsuleImage, .\000043apsuleImage) {
     border-color: var(--BorderDark) !important;
 }
-:is(.CollectionImage, [class~="CollectionImage"]) :is(.AppGrid, [class~="AppGrid"]) {
+:is(.CollectionImage, .\000043ollectionImage) :is(.AppGrid, .\000041ppGrid) {
     filter: grayscale(0.55) sepia(0.35) brightness(0.55) !important;
 }
-:is(.CollectionImage, [class~="CollectionImage"]) {
+:is(.CollectionImage, .\000043ollectionImage) {
     border: var(--Outset);
     background: var(--GreenBG) !important;
 }
-:is(.CollectionImage, [class~="CollectionImage"]):hover {
+:is(.CollectionImage, .\000043ollectionImage):hover {
     border-color: var(--Maize);
 }
-:is(.CollectionImage, [class~="CollectionImage"]):hover :is(.AppGrid, [class~="AppGrid"]) {
+:is(.CollectionImage, .\000043ollectionImage):hover :is(.AppGrid, .\000041ppGrid) {
     filter: grayscale(0.3) sepia(0.25) brightness(0.7) !important;
 }
-:is(.CollectionLabel, [class~="CollectionLabel"]),
-:is(.CollectionLabel, [class~="CollectionLabel"]) > div {
+:is(.CollectionLabel, .\000043ollectionLabel),
+:is(.CollectionLabel, .\000043ollectionLabel) > div {
     color: var(--OffWhite) !important;
 }
-:is(.CollectionLabelCount, [class~="CollectionLabelCount"]) {
+:is(.CollectionLabelCount, .\000043ollectionLabelCount) {
     color: var(--Maize) !important;
 }
 .MoreInfoIcon {
@@ -5305,8 +5222,8 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
 
 /* Downloads */
 .ActiveItemRightColumn,
-:is(.Section, [class~="Section"]):is(.Empty, [class~="Empty"]),
-._3Mbhnlk1Go2j8yCdjthzc7:is(.Section, [class~="Section"]) {
+:is(.Section, .\000053ection):is(.Empty, .\000045mpty),
+._3Mbhnlk1Go2j8yCdjthzc7:is(.Section, .\000053ection) {
     background-image: none !important;
     background-color: var(--DarkGreenBG) !important;
 }
@@ -5319,29 +5236,29 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
 }
 
 /* Settings window */
-:is(.PageListItem_Title, [class~="PageListItem_Title"]) {
+:is(.PageListItem_Title, .\000050ageListItem_Title) {
     color: var(--OffWhite) !important;
 }
-:is(.PagedSettingsDialog_PageListItem, [class~="PagedSettingsDialog_PageListItem"]):hover :is(.PageListItem_Title, [class~="PageListItem_Title"]) {
+:is(.PagedSettingsDialog_PageListItem, .\000050agedSettingsDialog_PageListItem):hover :is(.PageListItem_Title, .\000050ageListItem_Title) {
     color: var(--Maize) !important;
 }
-:is(.PagedSettingsDialog_PageListItem, [class~="PagedSettingsDialog_PageListItem"]):is(.Active, [class~="Active"]) {
+:is(.PagedSettingsDialog_PageListItem, .\000050agedSettingsDialog_PageListItem):is(.Active, .\000041ctive) {
     background: var(--LightGreenBG) !important;
     border: var(--Outset);
     border-radius: 0 !important;
 }
-:is(.PagedSettingsDialog_PageListItem, [class~="PagedSettingsDialog_PageListItem"]):is(.Active, [class~="Active"]) :is(.PageListItem_Title, [class~="PageListItem_Title"]) {
+:is(.PagedSettingsDialog_PageListItem, .\000050agedSettingsDialog_PageListItem):is(.Active, .\000041ctive) :is(.PageListItem_Title, .\000050ageListItem_Title) {
     color: var(--Maize) !important;
 }
-:is(.PagedSettingsDialog_PageListItem, [class~="PagedSettingsDialog_PageListItem"]) svg,
-:is(.PagedSettingsDialog_PageListItem, [class~="PagedSettingsDialog_PageListItem"]) svg * {
+:is(.PagedSettingsDialog_PageListItem, .\000050agedSettingsDialog_PageListItem) svg,
+:is(.PagedSettingsDialog_PageListItem, .\000050agedSettingsDialog_PageListItem) svg * {
     fill: var(--Label) !important;
 }
-:is(.PagedSettingsDialog_PageListItem, [class~="PagedSettingsDialog_PageListItem"]):is(.Active, [class~="Active"]) svg,
-:is(.PagedSettingsDialog_PageListItem, [class~="PagedSettingsDialog_PageListItem"]):is(.Active, [class~="Active"]) svg * {
+:is(.PagedSettingsDialog_PageListItem, .\000050agedSettingsDialog_PageListItem):is(.Active, .\000041ctive) svg,
+:is(.PagedSettingsDialog_PageListItem, .\000050agedSettingsDialog_PageListItem):is(.Active, .\000041ctive) svg * {
     fill: var(--Maize) !important;
 }
-:is(.Field, [class~="Field"])._16vVnDqpbNs-zIH-EdV6Vz {
+:is(.Field, .\000046ield)._16vVnDqpbNs-zIH-EdV6Vz {
     background: var(--DarkGreenBG) !important;
     border: var(--Inset);
     border-radius: 0 !important;
@@ -5349,16 +5266,16 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
 .EntryLabel {
     color: var(--OffWhite) !important;
 }
-:is(.Details, [class~="Details"]) {
+:is(.Details, .\000044etails) {
     color: var(--Label) !important;
 }
-._35ztZulp_gETT1gOElpfvK:is(.Highlight, [class~="Highlight"]),
-._3wadwgMy2-9k8uOKh3iSdT:is(.Label, [class~="Label"]) {
+._35ztZulp_gETT1gOElpfvK:is(.Highlight, .\000048ighlight),
+._3wadwgMy2-9k8uOKh3iSdT:is(.Label, .\00004cabel) {
     color: var(--Maize) !important;
 }
 
 /* Toggle switches become the theme's checkboxes */
-:is(.Toggle, [class~="Toggle"])._9Ql-oVe_j8E-vsDdyVdWo {
+:is(.Toggle, .\000054oggle)._9Ql-oVe_j8E-vsDdyVdWo {
     width: 21px !important;
     min-width: 21px !important;
     height: 21px !important;
@@ -5366,20 +5283,20 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
     border-radius: 0 !important;
     background: url('images/checkbox.png') center / 21px 21px no-repeat !important;
 }
-:is(.Toggle, [class~="Toggle"]):is(.On, [class~="On"])._9Ql-oVe_j8E-vsDdyVdWo {
+:is(.Toggle, .\000054oggle):is(.On, .\00004fn)._9Ql-oVe_j8E-vsDdyVdWo {
     background-image: url('images/checkbox_checked.png') !important;
 }
-:is(.Toggle, [class~="Toggle"])._9Ql-oVe_j8E-vsDdyVdWo .ToggleRail,
-:is(.Toggle, [class~="Toggle"])._9Ql-oVe_j8E-vsDdyVdWo .ToggleSwitch {
+:is(.Toggle, .\000054oggle)._9Ql-oVe_j8E-vsDdyVdWo .ToggleRail,
+:is(.Toggle, .\000054oggle)._9Ql-oVe_j8E-vsDdyVdWo .ToggleSwitch {
     display: none !important;
 }
 .FieldLabel,
-:is(.SettingsDialogSubHeader, [class~="SettingsDialogSubHeader"]),
+:is(.SettingsDialogSubHeader, .\000053ettingsDialogSubHeader),
 .SettingsDialogBodyText,
 .DescriptionText,
 .LabelText,
 .DescriptionValueText,
-:is(.Tagline, [class~="Tagline"]),
+:is(.Tagline, .\000054agline),
 .ConfigureMic,
 .AppName,
 .AppSize,
@@ -5393,24 +5310,24 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
 .LastGamePlayed,
 .AppHeaderValue,
 .Slug,
-:is(.playerNickname, [class~="playerNickname"]),
-._3ydcnZaaRQByQKKRWlgbe2:is(.Title, [class~="Title"]),
+:is(.playerNickname, .\000070layerNickname),
+._3ydcnZaaRQByQKKRWlgbe2:is(.Title, .\000054itle),
 .FieldLabel[class*='Disabled'],
-:is(.Field, [class~="Field"]):is(.Disabled, [class~="Disabled"]) .FieldLabel {
+:is(.Field, .\000046ield):is(.Disabled, .\000044isabled) .FieldLabel {
     color: var(--Label) !important;
 }
-:is(.SettingsDialogSubHeader, [class~="SettingsDialogSubHeader"]) {
+:is(.SettingsDialogSubHeader, .\000053ettingsDialogSubHeader) {
     border-bottom: 1px solid var(--BorderDark);
 }
-:is(.RadioButton, [class~="RadioButton"]) {
+:is(.RadioButton, .\000052adioButton) {
     color: var(--Label) !important;
     text-shadow: none !important;
 }
-:is(.RadioButton, [class~="RadioButton"]):hover,
-:is(.RadioButton, [class~="RadioButton"])._3-_jME_xsuvgT3Dvq4bw_q {
+:is(.RadioButton, .\000052adioButton):hover,
+:is(.RadioButton, .\000052adioButton)._3-_jME_xsuvgT3Dvq4bw_q {
     color: var(--Maize) !important;
 }
-:is(.SliderHandle, [class~="SliderHandle"]) {
+:is(.SliderHandle, .\000053liderHandle) {
     background: var(--LightGreenBG) !important;
     border: var(--Outset) !important;
     border-radius: 0 !important;
@@ -5425,16 +5342,16 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
 .DriveUsageDot {
     filter: hue-rotate(160deg) saturate(0.5);
 }
-:is(.Rule, [class~="Rule"])._2iZ4o1LliFQ93guDcyj81Q {
+:is(.Rule, .\000052ule)._2iZ4o1LliFQ93guDcyj81Q {
     background: var(--BorderDark) !important;
 }
 .IconCircle {
     background: var(--LightGreenBG) !important;
 }
-:is(.Pip, [class~="Pip"]) {
+:is(.Pip, .\000050ip) {
     background: var(--DimListText) !important;
 }
-:is(.Pip, [class~="Pip"])._1gKI37LOWj1Df3QSnxvKyF {
+:is(.Pip, .\000050ip)._1gKI37LOWj1Df3QSnxvKyF {
     background: var(--Maize) !important;
 }
 .MeBadge {
@@ -5463,29 +5380,29 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
 }
 
 /* Game page odds and ends */
-:is(.InCollection, [class~="InCollection"]) {
+:is(.InCollection, .\000049nCollection) {
     border-color: var(--BorderBright) !important;
 }
-:is(.InCollection, [class~="InCollection"]):hover {
+:is(.InCollection, .\000049nCollection):hover {
     border-color: var(--Maize) !important;
 }
 .ZoomInButton {
     background: var(--GreenBG) !important;
     border: var(--Outset);
 }
-.PostButton ._3jvEkfXhmZjvEbkpEv5EsH:is(.Label, [class~="Label"]) {
+.PostButton ._3jvEkfXhmZjvEbkpEv5EsH:is(.Label, .\00004cabel) {
     color: var(--Label) !important;
 }
-.PostButton:hover ._3jvEkfXhmZjvEbkpEv5EsH:is(.Label, [class~="Label"]) {
+.PostButton:hover ._3jvEkfXhmZjvEbkpEv5EsH:is(.Label, .\00004cabel) {
     color: var(--Maize) !important;
 }
-:is(:is(.Radius-sm, [class~="Radius-sm"]), :is(.Radius-md, [class~="Radius-md"]), :is(.Radius-lg, [class~="Radius-lg"]), :is(.Radius-full, [class~="Radius-full"])) {
+:is(:is(.Radius-sm, .\000052adius-sm), :is(.Radius-md, .\000052adius-md), :is(.Radius-lg, .\000052adius-lg), :is(.Radius-full, .\000052adius-full)) {
     border-radius: 0 !important;
 }
-.ProgressBar ._2YzOLNBx6TonKU0Zmp20l4:is(.Box, [class~="Box"]) {
+.ProgressBar ._2YzOLNBx6TonKU0Zmp20l4:is(.Box, .\000042ox) {
     background: var(--Maize) !important;
 }
-:is(.NavTimer, [class~="NavTimer"]) :is(.Message, [class~="Message"]) {
+:is(.NavTimer, .\00004eavTimer) :is(.Message, .\00004dessage) {
     color: var(--OffWhite) !important;
 }
 .ScrollToTopButton > div,
@@ -5499,7 +5416,7 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
     border-color: var(--BorderDark) !important;
 }
 .AchievementsUnlockedAll,
-._38t1mljBjmJfqjpVzMT1CG:is(.Highlight, [class~="Highlight"]) span {
+._38t1mljBjmJfqjpVzMT1CG:is(.Highlight, .\000048ighlight) span {
     color: var(--Label) !important;
 }
 
@@ -5513,6 +5430,16 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
     background: var(--MaizeBG) !important;
     color: var(--OffWhite) !important;
 }
+.PartnerEventFeatured,
+.PartnerEventLargeUpdate {
+    background: var(--GreenBG) !important;
+    border: var(--Outset) !important;
+    border-image: none !important;
+    box-shadow: none !important;
+}
+.PartnerEventFeatured .DayPosted {
+    color: var(--Label) !important;
+}
 .PostTextEntry .EmoticonButton,
 .PostTextEntry .PostButton {
     background: var(--LightGreenBG) !important;
@@ -5521,17 +5448,17 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
 .PostTextEntry .EmoticonButton svg * {
     stroke: var(--OffWhite) !important;
 }
-.PostTextEntry .EmoticonButton:not(:is(.disabled, [class~="disabled"])):hover svg * {
+.PostTextEntry .EmoticonButton:not(:is(.disabled, .\000064isabled)):hover svg * {
     stroke: var(--Maize) !important;
 }
 
 /* Text fields */
 .DialogInput,
-:is(.DialogTextInputBase, [class~="DialogTextInputBase"]) {
+:is(.DialogTextInputBase, .\000044ialogTextInputBase) {
     color: var(--OffWhite) !important;
 }
 .DialogInput::placeholder,
-:is(.DialogTextInputBase, [class~="DialogTextInputBase"])::placeholder {
+:is(.DialogTextInputBase, .\000044ialogTextInputBase)::placeholder {
     color: var(--DimListText) !important;
 }
 
@@ -5544,35 +5471,38 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
 }
 
 /* Collection drop target countdown ring */
-:is(.NavTimer, [class~="NavTimer"]) svg circle {
+:is(.NavTimer, .\00004eavTimer) svg circle {
     stroke: var(--Maize) !important;
 }
 .GamepadUIToggle:hover,
+.VRToggle:hover,
 .AnnouncementsButton:hover,
 .NotificationsButton:hover,
 .GamepadUIToggle:hover svg,
+.VRToggle:hover svg,
 .AnnouncementsButton:hover svg,
-.NotificationsButton:hover :is(.Icon, [class~="Icon"]) {
+.NotificationsButton:hover :is(.Icon, .\000049con) {
     color: var(--Maize) !important;
 }
-.NotificationsButton :is(.Icon, [class~="Icon"]) {
+.AnnouncementsButton :is(.Icon, .\000049con),
+.NotificationsButton :is(.Icon, .\000049con) {
     color: inherit !important;
 }
 
 /* Console */
-:is(.Console, [class~="Console"]) {
+:is(.Console, .\000043onsole) {
     background: var(--DarkGreenBG) !important;
     border: var(--Inset);
     color: var(--OffWhite) !important;
 }
-:is(.Console, [class~="Console"]) .SpewLine,
-:is(.Console, [class~="Console"]) .SpewLine span {
+:is(.Console, .\000043onsole) .SpewLine,
+:is(.Console, .\000043onsole) .SpewLine span {
     color: var(--OffWhite) !important;
 }
 
 /* Library home */
-.AddShowcaseRow :is(.AddShowcase, [class~="AddShowcase"]):hover,
-.AddShowcaseRow :is(.AddShowcase, [class~="AddShowcase"]):hover * {
+.AddShowcaseRow :is(.AddShowcase, .\000041ddShowcase):hover,
+.AddShowcaseRow :is(.AddShowcase, .\000041ddShowcase):hover * {
     color: var(--Maize) !important;
 }
 .EventSummaryText {
@@ -5583,7 +5513,7 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
 .DownloadsPage .SectionItem:hover {
     background: var(--LightGreenBG) !important;
 }
-.DownloadItemName :is(.Name, [class~="Name"]) span {
+.DownloadItemName :is(.Name, .\00004eame) span {
     color: var(--OffWhite) !important;
 }
 .SectionItem .DragHandle svg * {
@@ -5594,21 +5524,21 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
     border: var(--Inset);
     color: var(--Label) !important;
 }
-:is(.PatchNotes, [class~="PatchNotes"]) svg * {
+:is(.PatchNotes, .\000050atchNotes) svg * {
     fill: var(--Label) !important;
 }
-:is(.PatchNotes, [class~="PatchNotes"]):hover svg * {
+:is(.PatchNotes, .\000050atchNotes):hover svg * {
     fill: var(--Maize) !important;
 }
 .DemoBanner {
     background: var(--FullGreen) !important;
 }
-.DemoBanner :is(.Text, [class~="Text"]) {
+.DemoBanner :is(.Text, .\000054ext) {
     color: var(--OffWhite) !important;
 }
 
 /* Sidebar: uninstalled games stay dim when selected */
-:is(.Uninstalled, [class~="Uninstalled"]):is(.Selected, [class~="Selected"]) .GameListEntryContainer span {
+:is(.Uninstalled, .\000055ninstalled):is(.Selected, .\000053elected) .GameListEntryContainer span {
     color: var(--Label) !important;
 }
 
@@ -5618,7 +5548,7 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
     color: var(--Label) !important;
 }
 .TrackName,
-:is(.Disc, [class~="Disc"]) {
+:is(.Disc, .\000044isc) {
     color: var(--OffWhite) !important;
 }
 .TrackListing:hover {
@@ -5629,31 +5559,31 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
 }
 
 /* Game pages without art or content */
-:is(.TopCapsule, [class~="TopCapsule"]) :is(.SVGTitle, [class~="SVGTitle"]) text {
+:is(.TopCapsule, .\000054opCapsule) :is(.SVGTitle, .\000053VGTitle) text {
     fill: var(--OffWhite) !important;
 }
-:is(.TitleSection, [class~="TitleSection"]) :is(.Title, [class~="Title"]),
-.AppDetailsSectionContainer > :is(.Body, [class~="Body"]) {
+:is(.TitleSection, .\000054itleSection) :is(.Title, .\000054itle),
+.AppDetailsSectionContainer > :is(.Body, .\000042ody) {
     color: var(--OffWhite) !important;
 }
-.AppDetailsSectionContainer > :is(.Body, [class~="Body"]) {
+.AppDetailsSectionContainer > :is(.Body, .\000042ody) {
     border-color: var(--BorderDark) !important;
 }
 .NoContent {
     color: var(--Label) !important;
 }
-:is(.PagedSettingsDialog_PageListItem, [class~="PagedSettingsDialog_PageListItem"]):hover {
+:is(.PagedSettingsDialog_PageListItem, .\000050agedSettingsDialog_PageListItem):hover {
     background: var(--LightGreenBG) !important;
 }
 
 /* Settings: hover states and slate panels */
-:is(.Toggle, [class~="Toggle"]):hover {
+:is(.Toggle, .\000054oggle):hover {
     box-shadow: none !important;
 }
-:is(.RadioButton, [class~="RadioButton"]):hover,
+:is(.RadioButton, .\000052adioButton):hover,
 .BasicHomeDropDownControlButton:hover,
 .BasicHomeDropDownControlButton:active,
-.AppBody:is(.Panel, [class~="Panel"]):hover {
+.AppBody:is(.Panel, .\000050anel):hover {
     background: var(--LightGreenBG) !important;
 }
 .LandscapeItemBoxShine {
@@ -5668,7 +5598,7 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
     background: var(--GreenBG) !important;
     border: var(--Outset);
 }
-.NotificationSectionHeader :is(.Toggles, [class~="Toggles"]) > div,
+.NotificationSectionHeader :is(.Toggles, .\000054oggles) > div,
 .AppHeader,
 .SpecialSectionText {
     color: var(--Label) !important;
@@ -5701,7 +5631,7 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
 .CardContainer {
     background: var(--DarkGreenBG) !important;
 }
-.AppDetailsMain :is(.Badge, [class~="Badge"]) {
+.AppDetailsMain :is(.Badge, .\000042adge) {
     border-color: var(--BorderDark) !important;
 }
 .BadgeName,
@@ -5749,7 +5679,7 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
 }
 .ServerListHeaderSort:hover,
 .SelectColumnsButton:hover,
-:is(.Header, [class~="Header"]) .ExePath:hover {
+:is(.Header, .\000048eader) .ExePath:hover {
     color: var(--Maize) !important;
 }
 .ServerListHeaderCell:hover svg path {
@@ -5764,7 +5694,7 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
 .HardwareSurveySections h3 {
     color: var(--OffWhite) !important;
 }
-.AppDetailsMain :is(.Link, [class~="Link"]):focus-within {
+.AppDetailsMain :is(.Link, .\00004cink):focus-within {
     background: var(--LightGreenBG) !important;
     color: var(--Maize) !important;
 }
@@ -5784,7 +5714,7 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
 
 /* In-game overlay */
 .CurrentTime,
-:is(.GameOverview, [class~="GameOverview"]) .OverviewTitle,
+:is(.GameOverview, .\000047ameOverview) .OverviewTitle,
 .GameOverviewSectionTitle > div,
 .ToolbarToolTip,
 .GuideTitle {
@@ -5804,7 +5734,7 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
 .GuideListItem:hover .GuideTitle {
     color: var(--Maize) !important;
 }
-.OverlayPopup :is(.URL, [class~="URL"]) {
+.OverlayPopup :is(.URL, .\000055RL) {
     color: var(--Label) !important;
 }
 .BrowserViewHost {
@@ -5814,10 +5744,10 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
 :root.vgui-foreign-page .BrowserViewHost {
     background: #fff !important;
 }
-:is(.TabTitle, [class~="TabTitle"]) {
+:is(.TabTitle, .\000054abTitle) {
     color: var(--OffWhite) !important;
 }
-:is(.HidePageListButton, [class~="HidePageListButton"]) {
+:is(.HidePageListButton, .\000048idePageListButton) {
     background: var(--LightGreenBG) !important;
 }
 .DesktopBottomGlass {
@@ -5833,8 +5763,8 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
 .ServerRow:hover {
     background: var(--LightGreenBG) !important;
 }
-.KBShortcut ~ :is(.GameName, [class~="GameName"]),
-:is(.GameName, [class~="GameName"]):has(+ .KBShortcut) {
+.KBShortcut ~ :is(.GameName, .\000047ameName),
+:is(.GameName, .\000047ameName):has(+ .KBShortcut) {
     color: var(--OffWhite) !important;
 }
 
@@ -5846,7 +5776,7 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
         inset 1px 1px 0 var(--BorderDark),
         inset -1px -1px 0 var(--BorderBright) !important;
 }
-:is(.RecommendGame, [class~="RecommendGame"]) {
+:is(.RecommendGame, .\000052ecommendGame) {
     color: var(--OffWhite) !important;
 }
 .EndText {
@@ -5854,15 +5784,15 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
 }
 
 /* Settings and Properties titles; Settings gets the Steam logo */
-:is(.PagedSettingsDialog_Title, [class~="PagedSettingsDialog_Title"]) {
+:is(.PagedSettingsDialog_Title, .\000050agedSettingsDialog_Title) {
     color: var(--OffWhite) !important;
 }
-.SettingsModal :is(.PagedSettingsDialog_Title, [class~="PagedSettingsDialog_Title"]) {
+.SettingsModal :is(.PagedSettingsDialog_Title, .\000050agedSettingsDialog_Title) {
     padding-left: 16px !important;
     font-size: 15px !important;
     white-space: nowrap;
 }
-.SettingsModal :is(.PagedSettingsDialog_Title, [class~="PagedSettingsDialog_Title"])::before {
+.SettingsModal :is(.PagedSettingsDialog_Title, .\000050agedSettingsDialog_Title)::before {
     content: '';
     display: inline-block;
     width: 20px;
@@ -5873,20 +5803,20 @@ svg:is(.SVGIcon_Button, [class~="SVGIcon_Button"]).SVGIcon_DownArrowContextMenu 
 }
 
 /* Home bar logo, clipped to the bar */
-.HomeBox :is(.Bar, [class~="Bar"]) {
+.HomeBox :is(.Bar, .\000042ar) {
     overflow: hidden !important;
 }
 
 /* Play icon on wide capsules */
-:is(.LibraryItemActionButton, [class~="LibraryItemActionButton"]):is(.Play, [class~="Play"]) svg {
+:is(.LibraryItemActionButton, .\00004cibraryItemActionButton):is(.Play, .\000050lay) svg {
     fill: var(--OffWhite) !important;
 }
-:is(.LibraryItemActionButton, [class~="LibraryItemActionButton"]):is(.Play, [class~="Play"]):hover svg {
+:is(.LibraryItemActionButton, .\00004cibraryItemActionButton):is(.Play, .\000050lay):hover svg {
     fill: var(--Maize) !important;
 }
 
 /* In-window dialogs. classic-fallback-library.css clears this background. */
-.FullModalOverlay :is(.ModalPosition, [class~="ModalPosition"]) :is(.DialogContent, [class~="DialogContent"]) {
+.FullModalOverlay :is(.ModalPosition, .\00004dodalPosition) :is(.DialogContent, .\000044ialogContent) {
     background: var(--GreenBG) !important;
     border: 1px solid !important;
     border-color: var(--BorderBright) var(--BorderDark) var(--BorderDark) var(--BorderBright) !important;
@@ -5900,17 +5830,17 @@ dialog.ModalDialog {
     background: transparent !important;
     border: 0 !important;
 }
-:is(.ModalPosition, [class~="ModalPosition"]) .DialogTitle {
+:is(.ModalPosition, .\00004dodalPosition) .DialogTitle {
     color: var(--OffWhite) !important;
 }
-:is(.ModalPosition, [class~="ModalPosition"]) :is(.DialogBody, [class~="DialogBody"]),
-:is(.ModalPosition, [class~="ModalPosition"]) .CompatibilityDetailRatingSummary,
-:is(.ModalPosition, [class~="ModalPosition"]) :is(.DialogBody, [class~="DialogBody"]) b,
-:is(.ModalPosition, [class~="ModalPosition"]) :is(.DialogBody, [class~="DialogBody"]) span:not([class]) {
+:is(.ModalPosition, .\00004dodalPosition) :is(.DialogBody, .\000044ialogBody),
+:is(.ModalPosition, .\00004dodalPosition) .CompatibilityDetailRatingSummary,
+:is(.ModalPosition, .\00004dodalPosition) :is(.DialogBody, .\000044ialogBody) b,
+:is(.ModalPosition, .\00004dodalPosition) :is(.DialogBody, .\000044ialogBody) span:not([class]) {
     color: var(--OffWhite) !important;
 }
-:is(.ModalPosition, [class~="ModalPosition"]) :is(.Unsupported, [class~="Unsupported"]),
-:is(.ModalPosition, [class~="ModalPosition"]) :is(.Unknown, [class~="Unknown"]) {
+:is(.ModalPosition, .\00004dodalPosition) :is(.Unsupported, .\000055nsupported),
+:is(.ModalPosition, .\00004dodalPosition) :is(.Unknown, .\000055nknown) {
     color: var(--Label) !important;
 }
 
@@ -5947,4 +5877,136 @@ dialog.ModalDialog {
     background: none !important;
     box-shadow: none !important;
     outline: none !important;
+}
+
+/* Workshop panel on a game page: the blueprint grid stays, tinted. No name in Millennium's table */
+._16XMX-NFf5I- {
+    background-color: var(--GreenBG) !important;
+    background-blend-mode: luminosity !important;
+}
+
+/* A post opened from a game page */
+.PartnerEvent.InLibraryView {
+    background: var(--DarkGreenBG) !important;
+    border: 1px solid !important;
+    border-color: var(--BorderBright) var(--BorderDark) var(--BorderDark) var(--BorderBright) !important;
+    border-radius: 0 !important;
+    box-shadow: 0 0 0 1px var(--BorderDark) !important;
+}
+.PartnerEvent .EventBackgroundBlur {
+    display: none !important;
+}
+.PartnerEvent .LibraryEventTitleContainer,
+.hZ-dKtI-DOE- {
+    background: var(--GreenBG) !important;
+    box-shadow:
+        inset 0 1px 0 var(--BorderBright),
+        inset 0 -1px 0 var(--BorderDark) !important;
+}
+.PartnerEvent .EventDetailTitleContainer {
+    background: none !important;
+}
+.PartnerEvent .EventType,
+.PartnerEvent .EventDetailsBody :is(.Link, .\00004cink),
+.PartnerEvent .EventDetailsBody :is(.Link, .\00004cink) * {
+    color: var(--Maize) !important;
+}
+.PartnerEvent :is(.RightSideTitles, .ShortDateAndTime, .ShortDateRange, .EventEditorTextTitle) {
+    color: var(--Label) !important;
+}
+.PartnerEvent .LibraryEventTitleContainer a,
+.PartnerEvent .EventDetailsBody,
+.PartnerEvent .EventDetailsBody :is(.Paragraph, .Header1, .Header2, .Header3, .Bold, .TableCell) {
+    color: var(--OffWhite) !important;
+}
+.PartnerEvent .LibraryEventTitleContainer a:hover {
+    color: var(--Maize) !important;
+}
+.PartnerEvent .EventDetailsBody blockquote,
+.PartnerEvent .EventDetailsBody .TableCell {
+    border-color: var(--BorderBright) !important;
+    border-radius: 0 !important;
+}
+.PartnerEvent .AppSocialLinkIcon {
+    color: var(--Label) !important;
+}
+.PartnerEvent a:hover .AppSocialLinkIcon {
+    color: var(--Maize) !important;
+}
+.PartnerEvent :is(.VoteContainer, .DiscussContainer, .ShareContainer) {
+    background: var(--DarkGreenBG) !important;
+    border-radius: 0 !important;
+    box-shadow:
+        inset 1px 1px 0 var(--BorderDark),
+        inset -1px -1px 0 var(--BorderBright) !important;
+}
+.PartnerEvent :is(.VoteCount, .DiscussionCount),
+.PartnerEvent :is(.VoteCount, .DiscussionCount) svg * {
+    color: var(--Maize) !important;
+    fill: var(--Maize) !important;
+}
+.PartnerEvent .DiscussionButton,
+.AppPartnerEventsBody :is(.ScrollButton, ._1_vCR1dPfyJ7_yukwDqblf) {
+    background: var(--LightGreenBG) !important;
+    border: 1px solid !important;
+    border-color: var(--BorderBright) var(--BorderDark) var(--BorderDark) var(--BorderBright) !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    box-sizing: border-box !important;
+    color: var(--OffWhite) !important;
+}
+.PartnerEvent .DiscussionButton * {
+    color: inherit !important;
+}
+.PartnerEvent .DiscussionButton:hover,
+.AppPartnerEventsBody :is(.ScrollButton, ._1_vCR1dPfyJ7_yukwDqblf):hover {
+    color: var(--Maize) !important;
+}
+.AppPartnerEventsBody :is(.ScrollButton, ._1_vCR1dPfyJ7_yukwDqblf) svg {
+    color: inherit !important;
+}
+.AppPartnerEventsBody ._1_vCR1dPfyJ7_yukwDqblf svg * {
+    stroke: currentColor !important;
+}
+.PartnerEvent .DiscussionButton:active,
+.AppPartnerEventsBody :is(.ScrollButton, ._1_vCR1dPfyJ7_yukwDqblf):active {
+    background: var(--DarkGreenBG) !important;
+    border-color: var(--BorderDark) var(--BorderBright) var(--BorderBright) var(--BorderDark) !important;
+}
+
+/* Remote Play: code entry, OFF/ON switch, "How it works" */
+.SegmentedCharacterInput,
+.InsetContainer {
+    background: var(--DarkGreenBG) !important;
+    border: var(--Inset) !important;
+    border-radius: 0 !important;
+}
+.SegmentedCharacterInput .Input {
+    color: var(--OffWhite) !important;
+    border-bottom-color: var(--DimListText) !important;
+}
+.SegmentedCharacterInput .Input:focus {
+    border-bottom-color: var(--Maize) !important;
+}
+.DialogToggleField_Control {
+    background: var(--DarkGreenBG) !important;
+    border-radius: 0 !important;
+}
+.DialogToggleField_Option {
+    box-sizing: border-box;
+    border: 1px solid transparent;
+    color: var(--Label) !important;
+}
+.DialogToggleField_Option:hover {
+    background: var(--GreenBG) !important;
+}
+.DialogToggleField_Option:is(.Active, .\000041ctive) {
+    background: var(--LightGreenBG) !important;
+    border: var(--Outset);
+    color: var(--Maize) !important;
+}
+:is(.Disabled, .\000044isabled) .DialogToggleField_Option,
+:is(.Disabled, .\000044isabled) .DialogToggleField_Option:hover {
+    background: var(--DarkGreenBG) !important;
+    color: var(--DisabledText1) !important;
 }

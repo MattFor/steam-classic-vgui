@@ -1,6 +1,7 @@
 * text=auto eol=lf
 
 *.png binary
+*.gif binary
 
 # Encrypted with git-crypt, and left out of source archives
 private/** filter=git-crypt diff=git-crypt

@@ -16,6 +16,8 @@ The green look of old Steam on today's Steam client, as a Millennium theme.
 - Steam's logos and artwork stay, tinted to the palette.
 - Five options in Millennium: avatar status lines, the downloads logo, avatar frames, the new-message line and chat tab avatars.
 
+![The pointer moves over the menus, tabs, title bar buttons, Play button and game list, and each one turns maize.](docs/images/hover.gif)
+
 ## Requirements
 
 - Steam
@@ -55,6 +57,10 @@ uv run --with tinycss2 tools/recolor.py tools/recolor-sources.txt > css/webkit/r
 ```
 
 Reload Steam's UI after each change. How the files fit together and what to do after a Steam update: [docs/editing.md](docs/editing.md).
+
+### Help
+
+Ask on [Discord](https://discord.gg/T2yNra8A9x) or open an [issue](https://github.com/MattFor/steam-classic-vgui/issues). Tips go to [Ko-fi](https://ko-fi.com/mattfor).
 
 ## License
 

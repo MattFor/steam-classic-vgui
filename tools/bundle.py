@@ -61,9 +61,10 @@ def pair_classes(css):
 
 
 def keep_literals(css):
-	"""Also match the names in tools/literal-names.txt by attribute.
+	"""Also match the names in tools/literal-names.txt as they stand.
 
-	Millennium rewrites .Name to hashes, but Steam still writes these names as they are."""
+	Millennium rewrites .Name to hashes, but Steam still writes these names as they are. The escaped first letter
+	hides the name from Millennium. [class~="Name"] would too, but it makes each hover restyle far more elements."""
 	f = ROOT / 'tools' / 'literal-names.txt'
 	names = [n for n in f.read_text().split('\n') if n.strip() and not n.startswith('#')] if f.exists() else []
 	if not names:
@@ -71,7 +72,7 @@ def keep_literals(css):
 	token = re.compile(r'\.({})(?![\w-])'.format('|'.join(sorted(map(re.escape, names), key=len, reverse=True))))
 
 	def both(c):
-		return f':is(.{c.group(1)}, [class~="{c.group(1)}"])'
+		return f':is(.{c.group(1)}, .\\{ord(c.group(1)[0]):06x}{c.group(1)[1:]})'
 
 	# selectors only
 	return re.sub(r'[^{};]+(?=\{)', lambda m: token.sub(both, m.group(0)), css)
