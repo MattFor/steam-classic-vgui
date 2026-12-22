@@ -3,7 +3,7 @@
   "author": "MattFor",
   "description": "The green look of old Steam on today's Steam client. Based on OldSteam by MapleAtMorning.",
   "source": "https://github.com/MattFor/steam-classic-vgui",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "header_image": "https://raw.githubusercontent.com/MattFor/steam-classic-vgui/master/docs/images/library.png",
   "splash_image": "https://raw.githubusercontent.com/MattFor/steam-classic-vgui/master/docs/images/store-page.png",
 
