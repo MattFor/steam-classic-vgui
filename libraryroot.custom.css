@@ -6010,3 +6010,39 @@ dialog.ModalDialog {
     background: var(--DarkGreenBG) !important;
     color: var(--DisabledText1) !important;
 }
+
+/* Millennium adds its page below the bottom bar, at full height */
+.BottomBarContainer {
+    order: 1;
+}
+.BottomBarContainer ~ .MillenniumSettings {
+    flex: 1 1 0;
+    min-height: 0 !important;
+}
+
+/* Millennium's side panel, with the settings of a theme */
+.MillenniumDesktopSidebar {
+    background: var(--DarkGreenBG) !important;
+    box-shadow: inset 1px 0 0 var(--BorderBright) !important;
+}
+.MillenniumDesktopSidebar_Title {
+    background: var(--GreenBG) !important;
+    box-shadow:
+        inset 1px 0 0 var(--BorderBright),
+        inset 0 -1px 0 var(--BorderDark) !important;
+}
+.MillenniumDesktopSidebar_EditorHeader {
+    background: var(--DarkGreenBG) !important;
+    box-shadow: inset 1px 0 0 var(--BorderBright) !important;
+}
+/* a row with a slider: Millennium aligns it another way, so the rule for settings rows misses it */
+:is(.MillenniumDesktopSidebar, .MillenniumSettings) :is(.Field, .\000046ield) {
+    background: var(--DarkGreenBG) !important;
+    border: 1px solid !important;
+    border-color: var(--BorderDark) var(--BorderBright) var(--BorderBright) var(--BorderDark) !important;
+    border-radius: 0 !important;
+}
+.MillenniumColorPicker {
+    border: var(--Inset) !important;
+    border-radius: 0 !important;
+}
