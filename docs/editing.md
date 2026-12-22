@@ -29,6 +29,17 @@ Edges on store and community pages are outlines (`outline: var(--Outset); outlin
 
 Client menus open in their own windows, and Steam sizes each window from the menu's measured box. Keep a menu's edge inside that box (`box-sizing: border-box`): Steam writes the measured width back as the menu's `min-width`, and an outer border grows the menu on every pass.
 
+## Palettes and options
+
+Use the palette variables of `css/universal.css`, never a fixed colour: a fixed colour stays olive in the other palettes. Write a translucent one as `rgb(from var(--GreenBG) r g b / 0.5)`.
+
+- A picture stays olive too. Use it as a `mask` over a palette colour, or blend it with `background-blend-mode: luminosity`. The three `--…Filter` variables of `css/universal.css` tint a picture you cannot replace: each palette sets its own.
+- A palette is a file in `css/config` that sets the variables on `:root:root` with `!important`, plus a value of `Palette` in `skin.json`.
+- `css/config/colors.css` holds the colour pickers. Millennium sends their values to every page, also when another palette is on. They therefore have names of their own, and only `palette-custom.css` reads them.
+- A new option needs a `tab`: Millennium hides options without one as soon as another option has one. The values `yes` and `no` make a switch.
+- Do not rename an option or its values: Millennium stores the choice under those names.
+- Millennium reads new options when Steam starts, not when the UI reloads. The store and community pages show a changed option only after a Steam restart.
+
 ## After a Steam update
 
 Since Steam's December 2026 client, class names are 12-character hashes (`CejrUD0B-k8-`) and most readable names are gone. Millennium 3.7.0 and later translate the theme as they serve it, from a table made for one Steam build: old hashes and readable names (`.DialogButton`) become the new hashes. The theme therefore needs that Millennium or a later one.

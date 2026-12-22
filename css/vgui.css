@@ -24,10 +24,11 @@
     width: 15px !important;
     height: auto !important;
     padding: 0 !important;
-    background: url('../images/dropdown.png') center / 9px 6px no-repeat !important;
+    background: var(--Label) !important;
+    mask: url('../images/dropdown.png') center / 9px 6px no-repeat !important;
 }
 .DialogDropDown:hover .DialogDropDown_Arrow.DialogDropDown_Arrow {
-    background-image: url('../images/dropdown_hover.png') !important;
+    background: var(--Maize) !important;
 }
 .DialogDropDown_Arrow svg {
     display: none !important;
@@ -38,11 +39,12 @@ svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu > * {
 svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu {
     fill: transparent !important;
     stroke: none !important;
-    background: url('../images/dropdown.png') center / 9px 6px no-repeat !important;
+    background: var(--Label) !important;
+    mask: url('../images/dropdown.png') center / 9px 6px no-repeat !important;
 }
 :hover > svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu,
 :hover > * > svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu {
-    background-image: url('../images/dropdown_hover.png') !important;
+    background: var(--Maize) !important;
 }
 
 /* Library filter toggles */
@@ -898,7 +900,7 @@ dialog.ModalDialog {
 /* Workshop panel on a game page: the blueprint grid stays, tinted. No name in Millennium's table */
 ._16XMX-NFf5I- {
     background-color: var(--GreenBG) !important;
-    background-blend-mode: luminosity !important;
+    background-blend-mode: var(--PictureBlend, luminosity) !important;
 }
 
 /* A post opened from a game page */

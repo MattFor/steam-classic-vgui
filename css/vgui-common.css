@@ -259,11 +259,11 @@
     background: var(--GreenBG) !important;
 }
 .miniProfileBottom {
-    background: rgba(40, 46, 34, 0.8) !important;
+    background: rgb(from var(--BorderDark) r g b / 0.8) !important;
     border-top: 1px solid var(--BorderDark);
 }
 .miniProfile .PlaytimeSection {
-    background: rgba(62, 70, 55, 0.92) !important;
+    background: rgb(from var(--DarkGreenBG) r g b / 0.92) !important;
     border-top: 1px solid var(--BorderDark);
 }
 .miniProfilePlayer .persona {
@@ -289,7 +289,7 @@
     color: var(--Maize) !important;
 }
 .miniProfile .mutualFriends {
-    background: rgba(40, 46, 34, 0.8) !important;
+    background: rgb(from var(--BorderDark) r g b / 0.8) !important;
     color: var(--Label) !important;
 }
 

@@ -6,6 +6,7 @@
     border-top: 0px !important;
     border-bottom: 0px !important;
     background-image: url('../images/webkit_scrollbar_thumb.png') !important;
+    background-blend-mode: luminosity !important;
     background-repeat: no-repeat !important;
     background-position: center !important;
     border-radius: var(--scrollradius) !important;
@@ -18,6 +19,7 @@
     border-top: 0px !important;
     border-bottom: 0px !important;
     background-image: url('../images/webkit_scrollbar_thumb.png') !important;
+    background-blend-mode: luminosity !important;
     background-repeat: no-repeat !important;
     background-position: center !important;
     border-radius: var(--scrollradius) !important;
@@ -190,7 +192,7 @@ button,
 
 ._3QRf-tp5VddAF00vWY5Gn8:hover ._1Cva_kor3lWBIoeu9cQxJq,
 ._1HZy7BvOZuPT8feUwadL4W:hover ._1gljEIuhbsQpFCWuVhdKTJ {
-    color: #d8ded3;
+    color: var(--OffWhite);
 }
 
 ._3i62HEXIhsNTd5-Z4uL3K._3Mds9UG-5yRsWUclIV_Y9q::before {
@@ -353,7 +355,7 @@ button.DialogButton:hover,
 ._3qIuY9S_vXm3IQS-uE9SRS ._1n7Wloe5jZ6fSuvV18NNWI:hover,
 ._3qIuY9S_vXm3IQS-uE9SRS ._1n7Wloe5jZ6fSuvV18NNWI._18z-3vkWndCBO5WJgFldRK,
 ._1n7Wloe5jZ6fSuvV18NNWI:hover {
-    background: #5a6a50 !important;
+    background: var(--LightGreenBG) !important;
     color: var(--Text-master);
 }
 
@@ -380,7 +382,7 @@ html.web_chat_frame body {
 
 .Eq8Px4ixn5sAFSR6_9wWQ hr._2jXHP0742MyApMUVUM8IFn._21GPYlKBCLsHQpTsHw_RL_ {
     border-top: 1px solid var(--BorderDark);
-    background: #3e4637;
+    background: var(--DarkGreenBG);
     border-bottom: 0;
 }
 
@@ -635,7 +637,7 @@ div._25YVDTaClw6Y2COPsU0UaV._1vMU1vG5ZtLihr3mfXUymR {
 }
 
 ._2-O4ZG0KrnSrzISHBKctFQ:not(._1LVQp3h_vGOZ8TuDUEge0k):not(._5YTBr7WwIfzVU_3nUtAph) {
-    color: #d8ded3 !important;
+    color: var(--OffWhite) !important;
 }
 
 ._2-O4ZG0KrnSrzISHBKctFQ._2ws8DONH9fxQjPXEmRpujE:hover {
@@ -643,7 +645,7 @@ div._25YVDTaClw6Y2COPsU0UaV._1vMU1vG5ZtLihr3mfXUymR {
 }
 
 ._2-O4ZG0KrnSrzISHBKctFQ._1LVQp3h_vGOZ8TuDUEge0k:hover {
-    color: #c4b550;
+    color: var(--Maize);
 }
 
 ._5YTBr7WwIfzVU_3nUtAph ._1vO6BoiVslZgs1kqDGdUs8._2wgFGloLUdbOVEeIYkuqTp:hover {
@@ -775,8 +777,8 @@ svg._34bQcTHo5QKzuujoEyU1tm {
 .RGNMWtyj73_-WdhflrmuY,
 ._31Kkeb6BIUOVu8QL-dgtY- .DialogContent_InnerWidth {
     border-radius: 2px;
-    border: 1px solid #3e4637;
-    box-shadow: 0px 0px 0px 1px #4c5844 !important;
+    border: 1px solid var(--DarkGreenBG);
+    box-shadow: 0px 0px 0px 1px var(--GreenBG) !important;
 }
 
 ._1ENHEsrSLcTRtPQFl1F-wL {
@@ -880,7 +882,7 @@ div._20QAC4WMXm8qFE8waUT5oo > div._12vo5L1hsNGdao6_ssuirS > div > input {
 }
 
 .eKmEXJCm_lgme24Fp_HWt.GxgIyq8R5xTOeu4ftGrgX::after {
-    background: linear-gradient(to right, #4c5844, #4c5844);
+    background: linear-gradient(to right, var(--GreenBG), var(--GreenBG));
 }
 
 ._2KFeE_s51aT07ohdMu_ZH1 {
@@ -978,8 +980,8 @@ div._20QAC4WMXm8qFE8waUT5oo > div._12vo5L1hsNGdao6_ssuirS > div > input {
 }
 
 ._1nKxf9MhTV5zdB5iUjAgYb {
-    background: linear-gradient(to bottom, #c4b550, #5a6a50) !important;
-    border-color: #c4b550;
+    background: linear-gradient(to bottom, var(--Maize), var(--LightGreenBG)) !important;
+    border-color: var(--Maize);
 }
 
 .C9tvuqqEXGcrkcAtHrQ_R {
@@ -1005,7 +1007,7 @@ div._20QAC4WMXm8qFE8waUT5oo > div._12vo5L1hsNGdao6_ssuirS > div > input {
     background: none !important;
     background-repeat: no-repeat !important;
     background-position: left -44px !important;
-    background-color: #3e4637 !important;
+    background-color: var(--DarkGreenBG) !important;
 }
 
 .TSlxCkeUMGwzmg21_WU8- {
@@ -1135,7 +1137,7 @@ button._1iFnR7cGRa1kepep433pGx.h782PaUbu8xm3afLFh83E.Upr_VRmq8Pb8RWegwuVYb.Dialo
 
 .fMMMDD_7bJ5hugXub44ER.Panel > button:nth-child(2),
 ._20v4MHXd0kP4rRu6ZTAGQU > button:nth-child(2) {
-    background: linear-gradient(to bottom, #3e4637 12px, #3e4637 128px) !important;
+    background: linear-gradient(to bottom, var(--DarkGreenBG) 12px, var(--DarkGreenBG) 128px) !important;
 }
 
 ._2cRYms-zZc4misk9tj3bt8 button {
@@ -1192,7 +1194,7 @@ button._1iFnR7cGRa1kepep433pGx.h782PaUbu8xm3afLFh83E.Upr_VRmq8Pb8RWegwuVYb.Dialo
 
 ._2UyOBeiSdBayaFdRa39N2O:hover {
     color: var(--Text-master);
-    background: linear-gradient(to bottom, #4c5844, #5a6a50);
+    background: linear-gradient(to bottom, var(--GreenBG), var(--LightGreenBG));
     border-radius: 4px;
 }
 
@@ -1203,7 +1205,7 @@ button._1iFnR7cGRa1kepep433pGx.h782PaUbu8xm3afLFh83E.Upr_VRmq8Pb8RWegwuVYb.Dialo
 }
 
 ._3v2Gg_GCpLHpHQDLFQ7cvI.hYVp3sXyS0uYfJnzVoK-m > ._3f3VJUtyLXUf_JDFE-BaQ6 {
-    background: linear-gradient(to bottom, #3e4637 12px, #3e4637);
+    background: linear-gradient(to bottom, var(--DarkGreenBG) 12px, var(--DarkGreenBG));
 }
 
 .Ru7OBQzSxqIo3jIsbtV9g {
@@ -1324,8 +1326,8 @@ svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu,
 ._3aB-C2eTsfVtvZR5sC9N_r svg {
     fill: transparent !important;
     stroke: transparent !important;
-    background-image: url('../images/dropdown.png');
-    background-repeat: no-repeat;
+    background: var(--Label);
+    mask: url('../images/dropdown.png') no-repeat;
 }
 
 ._3ydigb6zZAjJ0JCDgHwSYA._2AzIX5kl9k6JnxLfR5H4kX:hover svg.SVGIcon_Button.SVGIcon_Play,
@@ -1464,36 +1466,36 @@ svg._17z_pd5KtnIoB7X3ydiPR6 * {
 }
 
 :root {
-    --dialogbg-master: #3e4637;
-    --darkclientbg-master: #282e22;
-    --backgroundstartsubtle-master: #3e4637;
-    --buttonface-master: #4c5844;
-    --buttonface2-master: #5a6a50;
-    --buttonfaceactive-master: #5a6a50;
-    --label-master: #d8ded3;
-    --label2-master: #a0aa95;
-    --Text-master: #d8ded3;
-    --Texthover-master: #c4b550;
-    --almostwhite-master: #d8ded3;
-    --almostBlack-master: #282e22;
-    --buttonborder-master: #808080;
-    --buttonbordersubtle-master: #282e22;
-    --buttonborderfocus-master: #c4b550;
-    --buttonborderdisabled-master: #282e22;
-    --GameDetailsGreen-master: #7ea64b;
-    --GameDetailsBlue-master: #7ea64b;
-    --FriendsInGameColor-master: #c4b550;
-    --FriendsOnlineColor-master: #d8ded3;
-    --Friendsdullgreen-master: #758666;
-    --PropertySheetBG-master: #3e4637;
-    --stblue-master: #7ea64b;
-    --Highlight5-master: #c4b550;
-    --contextmenubg: #3e4637;
-    --contextmenu1: #5a6a50;
-    --contextmenu2: #3e4637;
-    --contextmenuborder: #808080;
+    --dialogbg-master: var(--DarkGreenBG);
+    --darkclientbg-master: var(--BorderDark);
+    --backgroundstartsubtle-master: var(--DarkGreenBG);
+    --buttonface-master: var(--GreenBG);
+    --buttonface2-master: var(--LightGreenBG);
+    --buttonfaceactive-master: var(--LightGreenBG);
+    --label-master: var(--OffWhite);
+    --label2-master: var(--Label);
+    --Text-master: var(--OffWhite);
+    --Texthover-master: var(--Maize);
+    --almostwhite-master: var(--OffWhite);
+    --almostBlack-master: var(--BorderDark);
+    --buttonborder-master: var(--BorderBright);
+    --buttonbordersubtle-master: var(--BorderDark);
+    --buttonborderfocus-master: var(--Maize);
+    --buttonborderdisabled-master: var(--BorderDark);
+    --GameDetailsGreen-master: var(--FullGreen);
+    --GameDetailsBlue-master: var(--FullGreen);
+    --FriendsInGameColor-master: var(--Maize);
+    --FriendsOnlineColor-master: var(--OffWhite);
+    --Friendsdullgreen-master: var(--DimListText);
+    --PropertySheetBG-master: var(--DarkGreenBG);
+    --stblue-master: var(--FullGreen);
+    --Highlight5-master: var(--Maize);
+    --contextmenubg: var(--DarkGreenBG);
+    --contextmenu1: var(--LightGreenBG);
+    --contextmenu2: var(--DarkGreenBG);
+    --contextmenuborder: var(--BorderBright);
     --scrollradius: 0px;
     --buttonradius: 0px;
-    --friendsinactivetab: #3e4637;
+    --friendsinactivetab: var(--DarkGreenBG);
     --friendstabgradientstretch: 100%;
 }

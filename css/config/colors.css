@@ -1,0 +1,38 @@
+/* The colour pickers of the Custom palette. Millennium lists them by variable name and reads one declaration a line. */
+:root {
+    /*
+     * @name Window
+     * @description Page background, lists and pressed buttons
+     */
+    --Custom1Window: #3e4637;
+    /*
+     * @name Panel
+     * @description Panels, title bars and menus
+     */
+    --Custom2Panel: #4c5844;
+    /*
+     * @name Button
+     * @description Buttons and selected rows
+     */
+    --Custom3Button: #5a6a50;
+    /*
+     * @name Light edge
+     * @description Top and left edge of a raised button
+     */
+    --Custom4LightEdge: #808080;
+    /*
+     * @name Dark edge
+     * @description Bottom and right edge of a raised button
+     */
+    --Custom5DarkEdge: #282e22;
+    /*
+     * @name Text
+     * @description Main text. The dimmer text is mixed from it
+     */
+    --Custom6Text: #d8ded3;
+    /*
+     * @name Accent
+     * @description Hovered and active text, links and progress bars
+     */
+    --Custom7Accent: #c4b550;
+}

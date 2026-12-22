@@ -1,0 +1,17 @@
+/* The dark grey Steam of 2010 */
+:root:root {
+    --DarkGreenBG: #262626 !important;
+    --GreenBG: #363636 !important;
+    --LightGreenBG: #484848 !important;
+    --BorderBright: #6b6b6b !important;
+    --BorderDark: #161616 !important;
+    --OffWhite: #dedede !important;
+    --Maize: #8fb9e0 !important;
+    --MaizeBG: #41658a !important;
+    --Label: #a9a9a9 !important;
+    --DimListText: #858585 !important;
+    --DisabledText1: #777777 !important;
+    --MaizeFilter: brightness(0) invert(74%) sepia(42%) saturate(389%) hue-rotate(179deg) brightness(88%);
+    --OffWhiteFilter: brightness(0) invert(87%);
+    --DisabledText1Filter: brightness(0) invert(47%);
+}

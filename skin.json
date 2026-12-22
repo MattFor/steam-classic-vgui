@@ -22,39 +22,65 @@
 
   "tags": ["Green", "Classic"],
 
+  "RootColors": "css/config/colors.css",
+
   "Conditions": {
-    "Disable Avatar Status Lines": {
-      "default": "true",
-      "description": "Disable the avatar status lines on friends",
+    "Palette": {
+      "default": "Olive",
+      "description": "Dark is the Steam of 2010, Grey the windows of Source games. Custom uses the Colors tab. Restart Steam to change the store and community pages too.",
+      "tab": "Look",
       "values": {
-        "true": {
+        "Olive": {},
+        "Dark": {
           "TargetCss": {
             "affects": [
               "^(?!https?://).*",
               "^https://([^/]*\\.)?(steampowered|steamcommunity|steamgames|steam-chat|steamstatic)\\.com(/.*)?$"
             ],
-            "src": "css/config/statuslines.css"
+            "src": "css/config/palette-dark.css"
           }
         },
-        "false": {}
+        "Grey": {
+          "TargetCss": {
+            "affects": [
+              "^(?!https?://).*",
+              "^https://([^/]*\\.)?(steampowered|steamcommunity|steamgames|steam-chat|steamstatic)\\.com(/.*)?$"
+            ],
+            "src": "css/config/palette-grey.css"
+          }
+        },
+        "Custom": {
+          "TargetCss": {
+            "affects": [
+              "^(?!https?://).*",
+              "^https://([^/]*\\.)?(steampowered|steamcommunity|steamgames|steam-chat|steamstatic)\\.com(/.*)?$"
+            ],
+            "src": "css/config/palette-custom.css"
+          }
+        }
       }
     },
-    "Disable Download Logo": {
-      "default": "false",
-      "description": "Disable the logo that shows up on the downloads page for the currently downloading game",
+    "Keep Picture Colours": {
+      "default": "no",
+      "description": "Show the workshop and guide pictures in their own colours, not in those of the palette. Restart Steam to apply it.",
+      "tab": "Look",
       "values": {
-        "true": {
+        "yes": {
           "TargetCss": {
-            "affects": ["^Steam$"],
-            "src": "css/config/downloadlogo.css"
+            "affects": [
+              "^(?!https?://).*",
+              "^https://([^/]*\\.)?(steampowered|steamcommunity|steamgames|steam-chat|steamstatic)\\.com(/.*)?$"
+            ],
+            "src": "css/config/picturecolours.css"
           }
         },
-        "false": {}
+        "no": {}
       }
     },
     "Disable Avatar Frames": {
       "default": "false",
       "description": "Disable the avatar frames around profile pictures",
+      "tab": "Look",
       "values": {
         "true": {
           "TargetCss": {
@@ -68,9 +94,93 @@
         "false": {}
       }
     },
+    "Hide What's New": {
+      "default": "no",
+      "description": "Hide the news shelf on the library home page",
+      "tab": "Library",
+      "values": {
+        "yes": {
+          "TargetCss": {
+            "affects": ["^Steam$"],
+            "src": "css/config/whatsnew.css"
+          }
+        },
+        "no": {}
+      }
+    },
+    "Hide Announcements Button": {
+      "default": "no",
+      "description": "Hide the megaphone in the title bar",
+      "tab": "Library",
+      "values": {
+        "yes": {
+          "TargetCss": {
+            "affects": ["^Steam$"],
+            "src": "css/config/announcements.css"
+          }
+        },
+        "no": {}
+      }
+    },
+    "Disable Download Logo": {
+      "default": "false",
+      "description": "Disable the logo that shows up on the downloads page for the currently downloading game",
+      "tab": "Library",
+      "values": {
+        "true": {
+          "TargetCss": {
+            "affects": ["^Steam$"],
+            "src": "css/config/downloadlogo.css"
+          }
+        },
+        "false": {}
+      }
+    },
+    "Game List Text Size": {
+      "default": "13",
+      "description": "Text size of the game list",
+      "tab": "Library",
+      "slider": {
+        "min": 11,
+        "max": 16,
+        "step": 1,
+        "unit": "px",
+        "cssVariable": "--GameListText"
+      }
+    },
+    "Uninstalled Games": {
+      "default": "100",
+      "description": "How visible the games that are not installed are in the game list",
+      "tab": "Library",
+      "slider": {
+        "min": 30,
+        "max": 100,
+        "step": 5,
+        "unit": "%",
+        "cssVariable": "--UninstalledOpacity"
+      }
+    },
+    "Disable Avatar Status Lines": {
+      "default": "true",
+      "description": "Disable the avatar status lines on friends",
+      "tab": "Friends",
+      "values": {
+        "true": {
+          "TargetCss": {
+            "affects": [
+              "^(?!https?://).*",
+              "^https://([^/]*\\.)?(steampowered|steamcommunity|steamgames|steam-chat|steamstatic)\\.com(/.*)?$"
+            ],
+            "src": "css/config/statuslines.css"
+          }
+        },
+        "false": {}
+      }
+    },
     "Disable New Message Line": {
       "default": "true",
       "description": "Disable the yellow line and \"New Message\" text in chats",
+      "tab": "Friends",
       "values": {
         "true": {
           "TargetCss": {
@@ -87,6 +197,7 @@
     "Disable Chat Tab PFPs": {
       "default": "false",
       "description": "Disable the profile pictures in tabs for steam chat",
+      "tab": "Friends",
       "values": {
         "true": {
           "TargetCss": {

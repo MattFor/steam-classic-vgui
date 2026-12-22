@@ -409,7 +409,7 @@
     .apphub_CardAnnouncementBG,
     .guideInfo {
         background-color: var(--GreenBG) !important;
-        background-blend-mode: luminosity;
+        background-blend-mode: var(--PictureBlend, luminosity);
     }
     /* On a card: same colour, clear of its top-left edge */
     .apphub_CardBG.workshop,
@@ -671,11 +671,11 @@
         mix-blend-mode: luminosity;
     }
     img[src*='searchbox_workshop_submit'] {
-        content: url('../images/search_input.png');
-        object-fit: none;
+        object-position: 99px;
         height: 22px !important;
         margin-top: -1px;
-        background: var(--LightGreenBG);
+        background: var(--LightGreenBG) url('../images/search_input.png') center no-repeat;
+        background-blend-mode: luminosity;
         box-shadow: var(--BevelOut);
     }
     img[src*='searchbox_workshop_submit']:hover {

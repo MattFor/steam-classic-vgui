@@ -1,0 +1,18 @@
+/* The grey windows of Source games */
+:root:root {
+    --DarkGreenBG: #535353 !important;
+    --GreenBG: #646464 !important;
+    --LightGreenBG: #767676 !important;
+    --BorderBright: #a3a3a3 !important;
+    --BorderDark: #363636 !important;
+    --OffWhite: #f0f0f0 !important;
+    --Maize: #ffb84d !important;
+    --MaizeBG: #a8742a !important;
+    --Label: #cdcdcd !important;
+    --DimListText: #adadad !important;
+    --DisabledText1: #9c9c9c !important;
+    --FullGreen: #a5cf6b !important;
+    --MaizeFilter: brightness(0) invert(75%) sepia(91%) saturate(585%) hue-rotate(322deg) brightness(106%);
+    --OffWhiteFilter: brightness(0) invert(94%);
+    --DisabledText1Filter: brightness(0) invert(61%);
+}

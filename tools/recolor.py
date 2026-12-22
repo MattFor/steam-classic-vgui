@@ -34,6 +34,21 @@ PALETTE = {
 	'maize': (0xC4, 0xB5, 0x50),
 	'maize_bg': (0x91, 0x86, 0x3C),
 }
+VARS = {
+	PALETTE[k]: v
+	for k, v in {
+		'dark': '--DarkGreenBG',
+		'mid': '--GreenBG',
+		'light': '--LightGreenBG',
+		'border_dark': '--BorderDark',
+		'border_bright': '--BorderBright',
+		'dim': '--DimListText',
+		'label': '--Label',
+		'white': '--OffWhite',
+		'maize': '--Maize',
+		'maize_bg': '--MaizeBG',
+	}.items()
+}
 NAMED = {
 	'white': (255, 255, 255),
 	'black': (0, 0, 0),
@@ -143,7 +158,13 @@ def parse_color(tok):
 
 
 def fmt(r, g, b, a):
-	return f'#{r:02x}{g:02x}{b:02x}' if a >= 1 else f'rgba({r},{g},{b},{f"{a:.3f}".rstrip("0").rstrip(".")})'
+	"""A palette colour as its variable, any other as it stands. The opacity is a number or a var()."""
+	name = VARS.get((r, g, b))
+	if not isinstance(a, str):
+		if a >= 1:
+			return f'var({name})' if name else f'#{r:02x}{g:02x}{b:02x}'
+		a = f'{a:.3f}'.rstrip('0').rstrip('.')
+	return f'rgb(from var({name}) r g b/{a})' if name else f'rgba({r},{g},{b},{a})'
 
 
 def remap_var_alpha(role, tok):
@@ -154,7 +175,7 @@ def remap_var_alpha(role, tok):
 	if [t.type for t in args] != ['number'] * 3 + ['function']:
 		return None
 	n = remap(role, *(round(t.value) for t in args[:3]), 0.5)
-	return n and (fmt(*n) if n[3] == 0 else f'rgba({n[0]},{n[1]},{n[2]},{args[3].serialize()})')
+	return n and fmt(*n[:3], args[3].serialize() if n[3] else 0)
 
 
 def recolor_value(role, tokens):
@@ -173,7 +194,7 @@ def recolor_value(role, tokens):
 		c = parse_color(t)
 		if c is not None:
 			n = remap(role, *c)
-			if (n is not None and tuple(n[:3]) != tuple(c[:3])) or (n is not None and n[3] != c[3]):
+			if n is not None:
 				out.append(fmt(*n))
 				changed = True
 			else:
@@ -444,26 +465,29 @@ def selfcheck():
 	rule += tinycss2.parse_stylesheet('html.x .b,:root{color:#fff} .onroot .c,.other .c{color:#2a475e}')
 	ROOT_CLASSES.add('onroot')
 	assert recolor_rules(rule, []) == [
-		'.a:hover{color:#c4b550;background:url("https://example.test/css/i.png") #3e4637}',
-		':scope.x .b,:scope{color:#d8ded3}',
-		':scope.onroot .c,.onroot .c,.other .c{color:#d8ded3}',
+		'.a:hover{color:var(--Maize);background:url("https://example.test/css/i.png") var(--DarkGreenBG)}',
+		':scope.x .b,:scope{color:var(--OffWhite)}',
+		':scope.onroot .c,.onroot .c,.other .c{color:var(--OffWhite)}',
 	], recolor_rules(rule, [])
 	ROOT_CLASSES.discard('onroot')
 	assert remap('bg', 11, 16, 23, 1) == PALETTE['dark'] + (1,)
 	assert remap('bg', 11, 16, 23, 0.5) is None
 	assert remap('bg', 10, 10, 12, 1) is None
 	glow = tinycss2.parse_stylesheet(
-		'.i{background:rgba(94, 174, 255, var(--g,.35))} .j{background:rgb(0, 0, 0, var(--g))}'
+		'.i{background:rgba(94, 174, 255, var(--g,.35))} .j{background:rgb(0, 0, 0, var(--g))} .k{background:#67c1f580}'
 	)
-	assert recolor_rules(glow, []) == ['.i{background:rgba(90,106,80,var(--g,.35))}'], recolor_rules(glow, [])
+	assert recolor_rules(glow, []) == [
+		'.i{background:rgb(from var(--LightGreenBG) r g b/var(--g,.35))}',
+		'.k{background:rgb(from var(--LightGreenBG) r g b/0.502)}',
+	], recolor_rules(glow, [])
 	assert drop_repeats([('a', ['x', 'y', 'x']), ('b', ['y', 'z'])]) == [('a', ['x']), ('b', ['y', 'z'])]
 	nested = tinycss2.parse_stylesheet(
 		'.n,.m{margin:0;&::after{background:#1a9fff} b{color:#fff} &:hover{color:#66c0f4}}'
 	)
 	assert recolor_rules(nested, []) == [
-		'.n::after,.m::after{background:#5a6a50}',
-		'.n b,.m b{color:#d8ded3}',
-		'.n:hover,.m:hover{color:#c4b550}',
+		'.n::after,.m::after{background:var(--LightGreenBG)}',
+		'.n b,.m b{color:var(--OffWhite)}',
+		'.n:hover,.m:hover{color:var(--Maize)}',
 	], recolor_rules(nested, [])
 	resets = tinycss2.parse_stylesheet(
 		'.f img{margin:0;background:none} .g{background-color:#0000} .h{background:0 0;color:#0f0}'
@@ -475,11 +499,11 @@ def selfcheck():
 		'.t{background:-webkit-linear-gradient(180deg, rgb(60,141,214), rgb(125,176,215));-webkit-background-clip:text;-webkit-text-fill-color:transparent}'
 	)
 	assert recolor_rules(clip, []) == [
-		'.t{background:-webkit-linear-gradient(180deg, #c4b550, #c4b550);-webkit-background-clip:text;background-clip:text}'
+		'.t{background:-webkit-linear-gradient(180deg, var(--Maize), var(--Maize));-webkit-background-clip:text;background-clip:text}'
 	], recolor_rules(clip, [])
 	clip = tinycss2.parse_stylesheet('.t{background:linear-gradient(180deg, rgb(60,141,214), rgb(125,176,215)) text}')
-	assert recolor_rules(clip, []) == ['.t{background:linear-gradient(180deg, #c4b550, #c4b550) text}'], recolor_rules(
-		clip, []
+	assert recolor_rules(clip, []) == ['.t{background:linear-gradient(180deg, var(--Maize), var(--Maize)) text}'], (
+		recolor_rules(clip, [])
 	)
 	print('ok')
 

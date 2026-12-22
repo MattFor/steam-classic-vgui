@@ -7,8 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Palettes: Olive, Dark (the Steam of 2010), Grey (the windows of Source games) and Custom, with seven colour pickers.
+- Options to hide What's New and the announcements button, and to show workshop and guide pictures in their own colours.
+- Sliders for the text size of the game list and for how visible uninstalled games are.
+
 ### Changed
 
+- The options are in three tabs: Look, Library and Friends.
 - Olive colours in the panel with the theme options.
 
 ### Fixed

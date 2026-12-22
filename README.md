@@ -14,7 +14,8 @@ The green look of old Steam on today's Steam client, as a Millennium theme.
 - Store, community and checkout pages recoloured from Steam's own stylesheets, so every button, tab and panel state follows the palette.
 - Profiles with their own background or theme keep the look their owner chose.
 - Steam's logos and artwork stay, tinted to the palette.
-- Five options in Millennium: avatar status lines, the downloads logo, avatar frames, the new-message line and chat tab avatars.
+- Four palettes: olive, the dark grey of Steam in 2010, the grey of Source games, or your own colours.
+- Options in Millennium for the library, avatars and chat, such as the text size of the game list or a home page without What's New.
 
 ![The pointer moves over the menus, tabs, title bar buttons, Play button and game list, and each one turns maize.](docs/images/hover.gif)
 

@@ -9,6 +9,7 @@
     border-top: 0px !important;
     border-bottom: 0px !important;
     background-image: url('images/webkit_scrollbar_thumb.png') !important;
+    background-blend-mode: luminosity !important;
     background-repeat: no-repeat !important;
     background-position: center !important;
     border-radius: var(--scrollradius) !important;
@@ -21,6 +22,7 @@
     border-top: 0px !important;
     border-bottom: 0px !important;
     background-image: url('images/webkit_scrollbar_thumb.png') !important;
+    background-blend-mode: luminosity !important;
     background-repeat: no-repeat !important;
     background-position: center !important;
     border-radius: var(--scrollradius) !important;
@@ -193,7 +195,7 @@ button,
 
 ._3QRf-tp5VddAF00vWY5Gn8:hover ._1Cva_kor3lWBIoeu9cQxJq,
 ._1HZy7BvOZuPT8feUwadL4W:hover ._1gljEIuhbsQpFCWuVhdKTJ {
-    color: #d8ded3;
+    color: var(--OffWhite);
 }
 
 ._3i62HEXIhsNTd5-Z4uL3K._3Mds9UG-5yRsWUclIV_Y9q::before {
@@ -356,7 +358,7 @@ button:is(.DialogButton, .\000044ialogButton):hover,
 ._3qIuY9S_vXm3IQS-uE9SRS ._1n7Wloe5jZ6fSuvV18NNWI:hover,
 ._3qIuY9S_vXm3IQS-uE9SRS ._1n7Wloe5jZ6fSuvV18NNWI._18z-3vkWndCBO5WJgFldRK,
 ._1n7Wloe5jZ6fSuvV18NNWI:hover {
-    background: #5a6a50 !important;
+    background: var(--LightGreenBG) !important;
     color: var(--Text-master);
 }
 
@@ -383,7 +385,7 @@ html.web_chat_frame body {
 
 .Eq8Px4ixn5sAFSR6_9wWQ hr._2jXHP0742MyApMUVUM8IFn._21GPYlKBCLsHQpTsHw_RL_ {
     border-top: 1px solid var(--BorderDark);
-    background: #3e4637;
+    background: var(--DarkGreenBG);
     border-bottom: 0;
 }
 
@@ -638,7 +640,7 @@ div._25YVDTaClw6Y2COPsU0UaV._1vMU1vG5ZtLihr3mfXUymR {
 }
 
 ._2-O4ZG0KrnSrzISHBKctFQ:not(._1LVQp3h_vGOZ8TuDUEge0k):not(._5YTBr7WwIfzVU_3nUtAph) {
-    color: #d8ded3 !important;
+    color: var(--OffWhite) !important;
 }
 
 ._2-O4ZG0KrnSrzISHBKctFQ._2ws8DONH9fxQjPXEmRpujE:hover {
@@ -646,7 +648,7 @@ div._25YVDTaClw6Y2COPsU0UaV._1vMU1vG5ZtLihr3mfXUymR {
 }
 
 ._2-O4ZG0KrnSrzISHBKctFQ._1LVQp3h_vGOZ8TuDUEge0k:hover {
-    color: #c4b550;
+    color: var(--Maize);
 }
 
 ._5YTBr7WwIfzVU_3nUtAph ._1vO6BoiVslZgs1kqDGdUs8._2wgFGloLUdbOVEeIYkuqTp:hover {
@@ -778,8 +780,8 @@ svg._34bQcTHo5QKzuujoEyU1tm {
 .RGNMWtyj73_-WdhflrmuY,
 ._31Kkeb6BIUOVu8QL-dgtY- .DialogContent_InnerWidth {
     border-radius: 2px;
-    border: 1px solid #3e4637;
-    box-shadow: 0px 0px 0px 1px #4c5844 !important;
+    border: 1px solid var(--DarkGreenBG);
+    box-shadow: 0px 0px 0px 1px var(--GreenBG) !important;
 }
 
 ._1ENHEsrSLcTRtPQFl1F-wL {
@@ -883,7 +885,7 @@ div._20QAC4WMXm8qFE8waUT5oo > div._12vo5L1hsNGdao6_ssuirS > div > input {
 }
 
 .eKmEXJCm_lgme24Fp_HWt.GxgIyq8R5xTOeu4ftGrgX::after {
-    background: linear-gradient(to right, #4c5844, #4c5844);
+    background: linear-gradient(to right, var(--GreenBG), var(--GreenBG));
 }
 
 ._2KFeE_s51aT07ohdMu_ZH1 {
@@ -981,8 +983,8 @@ div._20QAC4WMXm8qFE8waUT5oo > div._12vo5L1hsNGdao6_ssuirS > div > input {
 }
 
 ._1nKxf9MhTV5zdB5iUjAgYb {
-    background: linear-gradient(to bottom, #c4b550, #5a6a50) !important;
-    border-color: #c4b550;
+    background: linear-gradient(to bottom, var(--Maize), var(--LightGreenBG)) !important;
+    border-color: var(--Maize);
 }
 
 .C9tvuqqEXGcrkcAtHrQ_R {
@@ -1008,7 +1010,7 @@ div._20QAC4WMXm8qFE8waUT5oo > div._12vo5L1hsNGdao6_ssuirS > div > input {
     background: none !important;
     background-repeat: no-repeat !important;
     background-position: left -44px !important;
-    background-color: #3e4637 !important;
+    background-color: var(--DarkGreenBG) !important;
 }
 
 .TSlxCkeUMGwzmg21_WU8- {
@@ -1138,7 +1140,7 @@ button._1iFnR7cGRa1kepep433pGx.h782PaUbu8xm3afLFh83E.Upr_VRmq8Pb8RWegwuVYb:is(.D
 
 .fMMMDD_7bJ5hugXub44ER:is(.Panel, .\000050anel) > button:nth-child(2),
 ._20v4MHXd0kP4rRu6ZTAGQU > button:nth-child(2) {
-    background: linear-gradient(to bottom, #3e4637 12px, #3e4637 128px) !important;
+    background: linear-gradient(to bottom, var(--DarkGreenBG) 12px, var(--DarkGreenBG) 128px) !important;
 }
 
 ._2cRYms-zZc4misk9tj3bt8 button {
@@ -1195,7 +1197,7 @@ button._1iFnR7cGRa1kepep433pGx.h782PaUbu8xm3afLFh83E.Upr_VRmq8Pb8RWegwuVYb:is(.D
 
 ._2UyOBeiSdBayaFdRa39N2O:hover {
     color: var(--Text-master);
-    background: linear-gradient(to bottom, #4c5844, #5a6a50);
+    background: linear-gradient(to bottom, var(--GreenBG), var(--LightGreenBG));
     border-radius: 4px;
 }
 
@@ -1206,7 +1208,7 @@ button._1iFnR7cGRa1kepep433pGx.h782PaUbu8xm3afLFh83E.Upr_VRmq8Pb8RWegwuVYb:is(.D
 }
 
 ._3v2Gg_GCpLHpHQDLFQ7cvI.hYVp3sXyS0uYfJnzVoK-m > ._3f3VJUtyLXUf_JDFE-BaQ6 {
-    background: linear-gradient(to bottom, #3e4637 12px, #3e4637);
+    background: linear-gradient(to bottom, var(--DarkGreenBG) 12px, var(--DarkGreenBG));
 }
 
 .Ru7OBQzSxqIo3jIsbtV9g {
@@ -1327,8 +1329,8 @@ svg:is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_DownArrowContextMenu,
 ._3aB-C2eTsfVtvZR5sC9N_r svg {
     fill: transparent !important;
     stroke: transparent !important;
-    background-image: url('images/dropdown.png');
-    background-repeat: no-repeat;
+    background: var(--Label);
+    mask: url('images/dropdown.png') no-repeat;
 }
 
 ._3ydigb6zZAjJ0JCDgHwSYA._2AzIX5kl9k6JnxLfR5H4kX:hover svg:is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_Play,
@@ -1467,37 +1469,37 @@ svg._17z_pd5KtnIoB7X3ydiPR6 * {
 }
 
 :root {
-    --dialogbg-master: #3e4637;
-    --darkclientbg-master: #282e22;
-    --backgroundstartsubtle-master: #3e4637;
-    --buttonface-master: #4c5844;
-    --buttonface2-master: #5a6a50;
-    --buttonfaceactive-master: #5a6a50;
-    --label-master: #d8ded3;
-    --label2-master: #a0aa95;
-    --Text-master: #d8ded3;
-    --Texthover-master: #c4b550;
-    --almostwhite-master: #d8ded3;
-    --almostBlack-master: #282e22;
-    --buttonborder-master: #808080;
-    --buttonbordersubtle-master: #282e22;
-    --buttonborderfocus-master: #c4b550;
-    --buttonborderdisabled-master: #282e22;
-    --GameDetailsGreen-master: #7ea64b;
-    --GameDetailsBlue-master: #7ea64b;
-    --FriendsInGameColor-master: #c4b550;
-    --FriendsOnlineColor-master: #d8ded3;
-    --Friendsdullgreen-master: #758666;
-    --PropertySheetBG-master: #3e4637;
-    --stblue-master: #7ea64b;
-    --Highlight5-master: #c4b550;
-    --contextmenubg: #3e4637;
-    --contextmenu1: #5a6a50;
-    --contextmenu2: #3e4637;
-    --contextmenuborder: #808080;
+    --dialogbg-master: var(--DarkGreenBG);
+    --darkclientbg-master: var(--BorderDark);
+    --backgroundstartsubtle-master: var(--DarkGreenBG);
+    --buttonface-master: var(--GreenBG);
+    --buttonface2-master: var(--LightGreenBG);
+    --buttonfaceactive-master: var(--LightGreenBG);
+    --label-master: var(--OffWhite);
+    --label2-master: var(--Label);
+    --Text-master: var(--OffWhite);
+    --Texthover-master: var(--Maize);
+    --almostwhite-master: var(--OffWhite);
+    --almostBlack-master: var(--BorderDark);
+    --buttonborder-master: var(--BorderBright);
+    --buttonbordersubtle-master: var(--BorderDark);
+    --buttonborderfocus-master: var(--Maize);
+    --buttonborderdisabled-master: var(--BorderDark);
+    --GameDetailsGreen-master: var(--FullGreen);
+    --GameDetailsBlue-master: var(--FullGreen);
+    --FriendsInGameColor-master: var(--Maize);
+    --FriendsOnlineColor-master: var(--OffWhite);
+    --Friendsdullgreen-master: var(--DimListText);
+    --PropertySheetBG-master: var(--DarkGreenBG);
+    --stblue-master: var(--FullGreen);
+    --Highlight5-master: var(--Maize);
+    --contextmenubg: var(--DarkGreenBG);
+    --contextmenu1: var(--LightGreenBG);
+    --contextmenu2: var(--DarkGreenBG);
+    --contextmenuborder: var(--BorderBright);
     --scrollradius: 0px;
     --buttonradius: 0px;
-    --friendsinactivetab: #3e4637;
+    --friendsinactivetab: var(--DarkGreenBG);
     --friendstabgradientstretch: 100%;
 }
 
@@ -1532,27 +1534,27 @@ svg._17z_pd5KtnIoB7X3ydiPR6 * {
     --color-greyneutral-1: var(--BorderDark) !important;
     --color-greyneutral-2: var(--DarkGreenBG) !important;
     --color-greyneutral-3: var(--DarkGreenBG) !important;
-    --color-greyneutral-4: #454f3d !important;
+    --color-greyneutral-4: color-mix(in srgb, var(--DarkGreenBG), var(--GreenBG)) !important;
     --color-greyneutral-5: var(--GreenBG) !important;
     --color-greyneutral-6: var(--GreenBG) !important;
-    --color-greyneutral-7: #536149 !important;
+    --color-greyneutral-7: color-mix(in srgb, var(--GreenBG), var(--LightGreenBG)) !important;
     --color-greyneutral-8: var(--LightGreenBG) !important;
-    --color-greyneutral-9: #667759 !important;
+    --color-greyneutral-9: color-mix(in srgb, var(--LightGreenBG), var(--DimListText)) !important;
     --color-greyneutral-10: var(--DimListText) !important;
     --color-greyneutral-11: var(--Label) !important;
     --color-greyneutral-12: var(--OffWhite) !important;
     --color-blue-1: var(--DarkGreenBG) !important;
-    --color-blue-2: #454f3d !important;
-    --color-blue-3: #454f3d !important;
-    --color-blue-4: #4c4a2a !important;
-    --color-blue-5: #5d5930 !important;
-    --color-blue-6: #6e6934 !important;
-    --color-blue-7: #807837 !important;
+    --color-blue-2: color-mix(in srgb, var(--DarkGreenBG), var(--GreenBG)) !important;
+    --color-blue-3: color-mix(in srgb, var(--DarkGreenBG), var(--GreenBG)) !important;
+    --color-blue-4: color-mix(in srgb, var(--MaizeBG) 35%, var(--BorderDark)) !important;
+    --color-blue-5: color-mix(in srgb, var(--MaizeBG), var(--BorderDark)) !important;
+    --color-blue-6: color-mix(in srgb, var(--MaizeBG) 67%, var(--BorderDark)) !important;
+    --color-blue-7: color-mix(in srgb, var(--MaizeBG) 84%, var(--BorderDark)) !important;
     --color-blue-8: var(--MaizeBG) !important;
-    --color-blue-9: #a89c46 !important;
+    --color-blue-9: color-mix(in srgb, var(--MaizeBG) 55%, var(--Maize)) !important;
     --color-blue-10: var(--Maize) !important;
-    --color-blue-11: #d0c268 !important;
-    --color-blue-12: #ece5b4 !important;
+    --color-blue-11: color-mix(in srgb, var(--Maize) 80%, white) !important;
+    --color-blue-12: color-mix(in srgb, var(--Maize) 35%, white) !important;
     --color-text-light-title: var(--OffWhite) !important;
     --color-text-light-subtitle: var(--OffWhite) !important;
     --color-text-light-body: var(--Label) !important;
@@ -2728,6 +2730,11 @@ svg._17z_pd5KtnIoB7X3ydiPR6 * {
 
 ._2-O4ZG0KrnSrzISHBKctFQ._5YTBr7WwIfzVU_3nUtAph {
     color: var(--DisabledText1);
+    opacity: var(--UninstalledOpacity, 100%);
+}
+
+._2-O4ZG0KrnSrzISHBKctFQ span {
+    font-size: var(--GameListText, 13px);
 }
 
 /* Right Click Menu */
@@ -2844,7 +2851,7 @@ svg._17z_pd5KtnIoB7X3ydiPR6 * {
 }
 
 .B-vCdL38RiJlhfSRgZv78._278jFDApipeB4kFsi44_F5:hover ._3Rb_j3lgHaVVIud4Gla7_m {
-    background-color: rgba(145, 134, 60, 0.45);
+    background-color: rgb(from var(--MaizeBG) r g b / 0.45);
 }
 
 .B-vCdL38RiJlhfSRgZv78._278jFDApipeB4kFsi44_F5 ._3Rb_j3lgHaVVIud4Gla7_m ._1vIlyxb5BAwKPUkOfO94qZ {
@@ -4923,11 +4930,11 @@ input[type='radio']:focus {
     background: var(--GreenBG) !important;
 }
 .miniProfileBottom {
-    background: rgba(40, 46, 34, 0.8) !important;
+    background: rgb(from var(--BorderDark) r g b / 0.8) !important;
     border-top: 1px solid var(--BorderDark);
 }
 .miniProfile .PlaytimeSection {
-    background: rgba(62, 70, 55, 0.92) !important;
+    background: rgb(from var(--DarkGreenBG) r g b / 0.92) !important;
     border-top: 1px solid var(--BorderDark);
 }
 .miniProfilePlayer :is(.persona, .\000070ersona) {
@@ -4953,7 +4960,7 @@ input[type='radio']:focus {
     color: var(--Maize) !important;
 }
 .miniProfile .mutualFriends {
-    background: rgba(40, 46, 34, 0.8) !important;
+    background: rgb(from var(--BorderDark) r g b / 0.8) !important;
     color: var(--Label) !important;
 }
 
@@ -5000,10 +5007,11 @@ html :is(.contextMenu, .\000063ontextMenu):is(.contextMenu, .\000063ontextMenu) 
     width: 15px !important;
     height: auto !important;
     padding: 0 !important;
-    background: url('images/dropdown.png') center / 9px 6px no-repeat !important;
+    background: var(--Label) !important;
+    mask: url('images/dropdown.png') center / 9px 6px no-repeat !important;
 }
 .DialogDropDown:hover .DialogDropDown_Arrow.DialogDropDown_Arrow {
-    background-image: url('images/dropdown_hover.png') !important;
+    background: var(--Maize) !important;
 }
 .DialogDropDown_Arrow svg {
     display: none !important;
@@ -5014,11 +5022,12 @@ svg:is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_DownArrowContextMenu > * 
 svg:is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_DownArrowContextMenu {
     fill: transparent !important;
     stroke: none !important;
-    background: url('images/dropdown.png') center / 9px 6px no-repeat !important;
+    background: var(--Label) !important;
+    mask: url('images/dropdown.png') center / 9px 6px no-repeat !important;
 }
 :hover > svg:is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_DownArrowContextMenu,
 :hover > * > svg:is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_DownArrowContextMenu {
-    background-image: url('images/dropdown_hover.png') !important;
+    background: var(--Maize) !important;
 }
 
 /* Library filter toggles */
@@ -5874,7 +5883,7 @@ dialog.ModalDialog {
 /* Workshop panel on a game page: the blueprint grid stays, tinted. No name in Millennium's table */
 ._16XMX-NFf5I- {
     background-color: var(--GreenBG) !important;
-    background-blend-mode: luminosity !important;
+    background-blend-mode: var(--PictureBlend, luminosity) !important;
 }
 
 /* A post opened from a game page */

@@ -1,0 +1,18 @@
+/* The seven pickers of colors.css; the other shades are mixes of them */
+:root:root {
+    --DarkGreenBG: var(--Custom1Window) !important;
+    --GreenBG: var(--Custom2Panel) !important;
+    --LightGreenBG: var(--Custom3Button) !important;
+    --BorderBright: var(--Custom4LightEdge) !important;
+    --BorderDark: var(--Custom5DarkEdge) !important;
+    --OffWhite: var(--Custom6Text) !important;
+    --Maize: var(--Custom7Accent) !important;
+    --MaizeBG: color-mix(in srgb, var(--Custom7Accent) 67%, var(--Custom5DarkEdge)) !important;
+    --Label: color-mix(in srgb, var(--Custom6Text) 60%, var(--Custom2Panel)) !important;
+    --DimListText: color-mix(in srgb, var(--Custom6Text) 32%, var(--Custom2Panel)) !important;
+    --DisabledText1: color-mix(in srgb, var(--Custom6Text) 30%, var(--Custom2Panel)) !important;
+    /* A filter cannot read a picked colour, so these icons are plain grey and white */
+    --MaizeFilter: brightness(0) invert(1);
+    --OffWhiteFilter: brightness(0) invert(87%);
+    --DisabledText1Filter: brightness(0) invert(50%);
+}

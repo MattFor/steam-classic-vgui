@@ -315,7 +315,7 @@
     }
 
     .html5_video_overlay .progress_bar_background {
-        background-color: #91863c28;
+        background-color: rgb(from var(--MaizeBG) r g b / 0.16);
     }
 
     .html5_video_overlay .progress_bar {

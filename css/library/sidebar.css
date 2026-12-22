@@ -245,6 +245,11 @@
 
 ._2-O4ZG0KrnSrzISHBKctFQ._5YTBr7WwIfzVU_3nUtAph {
     color: var(--DisabledText1);
+    opacity: var(--UninstalledOpacity, 100%);
+}
+
+._2-O4ZG0KrnSrzISHBKctFQ span {
+    font-size: var(--GameListText, 13px);
 }
 
 /* Right Click Menu */
