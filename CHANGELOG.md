@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.1] - 15:22 CET 22-12-2026
+
+### Changed
+
+- Buttons, menus, chat tabs and the list of settings pages are flat, without gradients. ([#3](https://github.com/MattFor/steam-classic-vgui/issues/3), reported by [@WXLR56](https://github.com/WXLR56))
+
+### Fixed
+
+- Name in the title bar shows status again: bright when online, maize in a game, dim when away or offline. Picture is greyed out when offline or invisible. The status line next to the picture stays when the lines of friends are off. ([#3](https://github.com/MattFor/steam-classic-vgui/issues/3), reported by [@WXLR56](https://github.com/WXLR56))
+
 ## [1.2.0] - 03:35 CET 22-12-2026
 
 ### Added
@@ -57,6 +67,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Profiles with their own background or theme keep their look.
 - Works with the current Steam client through Millennium 3.7.0 or later.
 
+[1.2.1]: https://github.com/MattFor/steam-classic-vgui/releases/tag/v1.2.1
 [1.2.0]: https://github.com/MattFor/steam-classic-vgui/releases/tag/v1.2.0
 [1.1.0]: https://github.com/MattFor/steam-classic-vgui/releases/tag/v1.1.0
 [1.0.0]: https://github.com/MattFor/steam-classic-vgui/releases/tag/v1.0.0
