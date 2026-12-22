@@ -13,6 +13,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- The Play, Install and Update buttons, the link bar and the activity boxes of a game page have their borders again. ([#2](https://github.com/MattFor/steam-classic-vgui/issues/2), reported by [@WXLR56](https://github.com/WXLR56))
+- The help button next to Community Content shows its question mark.
+- The titles of the Points Shop are readable.
+- Unread topics, awards, review thumbs and the 100% medal are no longer blue.
 - The bottom bar was at the top of Millennium's settings page.
 
 ## [1.1.0] - 01:14 CET 22-12-2026

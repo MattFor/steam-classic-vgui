@@ -660,6 +660,16 @@
         outline-offset: -1px !important;
         color: var(--OffWhite) !important;
     }
+    img[src*='forum_icon_Unread'],
+    img[src*='award_icon_blue'] {
+        filter: var(--MaizeFilter);
+    }
+    /* Blue thumbs take the tint of the panel behind them; the red ones stay red */
+    img[src*='icon_thumbsUp'],
+    .ico18.thumb_up,
+    .ico18.thumb_down {
+        mix-blend-mode: luminosity;
+    }
     img[src*='searchbox_workshop_submit'] {
         content: url('../images/search_input.png');
         object-fit: none;

@@ -68,15 +68,15 @@
 ._1FnJ6dPuknQFQ2RTpKTI16 ._3ydigb6zZAjJ0JCDgHwSYA,
 ._1FnJ6dPuknQFQ2RTpKTI16 ._3ydigb6zZAjJ0JCDgHwSYA:hover {
     transition: none;
-    background: var(--DarkGreenBG);
-    border: var(--Inset);
+    background: var(--DarkGreenBG) !important;
+    border: var(--Inset) !important;
     border-radius: 0%;
 }
 
 ._3cI5TXsFX3bvpR-7EBOtxq ._3ydigb6zZAjJ0JCDgHwSYA,
 ._3cI5TXsFX3bvpR-7EBOtxq ._3ydigb6zZAjJ0JCDgHwSYA:hover {
     background: var(--LightGreenBG) !important;
-    border: var(--Outset);
+    border: var(--Outset) !important;
 }
 
 ._3Y87YQY56ZCOqhgcZFaDc5 {
@@ -114,8 +114,8 @@
 ._3cI5TXsFX3bvpR-7EBOtxq > ._2AzIX5kl9k6JnxLfR5H4kX._2q-gZ3XJzlvSGHSF-GvSmi,
 ._2AzIX5kl9k6JnxLfR5H4kX._2q-gZ3XJzlvSGHSF-GvSmi:hover,
 ._3cI5TXsFX3bvpR-7EBOtxq > ._2AzIX5kl9k6JnxLfR5H4kX._2q-gZ3XJzlvSGHSF-GvSmi:hover {
-    background: var(--LightGreenBG);
-    border: var(--Outset);
+    background: var(--LightGreenBG) !important;
+    border: var(--Outset) !important;
     border-radius: 0%;
 }
 
@@ -585,9 +585,6 @@
     text-transform: none;
     background: transparent;
     color: var(--Maize);
-}
-._2lNdDLgjQdeBXmMlPO8lvq ._2890MptFADbe-IUQFQ8L1O {
-    display: none;
 }
 
 ._2r4TK4BAuU-J4FuF_O7v_5.A6G1leLXs7Vqw45hoXg-l ._31ptFGGMZrSQc5BCX1e5lm {

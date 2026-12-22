@@ -114,12 +114,6 @@
     color: var(--Texthover-master) !important;
 }
 
-._2r4TK4BAuU-J4FuF_O7v_5._3-V8vjmrwuJM6Ws3tsjFJj > div {
-    background: none !important;
-    background-size: 93% 100% !important;
-    background-repeat: no-repeat !important;
-}
-
 ._31ptFGGMZrSQc5BCX1e5lm._3KfxIwlXEvum7FCD_AM2_t {
     background: none !important;
 }
@@ -210,7 +204,6 @@ button,
     color: var(--Texthover-master) !important;
 }
 
-.S2Fu9HxHCA5MaCLGrN2ib,
 .UVeN0kaD3zv1feMj_mMw5 {
     border: 0 !important;
 }
@@ -582,8 +575,9 @@ div._25YVDTaClw6Y2COPsU0UaV._1vMU1vG5ZtLihr3mfXUymR {
 
 ._2-kDc3UDR-GN6V1lBpSupb,
 ._3UShzJcf4CyVupLSI3kqfD {
-    border: none;
-    color: var(--label-master);
+    border-color: var(--DimListText);
+    border-radius: 0;
+    color: var(--label2-master);
 }
 
 ._1LJqx_qFOC8199RBQO5kU8,
@@ -1638,15 +1632,15 @@ svg._17z_pd5KtnIoB7X3ydiPR6 * {
 ._1FnJ6dPuknQFQ2RTpKTI16 ._3ydigb6zZAjJ0JCDgHwSYA,
 ._1FnJ6dPuknQFQ2RTpKTI16 ._3ydigb6zZAjJ0JCDgHwSYA:hover {
     transition: none;
-    background: var(--DarkGreenBG);
-    border: var(--Inset);
+    background: var(--DarkGreenBG) !important;
+    border: var(--Inset) !important;
     border-radius: 0%;
 }
 
 ._3cI5TXsFX3bvpR-7EBOtxq ._3ydigb6zZAjJ0JCDgHwSYA,
 ._3cI5TXsFX3bvpR-7EBOtxq ._3ydigb6zZAjJ0JCDgHwSYA:hover {
     background: var(--LightGreenBG) !important;
-    border: var(--Outset);
+    border: var(--Outset) !important;
 }
 
 ._3Y87YQY56ZCOqhgcZFaDc5 {
@@ -1684,8 +1678,8 @@ svg._17z_pd5KtnIoB7X3ydiPR6 * {
 ._3cI5TXsFX3bvpR-7EBOtxq > ._2AzIX5kl9k6JnxLfR5H4kX._2q-gZ3XJzlvSGHSF-GvSmi,
 ._2AzIX5kl9k6JnxLfR5H4kX._2q-gZ3XJzlvSGHSF-GvSmi:hover,
 ._3cI5TXsFX3bvpR-7EBOtxq > ._2AzIX5kl9k6JnxLfR5H4kX._2q-gZ3XJzlvSGHSF-GvSmi:hover {
-    background: var(--LightGreenBG);
-    border: var(--Outset);
+    background: var(--LightGreenBG) !important;
+    border: var(--Outset) !important;
     border-radius: 0%;
 }
 
@@ -2155,9 +2149,6 @@ svg._17z_pd5KtnIoB7X3ydiPR6 * {
     text-transform: none;
     background: transparent;
     color: var(--Maize);
-}
-._2lNdDLgjQdeBXmMlPO8lvq ._2890MptFADbe-IUQFQ8L1O {
-    display: none;
 }
 
 ._2r4TK4BAuU-J4FuF_O7v_5.A6G1leLXs7Vqw45hoXg-l ._31ptFGGMZrSQc5BCX1e5lm {
@@ -3245,10 +3236,6 @@ button:is(.DialogButton, .\000044ialogButton).MXh6nju1KU9_oaQCaR06e::before {
 
 .u1xD3KJEgksF_J_5TLZzO ._2Th-vimU76KOpmdy45yu52 ._2wbrxC_eBJa8BqRcsMJhlb {
     background: var(--GreenBG);
-}
-
-.u1xD3KJEgksF_J_5TLZzO ._2Th-vimU76KOpmdy45yu52 ._2890MptFADbe-IUQFQ8L1O {
-    display: none;
 }
 
 ._3IWn-2rn7x98o5fDd0rAxb._2_dwxMdH27kBf-gQ3Wrk7z,
@@ -5800,6 +5787,11 @@ svg:is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_DownArrowContextMenu {
     margin-right: 8px;
     vertical-align: -5px;
     background: url('images/steam_logo.svg') center / contain no-repeat;
+}
+
+/* Medal on the badge of a game with every achievement */
+._1LJqx_qFOC8199RBQO5kU8 {
+    --award-base-color: var(--Maize) !important;
 }
 
 /* Home bar logo, clipped to the bar */

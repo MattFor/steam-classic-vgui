@@ -813,6 +813,11 @@ svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu {
     background: url('../images/steam_logo.svg') center / contain no-repeat;
 }
 
+/* Medal on the badge of a game with every achievement */
+._1LJqx_qFOC8199RBQO5kU8 {
+    --award-base-color: var(--Maize) !important;
+}
+
 /* Home bar logo, clipped to the bar */
 .HomeBox .Bar {
     overflow: hidden !important;

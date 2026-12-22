@@ -234,7 +234,9 @@ def border_color(value):
 
 
 # gradient text: recolour as text, and set the clip again after a new background shorthand
-TEXT_CLIP = re.compile(r'(?:^|;)\s*(?:-webkit-)?background-clip\s*:\s*text\b', re.IGNORECASE)
+TEXT_CLIP = re.compile(
+	r'(?:^|;)\s*(?:(?:-webkit-)?background-clip\s*:\s*text\b|background\s*:[^;]*[\s)]text\s*(?:[;!]|$))', re.IGNORECASE
+)
 BG_PAINT = re.compile(r'^background(-image)?$')
 
 
@@ -278,7 +280,7 @@ def recolor_block(content, keep_all=False):
 				print(f'border shorthand kept whole: {d.name}:{value.strip()}', file=sys.stderr)
 		if changed or reset or keep_all:
 			decls.append('{}:{}{}'.format(name, value.strip(), '!important' if d.important else ''))
-		if changed and text_clip and d.lower_name == 'background':
+		if changed and text_clip and d.lower_name == 'background' and not TEXT_CLIP.search(f'background:{value}'):
 			decls.append('-webkit-background-clip:text;background-clip:text')
 	return ';'.join(decls) if any_changed else ''
 
@@ -475,6 +477,10 @@ def selfcheck():
 	assert recolor_rules(clip, []) == [
 		'.t{background:-webkit-linear-gradient(180deg, #c4b550, #c4b550);-webkit-background-clip:text;background-clip:text}'
 	], recolor_rules(clip, [])
+	clip = tinycss2.parse_stylesheet('.t{background:linear-gradient(180deg, rgb(60,141,214), rgb(125,176,215)) text}')
+	assert recolor_rules(clip, []) == ['.t{background:linear-gradient(180deg, #c4b550, #c4b550) text}'], recolor_rules(
+		clip, []
+	)
 	print('ok')
 
 
