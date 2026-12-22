@@ -268,8 +268,7 @@
 .DesktopUI .PP7LM0Ow1K5qkR8WElLpt,
 ._3qIuY9S_vXm3IQS-uE9SRS .PP7LM0Ow1K5qkR8WElLpt,
 .PP7LM0Ow1K5qkR8WElLpt {
-    background-color: var(--dialogbg-master) !important;
-    background-image: linear-gradient(to bottom, var(--buttonbordersubtle-master), var(--dialogbg-master)) !important;
+    background: var(--contextmenubg) !important;
     border: 1px solid transparent !important;
     border-radius: 1.5px;
     box-shadow: 0 0 0px 1.5px var(--buttonbordersubtle-master) !important;
@@ -318,11 +317,7 @@
 }
 
 ._2XZq-_f6npaQdAgeRzKIkz {
-    background: linear-gradient(
-        to bottom,
-        var(--buttonface-master),
-        var(--dialogbg-master) var(--friendstabgradientstretch)
-    );
+    background: var(--buttonface-master);
     border-radius: 0;
 }
 
@@ -331,7 +326,7 @@
 }
 
 .chatTabSelector {
-    background: linear-gradient(to bottom, var(--buttonface-master), var(--dialogbg-master));
+    background: var(--buttonface-master);
 }
 
 ._2XZq-_f6npaQdAgeRzKIkz:not(.Yd-DsWkYiFiYwpci--Yk_) {
@@ -356,7 +351,7 @@
 
 .inviteAnotherFriendButton {
     border-radius: 5px;
-    background: linear-gradient(to bottom, var(--buttonface2-master), var(--PropertySheetBG-master));
+    background: var(--buttonface-master);
     border: 1px solid var(--buttonborder-master);
 }
 
@@ -454,14 +449,11 @@ form._3Ule3rolhZJiBN4yNNtk1s,
     --PropertySheetBG-master: var(--DarkGreenBG);
     --stblue-master: var(--FullGreen);
     --Highlight5-master: var(--Maize);
-    --contextmenubg: var(--DarkGreenBG);
-    --contextmenu1: var(--LightGreenBG);
-    --contextmenu2: var(--DarkGreenBG);
+    --contextmenubg: var(--GreenBG);
     --contextmenuborder: var(--BorderBright);
     --scrollradius: 0px;
     --buttonradius: 0px;
     --friendsinactivetab: var(--DarkGreenBG);
-    --friendstabgradientstretch: 100%;
 }
 
 /* css/universal.css */

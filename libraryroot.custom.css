@@ -271,7 +271,7 @@ button:is(.DialogButton, .\000044ialogButton),
 ._23SnllqT_AqZ1C_QHcNQ4Z ._29NTOneobxPjUfxHUk9N8Y ._3uMa3icVa3JTCGQKPeUikO,
 ._23SnllqT_AqZ1C_QHcNQ4Z ._29NTOneobxPjUfxHUk9N8Y ._2kWWyBO7w_F76NB8sBw86c,
 ._3SkuN_ykQuWGF94fclHdhJ ._2aw5aUUo3lrK6wxJb4_ms5 {
-    background: linear-gradient(to bottom, var(--buttonface2-master), var(--PropertySheetBG-master)) !important;
+    background: var(--buttonface-master) !important;
     border: 1px solid var(--buttonborder-master) !important;
     border-radius: var(--buttonradius) !important;
 }
@@ -346,8 +346,7 @@ button:is(.DialogButton, .\000044ialogButton):hover,
 .DesktopUI .PP7LM0Ow1K5qkR8WElLpt,
 ._3qIuY9S_vXm3IQS-uE9SRS .PP7LM0Ow1K5qkR8WElLpt,
 .PP7LM0Ow1K5qkR8WElLpt {
-    background-color: var(--contextmenubg) !important;
-    background-image: linear-gradient(to bottom, var(--contextmenu1), var(--contextmenu2)) !important;
+    background: var(--contextmenubg) !important;
     border: 1.5px solid transparent !important;
     border-radius: 1.5px;
     box-shadow: 0 0 0px 1.5px var(--contextmenuborder) !important;
@@ -873,7 +872,7 @@ div._20QAC4WMXm8qFE8waUT5oo > div._12vo5L1hsNGdao6_ssuirS > div > input {
 }
 
 ._2kwFFHckg8jvnwJfg9-la8:is(.PageListColumn, .\000050ageListColumn):is(.Panel, .\000050anel) {
-    background: linear-gradient(to bottom, var(--dialogbg-master), var(--almostBlack-master) 95%);
+    background: var(--dialogbg-master);
 }
 
 ._2kwFFHckg8jvnwJfg9-la8:is(.PageListColumn, .\000050ageListColumn):is(.Panel, .\000050anel)::before {
@@ -1014,7 +1013,7 @@ div._20QAC4WMXm8qFE8waUT5oo > div._12vo5L1hsNGdao6_ssuirS > div > input {
 }
 
 .TSlxCkeUMGwzmg21_WU8- {
-    background: linear-gradient(to bottom, var(--buttonface-master), var(--dialogbg-master));
+    background: var(--buttonface-master);
     border-radius: 0;
     border: none !important;
 }
@@ -1197,7 +1196,7 @@ button._1iFnR7cGRa1kepep433pGx.h782PaUbu8xm3afLFh83E.Upr_VRmq8Pb8RWegwuVYb:is(.D
 
 ._2UyOBeiSdBayaFdRa39N2O:hover {
     color: var(--Text-master);
-    background: linear-gradient(to bottom, var(--GreenBG), var(--LightGreenBG));
+    background: var(--LightGreenBG);
     border-radius: 4px;
 }
 
@@ -1493,14 +1492,11 @@ svg._17z_pd5KtnIoB7X3ydiPR6 * {
     --PropertySheetBG-master: var(--DarkGreenBG);
     --stblue-master: var(--FullGreen);
     --Highlight5-master: var(--Maize);
-    --contextmenubg: var(--DarkGreenBG);
-    --contextmenu1: var(--LightGreenBG);
-    --contextmenu2: var(--DarkGreenBG);
+    --contextmenubg: var(--GreenBG);
     --contextmenuborder: var(--BorderBright);
     --scrollradius: 0px;
     --buttonradius: 0px;
     --friendsinactivetab: var(--DarkGreenBG);
-    --friendstabgradientstretch: 100%;
 }
 
 /* css/universal.css */
@@ -5458,9 +5454,25 @@ svg:is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_DownArrowContextMenu {
     color: var(--DimListText) !important;
 }
 
-/* Top bar hover colours */
+/* Account name in the top bar: the persona colours of vgui-common.css */
 .AccountMenu > div {
     color: var(--Label) !important;
+}
+.AccountMenu.online > div {
+    color: var(--OffWhite) !important;
+}
+.AccountMenu.awayOrSnooze > div {
+    color: var(--Label) !important;
+}
+.AccountMenu:is(.ingame, .\000069ngame) > div {
+    color: var(--Maize) !important;
+}
+.AccountMenu.offline > div {
+    color: var(--DimListText) !important;
+}
+/* The filter Steam gives the avatars of offline friends */
+.AccountMenu.offline :is(.avatar, .\000061vatar) {
+    filter: brightness(60%) saturate(50%);
 }
 .MenuWrapper:hover .AccountMenu > div {
     color: var(--Maize) !important;

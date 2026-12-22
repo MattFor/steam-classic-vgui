@@ -475,9 +475,25 @@ svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu {
     color: var(--DimListText) !important;
 }
 
-/* Top bar hover colours */
+/* Account name in the top bar: the persona colours of vgui-common.css */
 .AccountMenu > div {
     color: var(--Label) !important;
+}
+.AccountMenu.online > div {
+    color: var(--OffWhite) !important;
+}
+.AccountMenu.awayOrSnooze > div {
+    color: var(--Label) !important;
+}
+.AccountMenu.ingame > div {
+    color: var(--Maize) !important;
+}
+.AccountMenu.offline > div {
+    color: var(--DimListText) !important;
+}
+/* The filter Steam gives the avatars of offline friends */
+.AccountMenu.offline .avatar {
+    filter: brightness(60%) saturate(50%);
 }
 .MenuWrapper:hover .AccountMenu > div {
     color: var(--Maize) !important;

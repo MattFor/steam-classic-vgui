@@ -61,7 +61,7 @@ Reload Steam's UI after each change. How the files fit together and what to do a
 
 ### Help
 
-Ask on [Discord](https://discord.gg/T2yNra8A9x) or open an [issue](https://github.com/MattFor/steam-classic-vgui/issues). Tips go to [Ko-fi](https://ko-fi.com/mattfor).
+Ask on [Discord](https://discord.gg/T2yNra8A9x) or open an [issue](https://github.com/MattFor/steam-classic-vgui/issues). **[Want to leave a tip? Check out my Ko-fi](https://ko-fi.com/mattfor)**.
 
 ## License
 

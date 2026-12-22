@@ -1,4 +1,5 @@
-.avatarStatus {
+/* The account button in the title bar keeps its line: it shows your own status */
+.avatarStatus:not(.AccountMenu *) {
     background: transparent !important;
     width: 0 !important;
 }
