@@ -851,6 +851,11 @@ svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu {
     overflow: hidden !important;
 }
 
+/* Links under Play: whole-pixel position, else a label moves 1px when hover repaints it */
+._7f4Zwi0wQiQ- {
+    transform: translate(0);
+}
+
 /* Play icon on wide capsules */
 .LibraryItemActionButton.Play svg {
     fill: var(--OffWhite) !important;

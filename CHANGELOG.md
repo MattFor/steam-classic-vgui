@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Fixed
+
+- Game covers in the library lift and tilt under the pointer.
+- The link buttons on a game page (Store Page, Community Hub, Discussions) keep their text in place under the pointer.
+
 ## [1.3.0] - 16:02 CET 26-12-2026
 
 ### Changed

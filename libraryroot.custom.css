@@ -3101,19 +3101,7 @@ a.oNRva9jZn5I-:hover{color:var(--OffWhite);background-color:var(--LightGreenBG)}
 }
 
 /* css/library/home.css */
-/* Disable tilt on hover =====================================================================*/
-._54PuCatl_tYG836TOs4Mv .WYgDg9NyCcMIVuMyZ_NBC:hover:not(:is(.Landscape, .\00004candscape)) {
-    transform: rotateX(0deg) translateZ(0px);
-    box-shadow: none;
-    filter: brightness(1) contrast(1) saturate(1);
-}
-
-/* Disable zoom & shine =====================================================================*/
-._54PuCatl_tYG836TOs4Mv .WYgDg9NyCcMIVuMyZ_NBC:hover:not(:is(.Portrait, .\000050ortrait)) img {
-    transform: scale(1) !important;
-    filter: brightness(1) contrast(1) saturate(1) !important;
-}
-
+/* Disable shine =====================================================================*/
 .MyNb5dG3FsBnKdp8j_ntk {
     display: none;
 }
@@ -3273,10 +3261,6 @@ a.oNRva9jZn5I-:hover{color:var(--OffWhite);background-color:var(--LightGreenBG)}
     box-shadow: none;
 }
 
-:is(.Draggable, .\000044raggable):is(.HoversEnabled, .\000048oversEnabled):not(.cooZdx-qHovBnYBsOuBdr):hover ._2jj5TjFhHD1lvxMlpJYek6 {
-    transform: translateZ(0);
-}
-
 ._23SnllqT_AqZ1C_QHcNQ4Z :is(.XTpoZLWc4Qj5P6VF4s1_X, .-pCoRG3JSeM-) {
     transition: none;
     background-color: var(--GreenBG);
@@ -3394,8 +3378,8 @@ button:is(.DialogButton, .\000044ialogButton).MXh6nju1KU9_oaQCaR06e::before {
     border: var(--Outset);
     border-radius: 0%;
     background-color: var(--GreenBG);
-    transition: none;
-    transform: translateY(-3px);
+    /* not a transform: Steam lifts the badge with the cover on hover */
+    top: -3px;
     box-shadow: none;
 }
 
@@ -6200,6 +6184,11 @@ svg:is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_DownArrowContextMenu {
 /* Home bar logo, clipped to the bar */
 .HomeBox :is(.Bar, .\000042ar) {
     overflow: hidden !important;
+}
+
+/* Links under Play: whole-pixel position, else a label moves 1px when hover repaints it */
+._7f4Zwi0wQiQ- {
+    transform: translate(0);
 }
 
 /* Play icon on wide capsules */
