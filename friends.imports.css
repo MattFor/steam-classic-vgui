@@ -1,5 +1,6 @@
 @import url(css/classic-fallback-friends.css);
 @import url(css/universal.css);
+@import url(css/client/recolor.css);
 
 @import url(css/friends/friends.css);
 @import url(css/friends/chat.css);

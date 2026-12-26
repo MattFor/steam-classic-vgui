@@ -6,3 +6,5 @@ _2-p7shAZYrRijpaTU9bAFR elUsDdX4Q6k- What's New card, options button holder
 _28IqrZIgxpqkUQyhdaLDUN l-LiNZMxAiU- What's New card, game name
 XTpoZLWc4Qj5P6VF4s1_X -pCoRG3JSeM- shelf header rule, left half
 _2_vG6TwMW2XtyLlTEaODH9 bhfWNpXbH4Q- slider track (Settings)
+DialogDropDownMenu AWM2T-sfNd0- dropdown list
+DialogDropDownMenu_Item S7ceo4XABGY- row of a dropdown list

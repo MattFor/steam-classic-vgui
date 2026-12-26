@@ -243,9 +243,19 @@ svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu {
 .ActiveItemRightColumn {
     border-left: var(--Inset);
 }
-.LegendBox svg,
-.DownloadGraph svg {
-    filter: hue-rotate(-150deg) saturate(0.55) brightness(0.95);
+.tkIUEN-5A1w- svg,
+.yWCH9MbiiUA-.avwU12wu5Gk- {
+    color: var(--Maize) !important;
+}
+/* Data from another PC in the local network */
+.yWCH9MbiiUA-._8-sc1yW-TII- {
+    color: var(--Label) !important;
+}
+.ujl-GeqOF6k- .M-yuEqlyj14-.-qVaIxCW35k- {
+    background-color: var(--FullGreen) !important;
+}
+.a6xH5atXYKg- .Vs6wldVWkJg- {
+    stroke: var(--FullGreen) !important;
 }
 
 /* Settings window */
@@ -1079,4 +1089,41 @@ dialog.ModalDialog {
 .MillenniumColorPicker {
     border: var(--Inset) !important;
     border-radius: 0 !important;
+}
+
+/* Hover card of a cover: the "Updated" label, its dot beside the text */
+.eGkTudieMBU-.T22rEp1mxQc- {
+    display: flex !important;
+}
+.eGkTudieMBU- ._01i--wSznN0- {
+    color: var(--Maize) !important;
+}
+.eGkTudieMBU- .x-mHpamaz3s- {
+    background: var(--Maize) !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+/* View > Update News, behind the page */
+.CDZGBLU0BV8- {
+    background: var(--DarkGreenBG) !important;
+}
+
+/* The line under a selected tab, small headings in dialogs */
+._7Ncqx72nJZs-::after {
+    background-color: var(--Maize) !important;
+}
+.tiOvs-K9tI4- {
+    color: var(--Label) !important;
+}
+
+/* Community content of a game page: guide cards and picture titles */
+.Bd-H4HR42hw- {
+    background: var(--DarkGreenBG) !important;
+}
+.Q7At-SDdj7I- {
+    color: var(--Label) !important;
+}
+.rQTrYo05cMA- {
+    color: var(--OffWhite) !important;
 }

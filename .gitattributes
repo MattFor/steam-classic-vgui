@@ -11,4 +11,6 @@ private/** filter=git-crypt diff=git-crypt
 libraryroot.custom.css linguist-generated=true
 friends.custom.css linguist-generated=true
 webkit.css linguist-generated=true
+webkit.pages.css linguist-generated=true
 css/webkit/recolor.css linguist-generated=true
+css/client/recolor.css linguist-generated=true

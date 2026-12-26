@@ -215,7 +215,11 @@
 
   "Patches": [
     {
-      "MatchRegexString": "^https://([^/]*\\.)?(steampowered|steamcommunity|steamgames|steam-chat|steamstatic)\\.com(/.*)?$",
+      "MatchRegexString": "^(?!https://steamcommunity\\.com/(id|profiles)/[^/?#]+/?([?#].*)?$)https://([^/]*\\.)?(steampowered|steamcommunity|steamgames|steam-chat|steamstatic)\\.com(/.*)?$",
+      "TargetCss": "webkit.pages.css"
+    },
+    {
+      "MatchRegexString": "^https://steamcommunity\\.com/(id|profiles)/[^/?#]+/?([?#].*)?$",
       "TargetCss": "webkit.css"
     }
   ],

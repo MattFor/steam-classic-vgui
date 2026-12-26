@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Join the files listed in *.imports.css into the three stylesheets Millennium loads.
+"""Join the files listed in *.imports.css into the stylesheets Millennium loads.
 
-python3 tools/bundle.py          write libraryroot.custom.css, friends.custom.css, webkit.css
+python3 tools/bundle.py          write libraryroot.custom.css, friends.custom.css, webkit.css, webkit.pages.css
 python3 tools/bundle.py --check  exit 1 if one is out of date
 """
 
+import doctest
 import pathlib
 import posixpath
 import re
@@ -16,9 +17,98 @@ BUNDLES = {
 	'friends.imports.css': 'friends.custom.css',
 	'webkit.imports.css': 'webkit.css',
 }
+# the same sheet without @scope, for all pages but profiles: @scope makes a page restyle itself on each hover
+PLAIN = {'webkit.css': 'webkit.pages.css'}
 IMPORT = re.compile(r'@import\s+url\(\s*["\']?([^"\')]+)["\']?\s*\)\s*;')
 # a quoted url() ends at its quote, so url() inside a data: SVG is skipped
 URL = re.compile(r'url\(\s*(?:"([^"]*)"|\'([^\']*)\'|([^"\'\s)][^)]*?))\s*\)')
+
+
+# a string, a comment, or one of the marks that split a stylesheet
+TOKEN = re.compile(r'"(?:\\.|[^"\\])*"|\'(?:\\.|[^\'\\])*\'|/\*.*?\*/|\\.|[{};,()\[\]]', re.DOTALL)
+TIED = re.compile(r'[.#]|:root|^(?:body|button|h[1-6]|input|option|select|textarea)\b')
+PSEUDO_ELEMENT = re.compile(r'::[\w-]+|:(?:before|after|first-line|first-letter)\b')
+
+
+def split(text, marks):
+	"""Yield (piece, mark) for each mark outside strings, comments and brackets."""
+	start = depth = 0
+	for m in TOKEN.finditer(text):
+		t = m.group()
+		if t in marks and not depth:
+			yield text[start : m.start()], t
+			start = m.end()
+		elif t in '([':
+			depth += 1
+		elif t in ')]':
+			depth -= 1
+	yield text[start:], ''
+
+
+def raise_selector(selector):
+	"""Add the weight of one tag name, so that a rule wins a tie with Steam's own as it does inside @scope.
+
+	>>> raise_selector('.a > .b:hover')
+	'.a > .b:hover:not(_)'
+	>>> raise_selector(':scope.x .b:is(.c, .d)::before')
+	':root.x .b:is(.c, .d):not(_)::before'
+	>>> raise_selector('.a:after')
+	'.a:not(_):after'
+
+	Not on a rule for a bare tag, there it makes Chromium restyle everything below. TIED lists the tags that need it.
+
+	>>> raise_selector('.a > img')
+	'.a > img'
+	>>> raise_selector('.a > button')
+	'.a > button:not(_)'
+	"""
+	s = selector.replace(':scope', ':root').rstrip()
+	depth = last = 0
+	end = len(s)
+	for i, c in enumerate(s):
+		depth += (c in '([') - (c in ')]')
+		if depth:
+			continue
+		if c in ' \t\n>+~' and s[i - 1 : i] != '\\':
+			last = i + 1
+		elif PSEUDO_ELEMENT.match(s, i):
+			end = i
+			break
+	return f'{s[:end]}:not(_){s[end:]}' if TIED.search(s[last:end]) else s
+
+
+def unscope(css):
+	"""Take the rules out of their @scope blocks.
+
+	>>> unscope('.z{a:b} @scope (html) {.a,.b:is(.c,.d){x:y;&:hover{x:z}} @media all{.e{x:y}}} .f{a:b}')
+	'.z{a:b} .a:not(_),.b:is(.c,.d):not(_){x:y;&:hover{x:z}} @media all{.e:not(_){x:y}} .f{a:b}'
+	>>> unscope('@scope (html) {@keyframes k{from{x:y}}/* a, b */ .a{c:";}"}}')
+	'@keyframes k{from{x:y}}/* a, b */ .a:not(_){c:";}"}'
+	"""
+	out, stack = [], []
+	for piece, mark in split(css, '{};'):
+		if mark != '{':
+			closed = stack.pop() if mark == '}' else ''
+			out.append(piece + ('' if closed == 'scope' else mark))
+			continue
+		lead = re.match(r'(?:\s|/\*.*?\*/)*', piece, re.DOTALL).group()
+		head = piece[len(lead) :]
+		if head.startswith('@scope'):
+			stack.append('scope')
+			out.append(lead)
+			continue
+		if head.startswith(('@media', '@supports', '@container', '@layer')):
+			kind = 'group'
+		elif head.startswith('@'):
+			kind = 'other'
+		else:
+			kind = 'style'
+			if 'scope' in stack and not {'style', 'other'} & set(stack):
+				head = ','.join(raise_selector(s) for s, _ in split(head, ','))
+				head += piece[len(piece.rstrip()) :]
+		stack.append(kind)
+		out.append(lead + head + '{')
+	return ''.join(out)
 
 
 def rebase(css, rel_dir):
@@ -79,11 +169,18 @@ def keep_literals(css):
 
 
 def main():
+	if doctest.testmod().failed:
+		sys.exit(1)
 	stale = []
+	texts = {}
 	for src, out in BUNDLES.items():
 		text = build(src)
-		if out != 'webkit.css':
+		if out in PLAIN:
+			texts[PLAIN[out]] = unscope(text)
+		else:
 			text = keep_literals(pair_classes(text))  # client only
+		texts[out] = text
+	for out, text in texts.items():
 		path = ROOT / out
 		if path.exists() and path.read_text() == text:
 			continue

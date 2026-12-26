@@ -163,6 +163,66 @@ function whiteCanvasForForeignPages() {
     }).observe(document.documentElement, { subtree: true, childList: true, characterData: true, attributes: true });
 }
 
+// Write :is(.a, .b) out as .a, .b from the right, until a class at the end of the selector can index the rule.
+function writeOutLists(selectorText) {
+    // :is(:is(.a, .b), .c) is :is(.a, .b, .c)
+    let text = selectorText;
+    for (let before = ''; before !== text;) {
+        before = text;
+        text = text.replace(/(?<=[(,]\s*):is\(([^()]*)\)(?=\s*[,)])/g, '$1');
+    }
+    if (/\([^()]*\(/.test(text)) return selectorText;
+    const indexed = (selector) => {
+        const plain = selector.replace(/\([^()]*\)/g, '').trim();
+        return /[.#]/.test(plain.split(/[ >+~]+/).pop());
+    };
+    return text
+        .split(/,(?![^()]*\))/)
+        .flatMap((selector) => {
+            let out = [selector];
+            while (!indexed(out[0])) {
+                const start = out[0].lastIndexOf(':is(');
+                if (start < 0) break;
+                const end = out[0].indexOf(')', start);
+                const list = out[0].slice(start + 4, end).split(',');
+                const names = [...new Set(list.map((name) => name.trim()))];
+                // another kind of selector in the list would change the specificity
+                if (!names.every((name) => /^\.([\w-]|\\[\da-f]+ )+$/i.test(name))) break;
+                if (names.length * out.length > 64) break;
+                out = out.flatMap((s) => names.map((name) => s.slice(0, start) + name + s.slice(end + 1)));
+            }
+            return out;
+        })
+        .join(',');
+}
+
+// Millennium serves .Name as :is(.Name, .hash). Chromium cannot index a rule that ends in such a list and tries it on
+// every element, so long lists stutter under the mouse wheel.
+function indexStylesheet() {
+    const link = document.querySelector('link[href*="/libraryroot.custom.css"]');
+    if (!link) return;
+    // only a sheet loaded with CORS can be edited
+    const copy = link.cloneNode();
+    copy.crossOrigin = 'anonymous';
+    copy.onerror = () => copy.remove();
+    copy.onload = () => {
+        const walk = (rules) => {
+            for (const rule of rules) {
+                if (rule.selectorText?.includes(':is(')) rule.selectorText = writeOutLists(rule.selectorText);
+                else if (rule.cssRules) walk(rule.cssRules);
+            }
+        };
+        try {
+            walk(copy.sheet.cssRules);
+            link.remove();
+        } catch (e) {
+            console.error(e);
+            copy.remove();
+        }
+    };
+    link.after(copy);
+}
+
 // every window runs this script; only the overlay browser has this element
 waitForElement('[class~="OverlayBrowser_Browser"]', 15000).then(whiteCanvasForForeignPages, () => {});
 
@@ -171,5 +231,6 @@ releaseForeignTabs();
 if (document.title.toLowerCase() === 'steam') {
     setTimeout(() => {
         runStyling();
+        indexStylesheet();
     }, 2500);
 }

@@ -5,4 +5,6 @@ private/
 libraryroot.custom.css
 friends.custom.css
 webkit.css
+webkit.pages.css
 css/webkit/recolor.css
+css/client/recolor.css

@@ -31,6 +31,33 @@
 .chatentry_chatTextarea {
     border-radius: 0 !important;
 }
+/* The message box is sunken, the buttons next to it are raised */
+form.pvP8JT4e7EA- {
+    background: var(--DarkGreenBG) !important;
+    border: 1px solid !important;
+    border-color: var(--BorderDark) var(--BorderBright) var(--BorderBright) var(--BorderDark) !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+.CVH0kQ-5qJ4- {
+    background: none !important;
+    box-shadow: none !important;
+}
+.CVH0kQ-5qJ4- .kzKCSSWaRZ4- {
+    background: var(--LightGreenBG) !important;
+    border: 1px solid !important;
+    border-color: var(--BorderBright) var(--BorderDark) var(--BorderDark) var(--BorderBright) !important;
+    border-radius: 0 !important;
+}
+.CVH0kQ-5qJ4- .kzKCSSWaRZ4-:active {
+    border-color: var(--BorderDark) var(--BorderBright) var(--BorderBright) var(--BorderDark) !important;
+}
+.CVH0kQ-5qJ4- .kzKCSSWaRZ4- svg {
+    color: var(--OffWhite) !important;
+}
+.CVH0kQ-5qJ4- .kzKCSSWaRZ4-:hover svg {
+    color: var(--Maize) !important;
+}
 .nameWidthLabel {
     color: var(--Label) !important;
 }
@@ -133,6 +160,9 @@
 .msgText,
 .msgText span {
     color: var(--OffWhite) !important;
+}
+.chatHistory a:not(.RTkq2WI2bK4-, .oNRva9jZn5I-) {
+    color: var(--Maize) !important;
 }
 .serverMsg .msgText {
     color: var(--Label) !important;

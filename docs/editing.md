@@ -6,17 +6,19 @@
 |------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
 | `skin.json`                                                            | Theme entry and the options shown in Millennium                                                  |
 | `libraryroot.imports.css`, `friends.imports.css`, `webkit.imports.css` | Which files make up the client windows, the friends and chat windows, and web pages, in order    |
-| `libraryroot.custom.css`, `friends.custom.css`, `webkit.css`           | Generated: those files joined, the ones Millennium loads                                         |
-| `libraryroot.custom.js`                                                | Moves the menu, top bar and bottom bar into the old layout                                       |
+| `libraryroot.custom.css`, `friends.custom.css`, `webkit.css`           | Generated: those files joined, the ones Millennium loads; `webkit.css` is for profile pages      |
+| `webkit.pages.css`                                                     | Generated: `webkit.css` without its `@scope` blocks, for all other web pages                     |
+| `libraryroot.custom.js`                                                | Moves the menu, top bar and bottom bar into the old layout, and speeds up the stylesheet         |
 | `css/universal.css`                                                    | The palette, shared by every window                                                              |
 | `css/client`, `css/library`, `css/misc`, `css/friends`, `css/webkit`   | The original OldSteam styles                                                                     |
 | `css/classic-fallback-*.css`                                           | Colours and borders from Classic Steam Library for panels OldSteam no longer matches             |
 | `css/vgui*.css`                                                        | Everything added for the current client, loaded last                                             |
 | `css/webkit/recolor.css`                                               | Generated: Steam's own store and community stylesheets with their colours moved to the palette   |
 | `css/config`                                                           | The styles behind the Millennium options                                                         |
-| `tools/recolor.py`, `tools/recolor-sources.txt`                        | The generator for `recolor.css` and the stylesheets it reads                                     |
+| `css/client/recolor.css`                                               | Generated: the same for posts, store boxes and chats inside the client                           |
+| `tools/recolor.py`, `tools/recolor-sources.txt`                        | The generator for both `recolor.css` files, and the web stylesheets it reads                     |
 | `tools/gate.py`                                                        | Copies the `@scope` line that keeps customised profiles unthemed into the hand-written web files |
-| `tools/bundle.py`                                                      | Joins the files listed in `*.imports.css` into the three files Millennium loads                  |
+| `tools/bundle.py`                                                      | Joins the files listed in `*.imports.css` into the files Millennium loads                        |
 | `tools/class-pairs.txt`                                                | Class names that Millennium's table lacks, as `OLD NEW`; `bundle.py` writes both                 |
 | `tools/literal-names.txt`, `tools/literals.py`                         | Readable names Steam still writes as they are, and the script that finds them                    |
 | `private/`                                                             | Records encrypted with git-crypt; not part of the theme                                          |
@@ -50,7 +52,18 @@ When a part of the client loses its style after an update:
 2. For a class the table lacks, add an `OLD NEW` line to `tools/class-pairs.txt`.
 3. For a readable name that Steam still writes as it is (`RadioButton`), run `tools/literals.py` and add the name to `tools/literal-names.txt`. The translation drops such a name, and `bundle.py` keeps a form that still matches.
 4. For a part that exists only in the new build, write the rule with the 12-character name in `css/vgui.css`.
-5. Run `python3 tools/bundle.py`.
+5. Make `css/client/recolor.css` again. The file names change with the client, so find them by the classes in the present file. Write their full paths to a list, one on each line: the files in `steamui/css` that hold `.RTkq2WI2bK4-` (link buttons), `.eNdjZ1XB-fk-` (store boxes), `.nCS2TzxRijY-` (chat messages) and `.gK4c0jTYof8-` (tables). Then run `uv run --with tinycss2 tools/recolor.py LIST > css/client/recolor.css`.
+6. Run `python3 tools/bundle.py`.
+
+## Speed
+
+Millennium serves `.Name` as `:is(.Name, .hash)`. Chromium cannot index a selector that ends in such a list, and tries it on every element. `indexStylesheet` in `libraryroot.custom.js` writes these lists out as plain selectors in the main window. Without it, a restyle of an open post takes about 50 ms, with it 12 ms, and 8 ms without the theme. Web pages and friends windows do not run that script.
+
+For a class of the present client, use the 12-character name where you can: it needs no list.
+
+A rule inside `@scope` makes Chromium restyle a whole web page each time the pointer enters another element, and scrolling moves elements under the pointer. Only profile front pages can be customised, so only they get `webkit.css` with its `@scope` blocks. All other pages get `webkit.pages.css`. `Patches` in `skin.json` picks the file by address, and Millennium reads it when Steam starts. On the store's front page, 40 wheel steps cost about 850 ms of restyling with `@scope`, 250 ms without it, and 160 to 300 ms without the theme.
+
+A rule inside `@scope` wins a tie with a rule of Steam's. `tools/bundle.py` keeps that in `webkit.pages.css`: it adds `:not(_)`, the weight of one tag name, to the selector.
 
 ## Web pages
 

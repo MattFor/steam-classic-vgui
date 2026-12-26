@@ -2,6 +2,7 @@
 """Build css/webkit/recolor.css from Steam's store and community stylesheets, in the theme's colours.
 
     uv run --with tinycss2 tools/recolor.py tools/recolor-sources.txt > css/webkit/recolor.css
+    uv run --with tinycss2 tools/recolor.py CLIENT-LIST > css/client/recolor.css  (docs/editing.md, "After a Steam update")
     uv run --with tinycss2 tools/recolor.py --check
 
 Only rules with a changed colour are written, with Steam's own selectors. They go in one @scope
@@ -523,7 +524,8 @@ def main():
 			print(f'skipped {src}: {e}', file=sys.stderr)  # removed from the CDN
 	for _, css in sheets:
 		ROOT_CLASSES.update(re.findall(r'html\.([\w-]+)', css))
-	print(gate.line(gate.themes('\n'.join(css for _, css in sheets))))
+	themes = gate.themes('\n'.join(css for _, css in sheets))
+	print(gate.line(themes) if themes else '@scope (:root) {')  # the client's stylesheets have no profile themes
 	layers = []
 	for src, css in sheets:
 		BASE[0] = src if re.match(r'https?://', src) else ''

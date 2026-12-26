@@ -66,7 +66,7 @@
 ._1l0LmmqDUXH19SjfELddn7,
 .RGNMWtyj73_-WdhflrmuY,
 ._31Kkeb6BIUOVu8QL-dgtY- .DialogContent_InnerWidth {
-    background-image: linear-gradient(to bottom, var(--dialogbg-master), var(--almostBlack-master)) !important;
+    background: var(--dialogbg-master) !important;
 }
 
 ._2gSXCB6PbOlMxslr8hm6dm,
@@ -323,14 +323,7 @@ button.DialogButton:hover,
 }
 
 .Woh0kBQCmatzC1daBX9i6 {
-    background-color: var(--dialogbg-master) !important;
-    background-image: linear-gradient(
-        to bottom,
-        var(--buttonbordersubtle-master),
-        transparent,
-        transparent,
-        var(--darkclientbg-master)
-    ) !important;
+    background: var(--dialogbg-master) !important;
 }
 
 ._20QAC4WMXm8qFE8waUT5oo .vCCmYvn9yQ_V8CpKupllU ._1dgAMymUAUYzUcZjUjOFm7 .Woh0kBQCmatzC1daBX9i6::before {
@@ -391,14 +384,7 @@ html.web_chat_frame body {
 }
 
 ._2sGn0cBsD44TjnUIh-lx9d {
-    background-color: var(--dialogbg-master) !important;
-    background-image: linear-gradient(
-        to bottom,
-        var(--buttonbordersubtle-master),
-        transparent,
-        transparent,
-        var(--darkclientbg-master)
-    ) !important;
+    background: var(--dialogbg-master) !important;
 }
 
 ._1VNuYHM6BPBOJspC6zPf5r.IbePLaw-vSvhG1GTenYFg {
@@ -653,7 +639,7 @@ div._25YVDTaClw6Y2COPsU0UaV._1vMU1vG5ZtLihr3mfXUymR {
 
 .NZMJ6g2iVnFsOOp-lDmIP {
     background: none;
-    background: linear-gradient(to bottom, var(--dialogbg-master), var(--almostBlack-master));
+    background: var(--dialogbg-master);
 }
 
 ._20QAC4WMXm8qFE8waUT5oo {
@@ -865,7 +851,7 @@ div._20QAC4WMXm8qFE8waUT5oo > div._12vo5L1hsNGdao6_ssuirS > div > input {
 
 .DialogContent,
 .DialogContentTransition {
-    background: linear-gradient(to bottom, var(--dialogbg-master), var(--PropertySheetBG-master)) !important;
+    background: var(--dialogbg-master) !important;
 }
 
 ._2kwFFHckg8jvnwJfg9-la8.PageListColumn.Panel {
@@ -952,7 +938,7 @@ div._20QAC4WMXm8qFE8waUT5oo > div._12vo5L1hsNGdao6_ssuirS > div > input {
 ._1e6tjguQEHdYIehM9aRmO5,
 ._3kjELHPFlI9SV9QYNi_TaH,
 ._2_4_nZy-T2C3pHa81tGH76 {
-    background: linear-gradient(to bottom, var(--dialogbg-master) 12px, var(--almostBlack-master) 128px) !important;
+    background: var(--almostBlack-master) !important;
 }
 
 ._3m0MnUo45wjLOfNLpZ-3KH,
@@ -1079,7 +1065,7 @@ div._20QAC4WMXm8qFE8waUT5oo > div._12vo5L1hsNGdao6_ssuirS > div > input {
 }
 
 .SoundtrackPlayer {
-    background-image: linear-gradient(to bottom, var(--darkclientbg-master), var(--dialogbg-master) 175px) !important;
+    background: var(--dialogbg-master) !important;
     background-repeat: no-repeat !important;
 }
 
@@ -1136,7 +1122,7 @@ button._1iFnR7cGRa1kepep433pGx.h782PaUbu8xm3afLFh83E.Upr_VRmq8Pb8RWegwuVYb.Dialo
 
 .fMMMDD_7bJ5hugXub44ER.Panel > button:nth-child(2),
 ._20v4MHXd0kP4rRu6ZTAGQU > button:nth-child(2) {
-    background: linear-gradient(to bottom, var(--DarkGreenBG) 12px, var(--DarkGreenBG) 128px) !important;
+    background: var(--DarkGreenBG) !important;
 }
 
 ._2cRYms-zZc4misk9tj3bt8 button {
@@ -1175,7 +1161,7 @@ button._1iFnR7cGRa1kepep433pGx.h782PaUbu8xm3afLFh83E.Upr_VRmq8Pb8RWegwuVYb.Dialo
 }
 
 ._23zCI_59RJTWRvY-_YCFb9 {
-    background-image: linear-gradient(to bottom, var(--dialogbg-master), var(--almostBlack-master)) !important;
+    background: var(--dialogbg-master) !important;
     background-color: transparent !important;
 }
 
@@ -1204,7 +1190,7 @@ button._1iFnR7cGRa1kepep433pGx.h782PaUbu8xm3afLFh83E.Upr_VRmq8Pb8RWegwuVYb.Dialo
 }
 
 ._3v2Gg_GCpLHpHQDLFQ7cvI.hYVp3sXyS0uYfJnzVoK-m > ._3f3VJUtyLXUf_JDFE-BaQ6 {
-    background: linear-gradient(to bottom, var(--DarkGreenBG) 12px, var(--DarkGreenBG));
+    background: var(--DarkGreenBG);
 }
 
 .Ru7OBQzSxqIo3jIsbtV9g {
@@ -1258,7 +1244,7 @@ button._1iFnR7cGRa1kepep433pGx.h782PaUbu8xm3afLFh83E.Upr_VRmq8Pb8RWegwuVYb.Dialo
 }
 
 .ReactVirtualized__Grid.ReactVirtualized__List.lnGVVQQ3rDYWIgO-hc12V {
-    background: linear-gradient(to bottom, var(--dialogbg-master) 12px, var(--almostBlack-master) 128px) !important;
+    background: var(--almostBlack-master) !important;
     border-radius: 4px;
     border: 1px solid var(--buttonborderdisabled-master);
 }
@@ -1395,7 +1381,7 @@ svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu,
 }
 
 ._1FyBL6obxHQ2Z2CsaV2Gbz .DialogBody ._3lj3-GDYOlcoIFB3fFo1ko {
-    background: linear-gradient(to bottom, var(--dialogbg-master), var(--almostBlack-master) 95%);
+    background: var(--dialogbg-master);
     border: 1px solid var(--buttonbordersubtle-master);
 }
 

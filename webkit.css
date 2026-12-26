@@ -394,15 +394,6 @@ body.v7 h2:not(.BB_Header2).single_title{color:var(--OffWhite)}
 
 /* chunk~bcf59b1f6b.css */
 :scope body.events_hub.v6{background-color:var(--DarkGreenBG)}
-.Yyx5Rkc0C04-.LLan086m3yE-:focus-visible{outline:2px solid var(--BorderBright)}
-.Qq0VJLggr78-:focus:after,.Qq0VJLggr78-.gpfocus:after,.Qq0VJLggr78-:has(:is(input,textarea):focus):after{outline:2px solid rgb(from var(--BorderBright) r g b/0.6)}
-._1ogKYNGwSuc-.bd8TgcyHNCM-[aria-disabled=true]{color:rgb(from var(--OffWhite) r g b/0.302)}
-._1ogKYNGwSuc-.bd8TgcyHNCM-[data-selected=true]{color:var(--OffWhite)}
-._1ogKYNGwSuc-.bd8TgcyHNCM-[data-focused=true],._1ogKYNGwSuc-.bd8TgcyHNCM-:focus{background:var(--LightGreenBG)}
-:where(.WvP1Y18EUvo-):where(.v-iPLczD4mw-):focus-visible:not(textarea){outline:2px solid var(--BorderBright)}
-:where(.rVesyBhAePM-):where(.v-iPLczD4mw-):focus-visible:not(textarea){outline:2px solid var(--BorderBright)}
-.S-ML1xJ2g6g-._7vVqomqu9DQ->:where(._6zj1EJeADnw-):first-child{border-top-color:var(--BorderDark);border-bottom-color:var(--BorderDark);border-inline-start-color:var(--BorderDark)}
-.S-ML1xJ2g6g-._7vVqomqu9DQ->:where(._6zj1EJeADnw-):last-child,.S-ML1xJ2g6g-._7vVqomqu9DQ->:last-child.mHUNUyJB78w-,.S-ML1xJ2g6g-._7vVqomqu9DQ->:last-child.mHUNUyJB78w-:hover{border-top-color:var(--BorderDark);border-bottom-color:var(--BorderDark);border-inline-end-color:var(--BorderDark)}
 .DialogTextInputBase.inviteURLLink{border-color:rgb(from var(--BorderBright) r g b/0.4);background:var(--GreenBG)}
 .JVbME0s3bss-{color:var(--OffWhite)}
 .JVbME0s3bss-:hover{color:var(--OffWhite)}
@@ -1180,12 +1171,8 @@ body.steamawards_page::-webkit-scrollbar-thumb{background-color:var(--LightGreen
 
 /* winter2022_steamawards.css */
 .steamawards_card svg{fill:var(--OffWhite)}
-#scroll_card{background:none}
-.scroll-arrow{fill:var(--OffWhite)}
 .award_card_youvoted_txt{color:var(--OffWhite)}
 .steamawards_countdown{background:var(--DarkGreenBG);color:var(--OffWhite)}
-.award_title{color:var(--OffWhite)}
-#scroll_card_title{color:var(--OffWhite)}
 #scroll_card:hover div{text-shadow:0px 0px 10px rgba(255,255,255,0)}
 #scroll_card:hover .scroll-arrow{text-shadow:0px 0px 10px rgba(255,255,255,0)}
 .award_year{color:var(--OffWhite)}
@@ -1193,10 +1180,7 @@ body.steamawards_page::-webkit-scrollbar-thumb{background-color:var(--LightGreen
 .steamawards_card:hover .award_card_title{text-shadow:0px 0px 10px rgba(126,169,184,0);color:var(--OffWhite)}
 .steamawards_card:hover .award_card_btn{background-color:var(--LightGreenBG);border-color:var(--BorderBright);box-shadow:0px 0px 10px rgba(126,169,184,0)}
 .steamawards_card:hover .award_year{color:var(--OffWhite);text-shadow:0px 0px 10px rgba(126,169,184,0)}
-#sectionTitle{color:var(--OffWhite)}
-.steamawards_header_ctn{color:var(--OffWhite)}
 .steamawards_header_text{color:var(--OffWhite)}
-.steamawards_header_title{color:var(--OffWhite)}
 .steamawards_header_subtitle{color:var(--OffWhite)}
 .teal_title{color:var(--OffWhite)}
 .steamawards_header_desc{color:var(--OffWhite)}
@@ -1212,35 +1196,17 @@ body.steamawards_page::-webkit-scrollbar-thumb{background-color:var(--LightGreen
 .vote_category_80 .vote_category_ctn{background:linear-gradient(135deg, var(--DarkGreenBG) 0%, transparent 50%), url("https://cdn.fastly.steamstatic.com/store/promo/steamawards2022/bg/osrg_cat_bg.webp")}
 .vote_category_81 .vote_category_ctn{background:linear-gradient(135deg, var(--DarkGreenBG) 0%, transparent 50%), url("https://cdn.fastly.steamstatic.com/store/promo/steamawards2022/bg/sbar_cat_bg.webp")}
 .vote_category_82 .vote_category_ctn{background:linear-gradient(135deg, var(--DarkGreenBG) 0%, transparent 50%), url("https://cdn.fastly.steamstatic.com/store/promo/steamawards2022/bg/bgotg_cat_bg.webp")}
-.winner_description_ctn{background-color:var(--DarkGreenBG)}
-.category_winner_ctn .winner_header{background:var(--LightGreenBG)}
-.category_winner_ctn .winner_name{color:var(--OffWhite)}
-.category_desc{color:var(--OffWhite)}
-.active_vote{background:var(--LightGreenBG);color:var(--OffWhite);border-color:rgb(from var(--BorderBright) r g b/0.4)}
-.user_nominated_app{color:var(--OffWhite)}
 .category_youvoted_choice{color:var(--OffWhite)}
-.category_youvoted_choice span{color:var(--OffWhite)}
-.btn_scrollto_voteid > span,.btn_scrollto_top > span{color:var(--OffWhite)}
 .steamawards_app_banner_ctn{border-color:var(--BorderDark)}
 .steamawards_app_banner_appname,.steamawards2022_app_banner_appname{color:var(--OffWhite)}
-.steamawards_app_banner_2018{color:var(--DimListText)}
-.steamawards_app_banner_awardstitle{color:var(--OffWhite)}
 .steamawards2020_app_banner_awardstitle{color:var(--OffWhite)}
 .steamawards2022_app_banner_ctn{border-color:rgb(from var(--BorderBright) r g b/0.35)}
 #AwardsDefault .steamawards2022_app_square_ctn{border-color:rgb(from var(--BorderBright) r g b/0.35)}
 .steamawards2022_app_banner_year{color:var(--OffWhite)}
 .steamawards2022_app_banner_winner{background-color:var(--LightGreenBG);color:var(--OffWhite)}
 .steamawards2022_app_banner_header span{color:var(--OffWhite)}
-.steamaward_header_title_rule{background:rgb(from var(--OffWhite) r g b/0.2)}
-.faq_a{color:var(--OffWhite)}
-.faq_background{background-color:var(--DarkGreenBG)}
-body.steamaward_nominations_faq{color:var(--Label)}
 body.v6.steamawards h3{color:var(--OffWhite)}
 body.v6.steamawards .faq_section{color:var(--OffWhite)}
-.faq_section.purple{background:-webkit-linear-gradient( 320deg, var(--GreenBG) 0%,var(--DarkGreenBG) 100%);background:linear-gradient( 130deg, var(--GreenBG) 0%,var(--DarkGreenBG) 100%)}
-.faq_section.blue{background:-webkit-linear-gradient( 320deg, var(--GreenBG) 0%,var(--DarkGreenBG) 100%);background:linear-gradient( 130deg, var(--GreenBG) 0%,var(--DarkGreenBG) 100%)}
-.faq_section.yellow{background:-webkit-linear-gradient( 320deg, var(--GreenBG) 0%,var(--DarkGreenBG) 100%);background:linear-gradient( 130deg, var(--GreenBG) 0%,var(--DarkGreenBG) 100%)}
-.faq_section.yellow .faq_section.blue h3{color:var(--Maize)}
 
 /* chunk~e00867e6a0.css */
 .EHcr1piLxMU-{color:var(--OffWhite)}
@@ -3647,20 +3613,27 @@ input.community_home_search_app_input,input.community_home_search_players_input{
 .O19fZ13-A5w-.jz-34Yr9NBQ- .SVGIcon_DownArrowContextMenu{fill:var(--Label)}
 @media (prefers-contrast:more){#MainNavMenu-Rest .kn3J3BWkqGc-{background-color:var(--LightGreenBG)}}
 .O19fZ13-A5w- .contextMenuCheckMark{background-color:var(--LightGreenBG)}
+.S-ML1xJ2g6g-._7vVqomqu9DQ->:where(._6zj1EJeADnw-):first-child{border-top-color:var(--BorderDark);border-bottom-color:var(--BorderDark);border-inline-start-color:var(--BorderDark)}
+.S-ML1xJ2g6g-._7vVqomqu9DQ->:where(._6zj1EJeADnw-):last-child,.S-ML1xJ2g6g-._7vVqomqu9DQ->:last-child.mHUNUyJB78w-,.S-ML1xJ2g6g-._7vVqomqu9DQ->:last-child.mHUNUyJB78w-:hover{border-top-color:var(--BorderDark);border-bottom-color:var(--BorderDark);border-inline-end-color:var(--BorderDark)}
 .uBaki9pW1tc-{color:var(--OffWhite);background:rgb(from var(--GreenBG) r g b/0.502)}
 .uBaki9pW1tc-:focus{background:rgb(from var(--GreenBG) r g b/0.6)}
 .BgrsKgSro1E- .z0NFw8S8xoo-{fill:var(--OffWhite)}
 .V6ZJUZpOph0- .t-0XbUHeOaw-{color:var(--OffWhite);background:rgb(from var(--OffWhite) r g b/0.302)}
 .V6ZJUZpOph0- .t-0XbUHeOaw-:after{border-inline-end-color:rgb(from var(--BorderBright) r g b/0.302)}
+.Yyx5Rkc0C04-.LLan086m3yE-:focus-visible{outline:2px solid var(--BorderBright)}
+.Qq0VJLggr78-:focus:after,.Qq0VJLggr78-.gpfocus:after,.Qq0VJLggr78-:has(:is(input,textarea):focus):after{outline:2px solid rgb(from var(--BorderBright) r g b/0.6)}
 ._1ogKYNGwSuc-[data-focused=true]{color:var(--OffWhite)}
+._1ogKYNGwSuc-.bd8TgcyHNCM-[aria-disabled=true]{color:rgb(from var(--OffWhite) r g b/0.302)}
+._1ogKYNGwSuc-.bd8TgcyHNCM-[data-selected=true]{color:var(--OffWhite)}
+._1ogKYNGwSuc-.bd8TgcyHNCM-[data-focused=true],._1ogKYNGwSuc-.bd8TgcyHNCM-:focus{background:var(--LightGreenBG)}
 :where(.WvP1Y18EUvo-){--text-color:var(--OffWhite);--text-muted-color:var(--Label)}
-:where(.WvP1Y18EUvo-):focus-visible:not(textarea){outline:2px solid var(--BorderBright)}
+:where(.WvP1Y18EUvo-):where(.v-iPLczD4mw-):focus-visible:not(textarea){outline:2px solid var(--BorderBright)}
 :where(.cD3sooLYRIw-){--bg-color:var(--DarkGreenBG);--bg-highlight-color:var(--GreenBG);--text-color:var(--OffWhite);--text-muted-color:var(--Label)}
 :where(.D6wVVV-X5y0-){--text-color:var(--OffWhite);--text-muted-color:var(--Label)}
 :where(._9bvc1oT8XTs-){--bg-highlight-color:var(--OffWhite);--text-color:var(--DarkGreenBG);--text-muted-color:var(--OffWhite)}
 :where(._5saG3OpKKtQ-){--text-color:var(--OffWhite);--text-muted-color:var(--Label)}
 :where(.cnHW45U8yJQ-){--text-color:var(--OffWhite);--text-muted-color:var(--Label)}
-:where(.rVesyBhAePM-):focus-visible:not(textarea){outline:2px solid var(--BorderBright)}
+:where(.rVesyBhAePM-):where(.v-iPLczD4mw-):focus-visible:not(textarea){outline:2px solid var(--BorderBright)}
 :where(.SPBgilcrPoU-).Ln--Xddyrmk-:focus-visible,:where(.SPBgilcrPoU-).Ln--Xddyrmk-:focus-within{outline:1px solid var(--BorderBright)}
 .rSf9Bk02W2U-{--icon-color:var(--color-accent-8,var(--OffWhite))}
 .rSf9Bk02W2U-:focus-visible .iOKN2zGTVXQ-{outline:2px solid var(--BorderBright)}
@@ -10266,6 +10239,206 @@ body.v6 .store_capsule_frame.curator_spotlight h2 b{color:var(--OffWhite)}
 .no_curators_followed .no_curators_ctn p{color:var(--OffWhite)}
 .paged_items_paging_controls #Recommendations_links span{color:var(--OffWhite)}
 .paged_items_paging_controls #Recommendations_links span.active{color:var(--Maize)}
+
+/* chunk~199d23fafb.css */
+.BasicUI .TGHZjszXouA-:hover,.BasicUI .TGHZjszXouA-.gpfocus{background-color:var(--GreenBG)}
+.BasicUI .TGHZjszXouA-:hover ._6e5Lw2oBEA8-,.BasicUI .TGHZjszXouA-.gpfocus ._6e5Lw2oBEA8-{color:var(--DimListText)}
+.WRvk-2z-S7U-:hover,.nvOZwARKtWQ-:hover{background-color:var(--DarkGreenBG)}
+.WRvk-2z-S7U-.gpfocus,.nvOZwARKtWQ-.gpfocus{background-color:var(--GreenBG)}
+.WRvk-2z-S7U- .X7vR4UwyQ10-,.nvOZwARKtWQ- .X7vR4UwyQ10-{color:var(--OffWhite)}
+.WRvk-2z-S7U- .YhW9H-T-Hto-,.nvOZwARKtWQ- .YhW9H-T-Hto-{color:var(--OffWhite)}
+.WRvk-2z-S7U- .uxNRiRH0W-8-,.WRvk-2z-S7U- .ts49d7c2wyQ-,.nvOZwARKtWQ- .uxNRiRH0W-8-,.nvOZwARKtWQ- .ts49d7c2wyQ-{color:var(--OffWhite)}
+.WRvk-2z-S7U- .uxNRiRH0W-8-,.nvOZwARKtWQ- .uxNRiRH0W-8-{color:var(--OffWhite)}
+.WRvk-2z-S7U- .ts49d7c2wyQ-,.nvOZwARKtWQ- .ts49d7c2wyQ-{color:var(--DimListText)}
+.WRvk-2z-S7U- ._4zm5jlLQxoY-,.nvOZwARKtWQ- ._4zm5jlLQxoY-{color:var(--OffWhite);background-color:var(--LightGreenBG)}
+.WRvk-2z-S7U- ._6e5Lw2oBEA8-,.nvOZwARKtWQ- ._6e5Lw2oBEA8-{color:var(--OffWhite)}
+.WRvk-2z-S7U-:hover ._6e5Lw2oBEA8-,.WRvk-2z-S7U-.gpfocus ._6e5Lw2oBEA8-,.nvOZwARKtWQ-:hover ._6e5Lw2oBEA8-,.nvOZwARKtWQ-.gpfocus ._6e5Lw2oBEA8-{color:var(--DimListText)}
+.nvOZwARKtWQ- ._4wHdhfSncuQ-{color:var(--OffWhite)}
+._3GiOMfMgSIk- .X7vR4UwyQ10-,.rnSSdvjnnIY- .X7vR4UwyQ10-,.PqHuV1F7Sv8- .X7vR4UwyQ10-,.YR06jcjcqq0- .X7vR4UwyQ10-,.N-3dV6EGIb0- .X7vR4UwyQ10-{color:var(--Label);fill:var(--Label)}
+._3GiOMfMgSIk- .YhW9H-T-Hto-,.rnSSdvjnnIY- .YhW9H-T-Hto-,.PqHuV1F7Sv8- .YhW9H-T-Hto-,.YR06jcjcqq0- .YhW9H-T-Hto-,.N-3dV6EGIb0- .YhW9H-T-Hto-{color:var(--Label)}
+._3GiOMfMgSIk- .uxNRiRH0W-8-,.rnSSdvjnnIY- .uxNRiRH0W-8-,.PqHuV1F7Sv8- .uxNRiRH0W-8-,.YR06jcjcqq0- .uxNRiRH0W-8-,.N-3dV6EGIb0- .uxNRiRH0W-8-{color:var(--OffWhite)}
+._3GiOMfMgSIk- .ts49d7c2wyQ-,.rnSSdvjnnIY- .ts49d7c2wyQ-,.PqHuV1F7Sv8- .ts49d7c2wyQ-,.YR06jcjcqq0- .ts49d7c2wyQ-,.N-3dV6EGIb0- .ts49d7c2wyQ-{color:var(--Label)}
+._3GiOMfMgSIk- ._4zm5jlLQxoY-,.rnSSdvjnnIY- ._4zm5jlLQxoY-,.PqHuV1F7Sv8- ._4zm5jlLQxoY-,.YR06jcjcqq0- ._4zm5jlLQxoY-,.N-3dV6EGIb0- ._4zm5jlLQxoY-{color:var(--OffWhite);background-color:var(--LightGreenBG)}
+._3GiOMfMgSIk- ._6e5Lw2oBEA8-,.rnSSdvjnnIY- ._6e5Lw2oBEA8-,.PqHuV1F7Sv8- ._6e5Lw2oBEA8-,.YR06jcjcqq0- ._6e5Lw2oBEA8-,.N-3dV6EGIb0- ._6e5Lw2oBEA8-{color:var(--Label)}
+.rnSSdvjnnIY-{background-color:rgb(from var(--DarkGreenBG) r g b/0.502)}
+.rnSSdvjnnIY-:hover{background:rgb(from var(--DarkGreenBG) r g b/0.8)}
+.rnSSdvjnnIY-._78CF9aUvUeY-{background:var(--GreenBG)}
+.rnSSdvjnnIY-._78CF9aUvUeY-:hover{background:var(--GreenBG)}
+.YR06jcjcqq0-,.N-3dV6EGIb0-{background-color:var(--GreenBG)}
+.YR06jcjcqq0-:hover,.N-3dV6EGIb0-:hover{background:var(--GreenBG)}
+.YR06jcjcqq0- .X7vR4UwyQ10-,.N-3dV6EGIb0- .X7vR4UwyQ10-{color:var(--OffWhite)}
+.YR06jcjcqq0- ._4wHdhfSncuQ-,.N-3dV6EGIb0- ._4wHdhfSncuQ-{color:var(--OffWhite)}
+._3GiOMfMgSIk-:hover{background:var(--GreenBG)}
+._3GiOMfMgSIk-._78CF9aUvUeY-{background-color:var(--GreenBG);border-color:rgb(from var(--BorderBright) r g b/0.059)}
+._3GiOMfMgSIk-._78CF9aUvUeY-.uxNRiRH0W-8-{color:var(--OffWhite)}
+._3GiOMfMgSIk-._78CF9aUvUeY-:hover{background:var(--GreenBG)}
+._3GiOMfMgSIk- .uxNRiRH0W-8-{color:var(--OffWhite)}
+._3GiOMfMgSIk- .ts49d7c2wyQ-{color:var(--Label)}
+._3GiOMfMgSIk- ._6e5Lw2oBEA8-{color:var(--DimListText)}
+._3GiOMfMgSIk- .X7vR4UwyQ10-{color:var(--Label)}
+._3GiOMfMgSIk- .X7vR4UwyQ10- svg{color:var(--Label);fill:var(--Label)}
+._7afQKD77pDA-{color:var(--Label)}
+.PqHuV1F7Sv8- .OBEJ2WRwdg0-{color:var(--Maize)}
+.PqHuV1F7Sv8- .LaiYugMwP9o-{color:var(--OffWhite)}
+.PqHuV1F7Sv8- .mADH00zHEAo-{color:var(--OffWhite)}
+.ZQ9KB1rwRQg-.online{background-color:var(--LightGreenBG)}
+.ZQ9KB1rwRQg-.offline{background-color:var(--LightGreenBG)}
+.BIeyjH0P840-{background-color:var(--GreenBG)}
+.BasicUI .BIeyjH0P840-{background-color:var(--DarkGreenBG)}
+.tli3sQrQsCs-{color:var(--OffWhite)}
+.BasicUI .RnMkym4YLbk-:hover,.BasicUI .RnMkym4YLbk-.gpfocus{background-color:var(--GreenBG)}
+.BasicUI .RnMkym4YLbk-:hover .U4OrKF97H8g-,.BasicUI .RnMkym4YLbk-.gpfocus .U4OrKF97H8g-{color:var(--DimListText)}
+.pFS2Gy0kH60-:hover,._54vbA6-P8Gg-:hover{background-color:var(--DarkGreenBG)}
+.pFS2Gy0kH60-.gpfocus,._54vbA6-P8Gg-.gpfocus{background-color:var(--GreenBG)}
+.pFS2Gy0kH60- .q9vQBNOskjU-,._54vbA6-P8Gg- .q9vQBNOskjU-{color:var(--OffWhite)}
+.pFS2Gy0kH60- .RZ1644uUH-k-,._54vbA6-P8Gg- .RZ1644uUH-k-{color:var(--OffWhite)}
+.pFS2Gy0kH60- .Bjo0C78cH84-,.pFS2Gy0kH60- .Tsqe-IRSzGI-,._54vbA6-P8Gg- .Bjo0C78cH84-,._54vbA6-P8Gg- .Tsqe-IRSzGI-{color:var(--OffWhite)}
+.pFS2Gy0kH60- .Bjo0C78cH84-,._54vbA6-P8Gg- .Bjo0C78cH84-{color:var(--OffWhite)}
+.pFS2Gy0kH60- .Tsqe-IRSzGI-,._54vbA6-P8Gg- .Tsqe-IRSzGI-{color:var(--DimListText)}
+.pFS2Gy0kH60- .O5LRQhy5ssE-,._54vbA6-P8Gg- .O5LRQhy5ssE-{color:var(--OffWhite);background-color:var(--LightGreenBG)}
+.pFS2Gy0kH60- .U4OrKF97H8g-,._54vbA6-P8Gg- .U4OrKF97H8g-{color:var(--OffWhite)}
+.pFS2Gy0kH60-:hover .U4OrKF97H8g-,.pFS2Gy0kH60-.gpfocus .U4OrKF97H8g-,._54vbA6-P8Gg-:hover .U4OrKF97H8g-,._54vbA6-P8Gg-.gpfocus .U4OrKF97H8g-{color:var(--DimListText)}
+._54vbA6-P8Gg- .GQqBCPqgWlo-{color:var(--OffWhite)}
+.KEG7yyTzO-8- .q9vQBNOskjU-,.e0L6--wWDTE- .q9vQBNOskjU-,._7RrKcAtiPe4- .q9vQBNOskjU-,.is2JpPakQFQ- .q9vQBNOskjU-,.FJR9eYz0mns- .q9vQBNOskjU-{color:var(--Label);fill:var(--Label)}
+.KEG7yyTzO-8- .RZ1644uUH-k-,.e0L6--wWDTE- .RZ1644uUH-k-,._7RrKcAtiPe4- .RZ1644uUH-k-,.is2JpPakQFQ- .RZ1644uUH-k-,.FJR9eYz0mns- .RZ1644uUH-k-{color:var(--Label)}
+.KEG7yyTzO-8- .Bjo0C78cH84-,.e0L6--wWDTE- .Bjo0C78cH84-,._7RrKcAtiPe4- .Bjo0C78cH84-,.is2JpPakQFQ- .Bjo0C78cH84-,.FJR9eYz0mns- .Bjo0C78cH84-{color:var(--OffWhite)}
+.KEG7yyTzO-8- .Tsqe-IRSzGI-,.e0L6--wWDTE- .Tsqe-IRSzGI-,._7RrKcAtiPe4- .Tsqe-IRSzGI-,.is2JpPakQFQ- .Tsqe-IRSzGI-,.FJR9eYz0mns- .Tsqe-IRSzGI-{color:var(--Label)}
+.KEG7yyTzO-8- .O5LRQhy5ssE-,.e0L6--wWDTE- .O5LRQhy5ssE-,._7RrKcAtiPe4- .O5LRQhy5ssE-,.is2JpPakQFQ- .O5LRQhy5ssE-,.FJR9eYz0mns- .O5LRQhy5ssE-{color:var(--OffWhite);background-color:var(--LightGreenBG)}
+.KEG7yyTzO-8- .U4OrKF97H8g-,.e0L6--wWDTE- .U4OrKF97H8g-,._7RrKcAtiPe4- .U4OrKF97H8g-,.is2JpPakQFQ- .U4OrKF97H8g-,.FJR9eYz0mns- .U4OrKF97H8g-{color:var(--Label)}
+.e0L6--wWDTE-{background-color:rgb(from var(--DarkGreenBG) r g b/0.502)}
+.e0L6--wWDTE-:hover{background:rgb(from var(--DarkGreenBG) r g b/0.8)}
+.e0L6--wWDTE-.INIiq0ndPpk-{background:var(--GreenBG)}
+.e0L6--wWDTE-.INIiq0ndPpk-:hover{background:var(--GreenBG)}
+.is2JpPakQFQ-,.FJR9eYz0mns-{background-color:var(--GreenBG)}
+.is2JpPakQFQ-:hover,.FJR9eYz0mns-:hover{background:var(--GreenBG)}
+.is2JpPakQFQ- .q9vQBNOskjU-,.FJR9eYz0mns- .q9vQBNOskjU-{color:var(--OffWhite)}
+.is2JpPakQFQ- .GQqBCPqgWlo-,.FJR9eYz0mns- .GQqBCPqgWlo-{color:var(--OffWhite)}
+.KEG7yyTzO-8-:hover{background:var(--GreenBG)}
+.KEG7yyTzO-8-.INIiq0ndPpk-{background-color:var(--GreenBG);border-color:rgb(from var(--BorderBright) r g b/0.059)}
+.KEG7yyTzO-8-.INIiq0ndPpk-.Bjo0C78cH84-{color:var(--OffWhite)}
+.KEG7yyTzO-8-.INIiq0ndPpk-:hover{background:var(--GreenBG)}
+.KEG7yyTzO-8- .Bjo0C78cH84-{color:var(--OffWhite)}
+.KEG7yyTzO-8- .Tsqe-IRSzGI-{color:var(--Label)}
+.KEG7yyTzO-8- .U4OrKF97H8g-{color:var(--DimListText)}
+.KEG7yyTzO-8- .q9vQBNOskjU-{color:var(--Label)}
+.KEG7yyTzO-8- .q9vQBNOskjU- svg{color:var(--Label);fill:var(--Label)}
+._4stb962r2Hs-{color:var(--Label)}
+._7RrKcAtiPe4- .xD-ujVIPw3g-{color:var(--Maize)}
+._7RrKcAtiPe4- .i3WIPWP1jeI-{color:var(--OffWhite)}
+._7RrKcAtiPe4- .CY4Q5V7FheA-{color:var(--OffWhite)}
+.f0Hsd0awDV4-.online{background-color:var(--LightGreenBG)}
+.f0Hsd0awDV4-.offline{background-color:var(--LightGreenBG)}
+.BgIEzoIDMDA-{background-color:var(--GreenBG)}
+.BasicUI .BgIEzoIDMDA-{background-color:var(--DarkGreenBG)}
+._2jbbD0gYRh4-{color:var(--OffWhite)}
+.kg8VJS07NZk-{background-color:var(--DarkGreenBG)}
+.kg8VJS07NZk-:hover{background-color:var(--DarkGreenBG)}
+.kg8VJS07NZk-.CJ2DTcZBMLE- ._5LTIC-a3DVw-{color:var(--OffWhite)}
+.kg8VJS07NZk- .q9vQBNOskjU-{color:var(--OffWhite)}
+.kg8VJS07NZk- .RZ1644uUH-k-{color:var(--OffWhite)}
+.kg8VJS07NZk- ._5LTIC-a3DVw-{color:var(--OffWhite)}
+.kg8VJS07NZk- .O5LRQhy5ssE-{color:var(--OffWhite);background-color:var(--LightGreenBG)}
+.BasicUI .JhHtYxS4SAU-:hover,.BasicUI .JhHtYxS4SAU-.gpfocus{background-color:var(--GreenBG)}
+.BasicUI .JhHtYxS4SAU-:hover ._6Az--pOobiE-,.BasicUI .JhHtYxS4SAU-.gpfocus ._6Az--pOobiE-{color:var(--DimListText)}
+.BUP2BERRk9A-:hover,.PKvhiw6CjaM-:hover{background-color:var(--DarkGreenBG)}
+.BUP2BERRk9A-.gpfocus,.PKvhiw6CjaM-.gpfocus{background-color:var(--GreenBG)}
+.BUP2BERRk9A- .PiDYUaMrYZQ-,.PKvhiw6CjaM- .PiDYUaMrYZQ-{color:var(--OffWhite)}
+.BUP2BERRk9A- .Q-0c4V84Y5Q-,.PKvhiw6CjaM- .Q-0c4V84Y5Q-{color:var(--OffWhite)}
+.BUP2BERRk9A- .GYTNRBa1Cfs-,.BUP2BERRk9A- .lPCsuIYqr5M-,.PKvhiw6CjaM- .GYTNRBa1Cfs-,.PKvhiw6CjaM- .lPCsuIYqr5M-{color:var(--OffWhite)}
+.BUP2BERRk9A- .GYTNRBa1Cfs-,.PKvhiw6CjaM- .GYTNRBa1Cfs-{color:var(--OffWhite)}
+.BUP2BERRk9A- .lPCsuIYqr5M-,.PKvhiw6CjaM- .lPCsuIYqr5M-{color:var(--DimListText)}
+.BUP2BERRk9A- .TMC5HOEwky0-,.PKvhiw6CjaM- .TMC5HOEwky0-{color:var(--OffWhite);background-color:var(--LightGreenBG)}
+.BUP2BERRk9A- ._6Az--pOobiE-,.PKvhiw6CjaM- ._6Az--pOobiE-{color:var(--OffWhite)}
+.BUP2BERRk9A-:hover ._6Az--pOobiE-,.BUP2BERRk9A-.gpfocus ._6Az--pOobiE-,.PKvhiw6CjaM-:hover ._6Az--pOobiE-,.PKvhiw6CjaM-.gpfocus ._6Az--pOobiE-{color:var(--DimListText)}
+.PKvhiw6CjaM- .lg7l2pkMjyM-{color:var(--OffWhite)}
+.UGvraUgJlHA- .PiDYUaMrYZQ-,.VErxe22IgUk- .PiDYUaMrYZQ-,.ZNq5W-8f7zI- .PiDYUaMrYZQ-,.W1WKjCM9ToA- .PiDYUaMrYZQ-,.GrQQPd--1yE- .PiDYUaMrYZQ-{color:var(--Label);fill:var(--Label)}
+.UGvraUgJlHA- .Q-0c4V84Y5Q-,.VErxe22IgUk- .Q-0c4V84Y5Q-,.ZNq5W-8f7zI- .Q-0c4V84Y5Q-,.W1WKjCM9ToA- .Q-0c4V84Y5Q-,.GrQQPd--1yE- .Q-0c4V84Y5Q-{color:var(--Label)}
+.UGvraUgJlHA- .GYTNRBa1Cfs-,.VErxe22IgUk- .GYTNRBa1Cfs-,.ZNq5W-8f7zI- .GYTNRBa1Cfs-,.W1WKjCM9ToA- .GYTNRBa1Cfs-,.GrQQPd--1yE- .GYTNRBa1Cfs-{color:var(--OffWhite)}
+.UGvraUgJlHA- .lPCsuIYqr5M-,.VErxe22IgUk- .lPCsuIYqr5M-,.ZNq5W-8f7zI- .lPCsuIYqr5M-,.W1WKjCM9ToA- .lPCsuIYqr5M-,.GrQQPd--1yE- .lPCsuIYqr5M-{color:var(--Label)}
+.UGvraUgJlHA- .TMC5HOEwky0-,.VErxe22IgUk- .TMC5HOEwky0-,.ZNq5W-8f7zI- .TMC5HOEwky0-,.W1WKjCM9ToA- .TMC5HOEwky0-,.GrQQPd--1yE- .TMC5HOEwky0-{color:var(--OffWhite);background-color:var(--LightGreenBG)}
+.UGvraUgJlHA- ._6Az--pOobiE-,.VErxe22IgUk- ._6Az--pOobiE-,.ZNq5W-8f7zI- ._6Az--pOobiE-,.W1WKjCM9ToA- ._6Az--pOobiE-,.GrQQPd--1yE- ._6Az--pOobiE-{color:var(--Label)}
+.VErxe22IgUk-{background-color:rgb(from var(--DarkGreenBG) r g b/0.502)}
+.VErxe22IgUk-:hover{background:rgb(from var(--DarkGreenBG) r g b/0.8)}
+.VErxe22IgUk-.axKoWMeG--s-{background:var(--GreenBG)}
+.VErxe22IgUk-.axKoWMeG--s-:hover{background:var(--GreenBG)}
+.W1WKjCM9ToA-,.GrQQPd--1yE-{background-color:var(--GreenBG)}
+.W1WKjCM9ToA-:hover,.GrQQPd--1yE-:hover{background:var(--GreenBG)}
+.W1WKjCM9ToA- .PiDYUaMrYZQ-,.GrQQPd--1yE- .PiDYUaMrYZQ-{color:var(--OffWhite)}
+.W1WKjCM9ToA- .lg7l2pkMjyM-,.GrQQPd--1yE- .lg7l2pkMjyM-{color:var(--OffWhite)}
+.UGvraUgJlHA-:hover{background:var(--GreenBG)}
+.UGvraUgJlHA-.axKoWMeG--s-{background-color:var(--GreenBG);border-color:rgb(from var(--BorderBright) r g b/0.059)}
+.UGvraUgJlHA-.axKoWMeG--s-.GYTNRBa1Cfs-{color:var(--OffWhite)}
+.UGvraUgJlHA-.axKoWMeG--s-:hover{background:var(--GreenBG)}
+.UGvraUgJlHA- .GYTNRBa1Cfs-{color:var(--OffWhite)}
+.UGvraUgJlHA- .lPCsuIYqr5M-{color:var(--Label)}
+.UGvraUgJlHA- ._6Az--pOobiE-{color:var(--DimListText)}
+.UGvraUgJlHA- .PiDYUaMrYZQ-{color:var(--Label)}
+.UGvraUgJlHA- .PiDYUaMrYZQ- svg{color:var(--Label);fill:var(--Label)}
+.KTBpvux5s3Y-{color:var(--Label)}
+.ZNq5W-8f7zI- .Vjs8stJol7k-{color:var(--Maize)}
+.ZNq5W-8f7zI- .OyPWzL9sHME-{color:var(--OffWhite)}
+.ZNq5W-8f7zI- .Cg7NouJgfhg-{color:var(--OffWhite)}
+.SOvv-GU65aM-.online{background-color:var(--LightGreenBG)}
+.SOvv-GU65aM-.offline{background-color:var(--LightGreenBG)}
+.CnV7SVy1xm8-{background-color:var(--GreenBG)}
+.BasicUI .CnV7SVy1xm8-{background-color:var(--DarkGreenBG)}
+.Wju2curP9-s-{color:var(--OffWhite)}
+.GYEm-fQU5e0-{color:var(--OffWhite)}
+svg.A9KSdbG38mc-{color:var(--OffWhite)}
+svg.A9KSdbG38mc- .Outline{stroke:var(--OffWhite);fill:var(--OffWhite)}
+.jkcoKzEvvVE- path{stroke:var(--steamnotification-hidebutton-icon-stroke,var(--Label))}
+
+/* chunk~a5ef2be4d8.css */
+.ymmfeQlsoo4-{color:var(--OffWhite)}
+.SFLe-bGViYY-{color:var(--OffWhite);background-color:rgb(from var(--GreenBG) r g b/0.502)}
+.SFLe-bGViYY- .R-gghTDpxUc-{color:var(--OffWhite)}
+.YKUMDMMkYew-{color:var(--Label)}
+.oyl1IMfOrg8-{color:var(--Label)}
+.-eHGj6QlcoI-{fill:var(--Label)}
+._6i8VFSSq3gQ-{border-top-color:var(--BorderBright)}
+
+/* winter2018_steamawards.css */
+body.steamawards_page,.steamawards_page{background-image:-webkit-linear-gradient( -90deg, var(--GreenBG) 0%, rgb(11,11,12) 5%)}
+.steamawards_card{background-color:var(--DarkGreenBG)}
+.steamawards_card svg{fill:var(--DimListText)}
+#scroll_card{background:none}
+.scroll-arrow{fill:var(--OffWhite)}
+.award_title{color:var(--OffWhite)}
+#scroll_card_title{color:var(--OffWhite)}
+#scroll_card:hover div{color:var(--DimListText)}
+#scroll_card:hover .scroll-arrow{fill:var(--DimListText)}
+.award_year{color:var(--DimListText)}
+.steamawards_card button{border-color:var(--BorderBright);background-color:var(--DarkGreenBG);color:var(--OffWhite)}
+.steamawards_card:hover .award_card_btn{background-color:var(--LightGreenBG);border-color:var(--BorderBright);box-shadow:-5px 5px rgba(102,94,122,0)}
+.steamawards_card:hover .award_year{color:var(--OffWhite)}
+#sectionTitle{color:var(--OffWhite)}
+.steamawards_header_ctn{color:var(--OffWhite)}
+.steamawards_header_title{color:var(--OffWhite)}
+.purple_title{color:var(--DimListText)}
+.category_year{color:var(--DimListText)}
+.winner_description_ctn{background-color:var(--DarkGreenBG)}
+.category_winner_ctn .winner_header{background:var(--LightGreenBG)}
+.category_winner_ctn .winner_name{color:var(--OffWhite)}
+.category_desc{color:var(--OffWhite)}
+.active_vote{background:var(--LightGreenBG);color:var(--OffWhite);border-color:rgb(from var(--BorderBright) r g b/0.4)}
+.user_nominated_app{color:var(--OffWhite)}
+.category_youvoted_choice span{color:var(--OffWhite)}
+.btn_scrollto_voteid > span,.btn_scrollto_top > span{color:var(--OffWhite)}
+#AwardsDefault .steamawards_app_banner_ctn{border-color:var(--BorderDark)}
+.steamawards_app_banner_winner{background-color:var(--LightGreenBG);color:var(--OffWhite)}
+.steamawards_app_banner_header span{color:var(--DimListText)}
+.steamawards_app_banner_appname{color:var(--OffWhite)}
+.steamawards_app_banner_2018{color:var(--DimListText)}
+.steamawards_app_banner_awardstitle{color:var(--OffWhite)}
+.steamaward_header_title_rule{background:rgb(from var(--OffWhite) r g b/0.2)}
+.faq_q{color:var(--OffWhite)}
+.faq_a{color:var(--OffWhite)}
+.faq_background{background-color:var(--DarkGreenBG)}
+body.steamaward_nominations_faq{color:var(--Label)}
+.faq_section.purple{background:-webkit-linear-gradient( 320deg, var(--GreenBG) 0%,var(--DarkGreenBG) 100%);background:linear-gradient( 130deg, var(--GreenBG) 0%,var(--DarkGreenBG) 100%)}
+.faq_section.blue{background:-webkit-linear-gradient( 320deg, var(--GreenBG) 0%,var(--DarkGreenBG) 100%);background:linear-gradient( 130deg, var(--GreenBG) 0%,var(--DarkGreenBG) 100%)}
+.faq_section.yellow{background:-webkit-linear-gradient( 320deg, var(--GreenBG) 0%,var(--DarkGreenBG) 100%);background:linear-gradient( 130deg, var(--GreenBG) 0%,var(--DarkGreenBG) 100%)}
+.faq_section.yellow .faq_section.blue h3{color:var(--Maize)}
 }
 
 /* keyframes are global: outside the scope */
@@ -10308,6 +10481,8 @@ body.v6 .store_capsule_frame.curator_spotlight h2 b{color:var(--OffWhite)}
 @keyframes kgQSLWTw5P0-{0%{color:var(--Label);background:var(--GreenBG)}to{color:var(--OffWhite);background:var(--DarkGreenBG)}}
 @keyframes wNwejAzhj8Q-{0%{background-color:rgb(from var(--OffWhite) r g b/0.078)}to{background-color:#fff0}}
 @keyframes jjtZf5F9i0U-{0%{outline-color:#fff0}to{outline-color:rgb(from var(--BorderBright) r g b/0.6)}}
+@keyframes zIiZtaXu-R0-{0%{background-color:rgb(from var(--OffWhite) r g b/0.078)}to{background-color:#fff0}}
+@keyframes _2acRvVdEZvI-{0%{outline-color:#fff0}to{outline-color:rgb(from var(--BorderBright) r g b/0.6)}}
 @keyframes _6AzTvBirbcI-{0%{color:var(--Label);background:rgb(from var(--OffWhite) r g b/0.251)}to{color:var(--OffWhite);background:rgb(from var(--OffWhite) r g b/0.149)}}
 @keyframes UFHbqwG-620-{0%{color:var(--Label);background:var(--DarkGreenBG)}to{color:var(--OffWhite);background:var(--GreenBG)}}
 @keyframes VFkHbkbAnO4-{0%{color:var(--Label);background:var(--GreenBG)}to{color:var(--OffWhite);background:var(--DarkGreenBG)}}
@@ -10388,6 +10563,12 @@ body.v6 .store_capsule_frame.curator_spotlight h2 b{color:var(--OffWhite)}
 @keyframes dq_trans_anim_overlay_5_6{from{background:rgb(from var(--GreenBG) r g b/0.9)}to{background: rgba( 0, 0, 0, 0.8 );}}
 @-webkit-keyframes dq_trans_anim_overlay_5_6{from{background:rgb(from var(--GreenBG) r g b/0.9)}to{background: rgba( 0, 0, 0, 0.8 );}}
 @keyframes pZf-KqWKbOw-{0%{background-color:var(--LightGreenBG)}to{background-color:#ff00}}
+@keyframes cmEEU4LSg4s-{0%{color:var(--Label);background:var(--GreenBG)}to{color:var(--OffWhite);background:var(--DarkGreenBG)}}
+@keyframes LrsA2D24Dl4-{0%{background-color:var(--GreenBG)}to{background-color:unset}}
+@keyframes uMyA1zzDSn4-{0%{color:var(--Label);background:var(--GreenBG)}to{color:var(--OffWhite);background:var(--DarkGreenBG)}}
+@keyframes BR9qrkNvqjQ-{0%{background-color:var(--GreenBG)}to{background-color:unset}}
+@keyframes AEW4EgwRvZU-{0%{color:var(--Label);background:var(--GreenBG)}to{color:var(--OffWhite);background:var(--DarkGreenBG)}}
+@keyframes v-g7xGP0ho8-{0%{background-color:var(--GreenBG)}to{background-color:unset}}
 
 /* css/universal.css */
 :root {
@@ -11787,28 +11968,6 @@ a:hover{
         display: none;
     }
 
-    .queue_ctn span:has(.ico16.arrow_next) {
-        position: absolute;
-        color: transparent;
-    }
-
-    .queue_ctn .queue_actions_ctn .btn_medium:has(.ico16.arrow_next) {
-        height: 34px;
-        width: 150px;
-    }
-
-    .queue_ctn span:has(.ico16.arrow_next)::before {
-        color: var(--OffWhite);
-        display: block;
-        position: absolute;
-        left: 0;
-        top: 0;
-        content: 'View Your Queue';
-        padding: 0 15px;
-        font-size: 15px;
-        line-height: 30px;
-    }
-
     .queue_btn_menu > .queue_menu_arrow {
         color: var(--OffWhite) !important;
         background: var(--GreenBG) !important;
@@ -12364,19 +12523,23 @@ input[type='radio']:focus {
         color: var(--DimListText) !important;
     }
     .btn_green_steamui,
+    .btn_green_white_innerfade,
     .btnv6_green_white_innerfade,
     .btn_green_steamui > span,
+    .btn_green_white_innerfade > span,
     .btnv6_green_white_innerfade > span {
         background: var(--FullGreen) !important;
         color: var(--OffWhite) !important;
         border-radius: 0 !important;
     }
     .btn_green_steamui,
+    .btn_green_white_innerfade,
     .btnv6_green_white_innerfade {
         outline: var(--Outset) !important;
         outline-offset: -1px !important;
     }
     .btn_green_steamui:hover,
+    .btn_green_white_innerfade:hover,
     .btnv6_green_white_innerfade:hover {
         filter: brightness(1.12);
     }
@@ -12598,6 +12761,8 @@ input[type='radio']:focus {
     .A6CaMMW9gjI-,
     ._7U7Xu4nDCJA-,
     .znS2DqGQQHM-,
+    .RTkq2WI2bK4-,
+    .oNRva9jZn5I-,
     .rsPEubiF9HI- {
         background: var(--LightGreenBG) !important;
         outline: var(--Outset);
@@ -12675,8 +12840,7 @@ input[type='radio']:focus {
     }
     .searchApps,
     .friends_search_text_box,
-    .groups_search_text_box,
-    .itemHolder .item {
+    .groups_search_text_box {
         background-image: none !important;
         background-color: var(--DarkGreenBG) !important;
         outline: var(--Inset);
@@ -12687,6 +12851,16 @@ input[type='radio']:focus {
         background-image: none !important;
         background-color: var(--DarkGreenBG) !important;
         box-shadow: var(--BevelIn);
+    }
+    /* Steam writes the rarity colours of an item in its style attribute: leave its fill and border alone */
+    .itemHolder .item {
+        background-image: none !important;
+    }
+    .itemHolder .item:is(.activeInfo, :hover) {
+        background-color: var(--LightGreenBG) !important;
+    }
+    .trade_item_box {
+        background-color: var(--BorderDark) !important;
     }
     .rightbox_list_selection_background,
     .joinchat_bg {
@@ -12712,10 +12886,41 @@ input[type='radio']:focus {
         background-color: var(--BorderDark) !important;
         height: 1px !important;
     }
-    .badge_detail_tasks,
-    .profile_small_header_bg {
+    .badge_detail_tasks {
         background-image: none !important;
         background-color: var(--GreenBG) !important;
+    }
+    /* Inventory, badges, notifications, profile editor: one panel from the header to the end of the page. The header
+       box itself reaches 98px into the content, so it stays clear */
+    .profile_small_header_bg,
+    .profile_small_header_texture {
+        background: none !important;
+    }
+    .pagecontent:has(> .profile_small_header_bg),
+    .responsive_page_template_content:has(> .profile_small_header_bg) {
+        background: linear-gradient(
+                90deg,
+                var(--BorderBright) 1px,
+                var(--GreenBG) 1px calc(100% - 1px),
+                var(--BorderDark) calc(100% - 1px)
+            )
+            no-repeat center / min(100%, 1010px) 100% !important;
+    }
+    /* Notifications: the unread rows */
+    ._3GiOMfMgSIk-._78CF9aUvUeY- {
+        background: color-mix(in srgb, var(--MaizeBG) 35%, var(--DarkGreenBG)) !important;
+    }
+    ._3GiOMfMgSIk-._78CF9aUvUeY- * {
+        color: var(--OffWhite) !important;
+    }
+    #inventory_more_trigger {
+        background: var(--LightGreenBG) !important;
+        box-shadow: var(--BevelOut);
+        color: var(--OffWhite) !important;
+    }
+    /* The community home page shows the store background of a game, most of them blue */
+    .apphub_background {
+        background-image: none !important;
     }
     .right_controls_large_block_active_bg,
     .right_controls_secondary_active_bg {
@@ -12731,7 +12936,6 @@ input[type='radio']:focus {
     .joinchat_label {
         color: var(--Label) !important;
     }
-    .rightbox,
     .yLiBlmqdKqY-,
     .MPozSm4qVFY- {
         background: var(--DarkGreenBG) !important;
@@ -12761,7 +12965,6 @@ input[type='radio']:focus {
     }
 
     /* More panels with no edge. An outline, so a header image or child fill cannot cover it */
-    .profile_small_header_bg,
     .friends_header_bg,
     .profile_friends.title_bar,
     .home_tabs_content,
@@ -12823,9 +13026,9 @@ input[type='radio']:focus {
     .group_content {
         padding: 10px 14px 0 14px !important;
     }
-    /* The member grid is edge to edge: padding would push an avatar to the next row */
+    /* The member grid needs the room on its right: 13 avatars fill a row */
     .group_content > .membergrid {
-        margin: 0 -11px 0 -12px;
+        margin: 0 -11px 0 0;
     }
     .apphub_HubDivider {
         background: var(--BorderDark) !important;
@@ -12845,6 +13048,65 @@ input[type='radio']:focus {
         padding-left: 9px !important;
         padding-right: 9px !important;
         box-sizing: border-box;
+    }
+
+    /* Workshop home: the same for the news, and room between your picture and your name */
+    #announcementsBlock > .detailBox {
+        padding-left: 14px !important;
+        padding-right: 14px !important;
+        box-sizing: border-box;
+    }
+    .current_player_files_ctn .playerAvatar {
+        margin-inline-end: 10px;
+    }
+    /* and its blue folder covers */
+    .workshopAppsRow .appCover {
+        background: linear-gradient(var(--GreenBG), var(--BorderDark)) no-repeat 3px 100% / 168px 76px !important;
+    }
+    .workshopAppsRow .appCoverHover {
+        background: linear-gradient(var(--LightGreenBG), var(--DarkGreenBG)) no-repeat 3px 100% / 168px 95px !important;
+    }
+
+    /* Native check boxes and radio buttons: Chromium paints them blue and white */
+    input:is([type='checkbox'], [type='radio']) {
+        appearance: none;
+        width: 13px;
+        height: 13px;
+        background: var(--DarkGreenBG);
+        box-shadow: var(--BevelIn);
+        vertical-align: middle;
+    }
+    input[type='radio'] {
+        border: 1px solid var(--BorderBright);
+        border-radius: 50%;
+        box-shadow: none;
+        margin-right: 3px;
+    }
+    input:is([type='checkbox'], [type='radio']):checked::before {
+        content: '';
+        display: block;
+        height: 100%;
+        background: var(--Maize);
+        clip-path: polygon(16% 46%, 28% 36%, 43% 56%, 72% 16%, 85% 27%, 45% 82%);
+    }
+    input[type='radio']:checked::before {
+        clip-path: circle(28%);
+    }
+
+    /* Cookie banner */
+    .cookiepreferences_popup_content {
+        background: var(--GreenBG) !important;
+        border-color: var(--Maize) !important;
+        box-shadow: var(--BevelOut) !important;
+        color: var(--OffWhite) !important;
+    }
+
+    /* Text fields of the newer pages (profile editor) */
+    .DialogInput,
+    textarea.QtUPaJi8HDw- {
+        background: var(--DarkGreenBG) !important;
+        border-radius: 0 !important;
+        box-shadow: var(--BevelIn) !important;
     }
 
     /* Rating stars: the empty ones are blue */
@@ -12919,6 +13181,10 @@ input[type='radio']:focus {
     }
     /* Blue thumbs take the tint of the panel behind them; the red ones stay red */
     img[src*='icon_thumbsUp'],
+    img[src*='icons/icon_rate'],
+    .ico16.thumb_up,
+    .ico16.thumb_down,
+    .ico16.comment,
     .ico18.thumb_up,
     .ico18.thumb_down {
         mix-blend-mode: luminosity;
@@ -12991,10 +13257,93 @@ input[type='radio']:focus {
         background-color: var(--LightGreenBG) !important;
     }
 
-    /* Price bar under capsules: pure black, which recolor.py leaves alone */
+    /* Game tiles of the store's newer pages: a raised panel, with its edge over the picture.
+       Steam ships these parts twice, so most names here come in pairs */
+    .FrKuhV62L-U-,
+    .iwrzh-mg8hE-,
+    .tWdu3iqQbcE-,
+    .PFP2RDjCi0w- {
+        border-radius: 0 !important;
+    }
+    .FrKuhV62L-U-::after,
+    .iwrzh-mg8hE-::after,
+    .tWdu3iqQbcE-::after,
+    .PFP2RDjCi0w-::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        z-index: 4;
+        box-shadow: var(--BevelOut);
+        pointer-events: none;
+    }
     .CapsuleBottomBar,
     .StoreSalePriceWidgetContainer {
-        background-color: var(--BorderDark) !important;
+        background: var(--GreenBG) !important;
+    }
+    /* Their hover card */
+    .tWdu3iqQbcE-,
+    .PFP2RDjCi0w-,
+    .XYegsy7Crd8-,
+    .uN9-XHR7odQ- {
+        background: var(--GreenBG) !important;
+        box-shadow: none !important;
+    }
+    .NWpi8EWX2Q8-,
+    .-G728TP4qEc- {
+        box-shadow: none !important;
+    }
+    .vlV-ugrnJq4-,
+    .KoUJweWUwjY-,
+    ._4t0KfdpWxTA-,
+    .VULTMp1PCTw-,
+    .wKSQT4ZMQNA- {
+        background: var(--LightGreenBG) !important;
+        border-radius: 0 !important;
+        box-shadow: var(--BevelOut) !important;
+    }
+    .WidgetTag {
+        background: var(--LightGreenBG) !important;
+        border-radius: 0 !important;
+        color: var(--OffWhite) !important;
+    }
+    /* Discount labels, as .discount_pct on game pages */
+    .KY4Cd9W1L6Q-,
+    .kjiBcsaqA8o-,
+    .gXsTTmkhkp8-,
+    ._-1f811oo4iw-,
+    .ALhnUBj871c-,
+    .NqZ9uMSo13A-,
+    .P3M5ws5efuQ-,
+    .zEr0qFYkPLI-,
+    .rsMD9WnTopA-.OaA5Hz-VGBw-,
+    .rsMD9WnTopA- .hPiY1A-1izA-,
+    .pnC74wQYjms-.QKAk1TxWblI-,
+    .pnC74wQYjms- .nw-DtQ670Sc- {
+        background: var(--MaizeBG) !important;
+        color: var(--OffWhite) !important;
+    }
+    :is(.ALhnUBj871c-, .NqZ9uMSo13A-) svg path {
+        fill: var(--OffWhite) !important;
+    }
+    /* Filters above such a list: field, button group, check box */
+    .PwGZnF9BFA8-._0Yp9qPJ4rvQ-,
+    .Psv8L3U3Y44-,
+    .EVNlC9c2y-U- {
+        border-radius: 0 !important;
+    }
+    .PwGZnF9BFA8-._0Yp9qPJ4rvQ-._3iK9RtloeNU-.XErSNxxGDFg- {
+        background: var(--DarkGreenBG) !important;
+        outline: var(--Inset) !important;
+    }
+    .TIKXN-ViOCk- {
+        background: none !important;
+    }
+    .VjNCePsQmsc- .KDP8ul6OEiY-,
+    .rSf9Bk02W2U- .iOKN2zGTVXQ- {
+        background: var(--DarkGreenBG) !important;
+        border-radius: 0 !important;
+        box-shadow: var(--BevelIn) !important;
+        color: var(--Maize) !important;
     }
     /* Compact footer (community hubs): pin it to the window bottom and align its lines */
     div#footer.compact {
@@ -13010,9 +13359,265 @@ input[type='radio']:focus {
         display: block;
         padding: 0 !important;
     }
-    /* Category and sale tabs: Steam sets the blue hover inline */
+
+    /* ---- Older community pages: Steam leaves Arial, see-through black, round corners and black lines ---- */
+    body {
+        font-family: 'Motiva Sans', Arial, Helvetica, sans-serif !important;
+    }
+    button,
+    input,
+    select,
+    textarea {
+        font-family: inherit;
+    }
+    .community_home_subtitle,
+    .early_access_review,
+    .blfsYIXtMMw- {
+        font-family: inherit !important;
+    }
+    /* Panels on the page */
+    .announcement,
+    .rightbox,
+    .search_row,
+    .forum_list_right,
+    .rightSectionHolder,
+    .friends_link_block,
+    .friends_add_block,
+    .profile_link_block,
+    .profile_group_block,
+    .blotter_eventsblock,
+    .blotter_block,
+    .group_paging,
+    .workshopBrowsePaging,
+    .view_inventory_page.inventory_msg_ctn,
+    .community_home_app_shortcuts,
+    .community_home_search_box,
+    .discussions_game_header,
+    .discussions_game_browseoption,
+    #ScreenshotManagementControlsTop,
+    #NoItemsContainer {
+        background: var(--GreenBG) !important;
+        border-radius: 0 !important;
+        outline: var(--Outset);
+        outline-offset: -1px;
+    }
+    .blotter_daily_rollup {
+        background: none !important;
+    }
+    /* Strips inside a panel */
+    .announcement_control_container,
+    .blotter_author_block,
+    .blotter_comment_thread,
+    .vote_header,
+    .discussions_game_footer,
+    .forum_paging {
+        background: var(--DarkGreenBG) !important;
+        border-radius: 0 !important;
+    }
+    /* Over pictures */
+    .apphub_HeaderBottom,
+    .apphub_StoreInfoHeader,
+    .browseAppsTitleContainer,
+    .subtitle_ctn,
+    .grouppage_header_name,
+    .grouppage_header_label,
+    .grouppage_friendsingroup,
+    .grouppage_header_content .grouppage_friends {
+        background: rgb(from var(--DarkGreenBG) r g b / 0.85) !important;
+    }
+    .grouppage_membertiles_overlay {
+        background: rgb(from var(--DarkGreenBG) r g b / 0.7) !important;
+    }
+    /* Text fields and selects */
+    #headerSearch,
+    .gray_bevel.for_text_input,
+    .profileFriendSearchBox,
+    .commentthread_entry_quotebox,
+    .community_home_search_apps,
+    .community_home_search_players,
+    .community_search_text_box,
+    .discussionSearchText,
+    .friends_search_text_box,
+    .groups_search_text_box,
+    .searchAppsInput,
+    .searchText,
+    .selectTagsFilter {
+        background-color: var(--DarkGreenBG) !important;
+        border-color: transparent !important;
+        border-radius: 0 !important;
+        outline: var(--Inset) !important;
+        outline-offset: -1px !important;
+    }
+    .community_home_search_app_input,
+    .community_home_search_players_input {
+        background: none !important;
+        border-radius: 0 !important;
+    }
+    .pagebtn,
+    .pagelink,
+    .filterselect,
+    .quicklistselect,
+    .badge_row,
+    .badge_row_inner,
+    .bb_code,
+    .profile_xp_block,
+    .profile_xp_block_remaining_bar,
+    .profile_xp_block_remaining_bar_progress,
+    .apphub_CardContentDiscussionText,
+    .inqz7Zdx9Xg-,
+    .YAnzAmuUUnI- {
+        border-radius: 0 !important;
+    }
+    /* Tabs */
+    .group_tab {
+        background: var(--GreenBG) !important;
+        border-radius: 0 !important;
+        box-shadow: var(--BevelOut);
+    }
+    .group_tab.active,
+    .group_tab:hover {
+        background: var(--LightGreenBG) !important;
+    }
+    /* Lines */
+    .rule,
+    .badge_title_rule,
+    .rightSectionDivider,
+    .profile_options_divider,
+    .rightcol_controls_rule,
+    .community_home_search_divider {
+        background: var(--LightGreenBG) !important;
+        border-color: var(--BorderDark) !important;
+    }
+    :is(.rightSectionHolder, .sidebar) .rightbox_list_selection_background {
+        left: 1px !important;
+        right: 1px !important;
+    }
+    /* Three lines must fit the height that Steam gives a member */
+    .member_block_content,
+    .friendSmallText {
+        line-height: 14px !important;
+    }
+    .rightbox .rule {
+        width: auto !important;
+        margin: 0 1px;
+    }
+    .imgWallItem,
+    .imgWallHoverDescription {
+        background-color: var(--BorderDark) !important;
+        border-color: var(--BorderDark) !important;
+    }
+    .officerIcon {
+        background-color: var(--DarkGreenBG) !important;
+    }
+    /* Small icons */
+    img[src*='/skin_1/icon'][src$='.png'],
+    img[src*='/skin_1/notification_icon'],
+    img[src*='/skin_1/friend_indicator'],
+    img[src*='/skin_1/forum_icon_Comments'],
+    img[src*='/skin_1/forum_icon_Locked'],
+    img[src*='/community/icon_friend'],
+    img[src*='/profile/icon_tradeoffers'] {
+        filter: var(--OffWhiteFilter);
+    }
+    img[src*='/skin_1/forum_topicicon_read'] {
+        filter: var(--DisabledText1Filter);
+    }
+    img[src*='/skin_1/forum_topicicon'][src*='unread'] {
+        filter: var(--MaizeFilter);
+    }
+    .inventory_msg_content {
+        font-family: 'Motiva Sans', Arial, sans-serif !important;
+    }
+    /* Side column of the guides */
+    .sidebar > .panel {
+        background: var(--GreenBG) !important;
+        outline: var(--Outset);
+        outline-offset: -1px;
+    }
+    img.guide_category_icon {
+        filter: grayscale(1);
+        mix-blend-mode: luminosity;
+    }
+    #ScreenshotManagementToggle,
+    #ScreenshotUploadLink {
+        border-radius: 0 !important;
+        outline: var(--Outset);
+        outline-offset: -1px;
+    }
+    #ScreenshotManagementToggle {
+        background-blend-mode: luminosity;
+    }
+    img[src*='/skin_1/month'] {
+        filter: grayscale(1) brightness(1.15);
+        mix-blend-mode: luminosity;
+    }
+    /* Steam's own blue pictures: its news, the banners of guides and workshop */
+    ._7YWF9gABggY- {
+        background: var(--LightGreenBG) !important;
+    }
+    img[src*='/sharedfiles/banner_'],
+    img[src*='/apps/593110/'] {
+        filter: grayscale(1);
+        mix-blend-mode: luminosity;
+    }
+    [style*='/apps/593110/'] {
+        filter: blur(60px) brightness(0.4) grayscale(1) !important;
+    }
+
+    /* The "Special Offers" window (View > Update News) */
+    .-ImanFHLAwA- {
+        background: var(--DarkGreenBG) !important;
+    }
+    .gxR5Tw6uJCI- {
+        background: var(--GreenBG) !important;
+        color: var(--OffWhite) !important;
+        border-radius: 0 !important;
+        outline: var(--Outset);
+        outline-offset: -1px;
+    }
+    .gxR5Tw6uJCI-:hover {
+        background: var(--LightGreenBG) !important;
+    }
+    .S4heXFJ-jNg- {
+        background: var(--DisabledText1) !important;
+        border-radius: 0 !important;
+    }
+    .S4heXFJ-jNg-.gHoA3r84Hvo- {
+        background: var(--Maize) !important;
+    }
+
+    /* Wallet code and legal pages, "Edit profile" tabs and drop-downs, the friend code box, the arrow of a tag button */
+    .redeem_wallet_code_form span,
+    .legal_address_block,
+    #legal_box {
+        color: var(--Label) !important;
+    }
+    .redeem_wallet_code_form,
+    .redeem_input_box_text,
+    .vTcFSSwtmjE-,
+    .mLQTg1nAnzM-,
+    .I23-ez5Pa5c-,
+    .DialogDropDown {
+        border-radius: 0 !important;
+    }
+    .zsscclNHDrk-.wShPvD3k-hM- > svg {
+        color: var(--OffWhite) !important;
+        fill: var(--OffWhite) !important;
+    }
+
+    /* Category and sale tabs, carousel dots: each sale sets colours of its own, inline or by class */
     :scope[style*='--SaleTabActiveColor'],
-    [style*='--SaleTabActiveColor'] {
+    [style*='--SaleTabActiveColor'],
+    .PaginationPillsPage,
+    .SaleOuterContainer {
         --SaleTabActiveColor: var(--Maize) !important;
+        --pagination-pill-selected-color: var(--Maize) !important;
+    }
+    .carousel__dot:not(.carousel__dot--selected) > * {
+        background-color: var(--Label) !important;
+        opacity: 0.6 !important;
+    }
+    .carousel__dot:not(.carousel__dot--selected):hover > * {
+        opacity: 1 !important;
     }
 }

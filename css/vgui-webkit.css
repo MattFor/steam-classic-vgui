@@ -111,19 +111,23 @@
         color: var(--DimListText) !important;
     }
     .btn_green_steamui,
+    .btn_green_white_innerfade,
     .btnv6_green_white_innerfade,
     .btn_green_steamui > span,
+    .btn_green_white_innerfade > span,
     .btnv6_green_white_innerfade > span {
         background: var(--FullGreen) !important;
         color: var(--OffWhite) !important;
         border-radius: 0 !important;
     }
     .btn_green_steamui,
+    .btn_green_white_innerfade,
     .btnv6_green_white_innerfade {
         outline: var(--Outset) !important;
         outline-offset: -1px !important;
     }
     .btn_green_steamui:hover,
+    .btn_green_white_innerfade:hover,
     .btnv6_green_white_innerfade:hover {
         filter: brightness(1.12);
     }
@@ -345,6 +349,8 @@
     .A6CaMMW9gjI-,
     ._7U7Xu4nDCJA-,
     .znS2DqGQQHM-,
+    .RTkq2WI2bK4-,
+    .oNRva9jZn5I-,
     .rsPEubiF9HI- {
         background: var(--LightGreenBG) !important;
         outline: var(--Outset);
@@ -422,8 +428,7 @@
     }
     .searchApps,
     .friends_search_text_box,
-    .groups_search_text_box,
-    .itemHolder .item {
+    .groups_search_text_box {
         background-image: none !important;
         background-color: var(--DarkGreenBG) !important;
         outline: var(--Inset);
@@ -434,6 +439,16 @@
         background-image: none !important;
         background-color: var(--DarkGreenBG) !important;
         box-shadow: var(--BevelIn);
+    }
+    /* Steam writes the rarity colours of an item in its style attribute: leave its fill and border alone */
+    .itemHolder .item {
+        background-image: none !important;
+    }
+    .itemHolder .item:is(.activeInfo, :hover) {
+        background-color: var(--LightGreenBG) !important;
+    }
+    .trade_item_box {
+        background-color: var(--BorderDark) !important;
     }
     .rightbox_list_selection_background,
     .joinchat_bg {
@@ -459,10 +474,41 @@
         background-color: var(--BorderDark) !important;
         height: 1px !important;
     }
-    .badge_detail_tasks,
-    .profile_small_header_bg {
+    .badge_detail_tasks {
         background-image: none !important;
         background-color: var(--GreenBG) !important;
+    }
+    /* Inventory, badges, notifications, profile editor: one panel from the header to the end of the page. The header
+       box itself reaches 98px into the content, so it stays clear */
+    .profile_small_header_bg,
+    .profile_small_header_texture {
+        background: none !important;
+    }
+    .pagecontent:has(> .profile_small_header_bg),
+    .responsive_page_template_content:has(> .profile_small_header_bg) {
+        background: linear-gradient(
+                90deg,
+                var(--BorderBright) 1px,
+                var(--GreenBG) 1px calc(100% - 1px),
+                var(--BorderDark) calc(100% - 1px)
+            )
+            no-repeat center / min(100%, 1010px) 100% !important;
+    }
+    /* Notifications: the unread rows */
+    ._3GiOMfMgSIk-._78CF9aUvUeY- {
+        background: color-mix(in srgb, var(--MaizeBG) 35%, var(--DarkGreenBG)) !important;
+    }
+    ._3GiOMfMgSIk-._78CF9aUvUeY- * {
+        color: var(--OffWhite) !important;
+    }
+    #inventory_more_trigger {
+        background: var(--LightGreenBG) !important;
+        box-shadow: var(--BevelOut);
+        color: var(--OffWhite) !important;
+    }
+    /* The community home page shows the store background of a game, most of them blue */
+    .apphub_background {
+        background-image: none !important;
     }
     .right_controls_large_block_active_bg,
     .right_controls_secondary_active_bg {
@@ -478,7 +524,6 @@
     .joinchat_label {
         color: var(--Label) !important;
     }
-    .rightbox,
     .yLiBlmqdKqY-,
     .MPozSm4qVFY- {
         background: var(--DarkGreenBG) !important;
@@ -508,7 +553,6 @@
     }
 
     /* More panels with no edge. An outline, so a header image or child fill cannot cover it */
-    .profile_small_header_bg,
     .friends_header_bg,
     .profile_friends.title_bar,
     .home_tabs_content,
@@ -570,9 +614,9 @@
     .group_content {
         padding: 10px 14px 0 14px !important;
     }
-    /* The member grid is edge to edge: padding would push an avatar to the next row */
+    /* The member grid needs the room on its right: 13 avatars fill a row */
     .group_content > .membergrid {
-        margin: 0 -11px 0 -12px;
+        margin: 0 -11px 0 0;
     }
     .apphub_HubDivider {
         background: var(--BorderDark) !important;
@@ -592,6 +636,65 @@
         padding-left: 9px !important;
         padding-right: 9px !important;
         box-sizing: border-box;
+    }
+
+    /* Workshop home: the same for the news, and room between your picture and your name */
+    #announcementsBlock > .detailBox {
+        padding-left: 14px !important;
+        padding-right: 14px !important;
+        box-sizing: border-box;
+    }
+    .current_player_files_ctn .playerAvatar {
+        margin-inline-end: 10px;
+    }
+    /* and its blue folder covers */
+    .workshopAppsRow .appCover {
+        background: linear-gradient(var(--GreenBG), var(--BorderDark)) no-repeat 3px 100% / 168px 76px !important;
+    }
+    .workshopAppsRow .appCoverHover {
+        background: linear-gradient(var(--LightGreenBG), var(--DarkGreenBG)) no-repeat 3px 100% / 168px 95px !important;
+    }
+
+    /* Native check boxes and radio buttons: Chromium paints them blue and white */
+    input:is([type='checkbox'], [type='radio']) {
+        appearance: none;
+        width: 13px;
+        height: 13px;
+        background: var(--DarkGreenBG);
+        box-shadow: var(--BevelIn);
+        vertical-align: middle;
+    }
+    input[type='radio'] {
+        border: 1px solid var(--BorderBright);
+        border-radius: 50%;
+        box-shadow: none;
+        margin-right: 3px;
+    }
+    input:is([type='checkbox'], [type='radio']):checked::before {
+        content: '';
+        display: block;
+        height: 100%;
+        background: var(--Maize);
+        clip-path: polygon(16% 46%, 28% 36%, 43% 56%, 72% 16%, 85% 27%, 45% 82%);
+    }
+    input[type='radio']:checked::before {
+        clip-path: circle(28%);
+    }
+
+    /* Cookie banner */
+    .cookiepreferences_popup_content {
+        background: var(--GreenBG) !important;
+        border-color: var(--Maize) !important;
+        box-shadow: var(--BevelOut) !important;
+        color: var(--OffWhite) !important;
+    }
+
+    /* Text fields of the newer pages (profile editor) */
+    .DialogInput,
+    textarea.QtUPaJi8HDw- {
+        background: var(--DarkGreenBG) !important;
+        border-radius: 0 !important;
+        box-shadow: var(--BevelIn) !important;
     }
 
     /* Rating stars: the empty ones are blue */
@@ -666,6 +769,10 @@
     }
     /* Blue thumbs take the tint of the panel behind them; the red ones stay red */
     img[src*='icon_thumbsUp'],
+    img[src*='icons/icon_rate'],
+    .ico16.thumb_up,
+    .ico16.thumb_down,
+    .ico16.comment,
     .ico18.thumb_up,
     .ico18.thumb_down {
         mix-blend-mode: luminosity;
@@ -738,10 +845,93 @@
         background-color: var(--LightGreenBG) !important;
     }
 
-    /* Price bar under capsules: pure black, which recolor.py leaves alone */
+    /* Game tiles of the store's newer pages: a raised panel, with its edge over the picture.
+       Steam ships these parts twice, so most names here come in pairs */
+    .FrKuhV62L-U-,
+    .iwrzh-mg8hE-,
+    .tWdu3iqQbcE-,
+    .PFP2RDjCi0w- {
+        border-radius: 0 !important;
+    }
+    .FrKuhV62L-U-::after,
+    .iwrzh-mg8hE-::after,
+    .tWdu3iqQbcE-::after,
+    .PFP2RDjCi0w-::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        z-index: 4;
+        box-shadow: var(--BevelOut);
+        pointer-events: none;
+    }
     .CapsuleBottomBar,
     .StoreSalePriceWidgetContainer {
-        background-color: var(--BorderDark) !important;
+        background: var(--GreenBG) !important;
+    }
+    /* Their hover card */
+    .tWdu3iqQbcE-,
+    .PFP2RDjCi0w-,
+    .XYegsy7Crd8-,
+    .uN9-XHR7odQ- {
+        background: var(--GreenBG) !important;
+        box-shadow: none !important;
+    }
+    .NWpi8EWX2Q8-,
+    .-G728TP4qEc- {
+        box-shadow: none !important;
+    }
+    .vlV-ugrnJq4-,
+    .KoUJweWUwjY-,
+    ._4t0KfdpWxTA-,
+    .VULTMp1PCTw-,
+    .wKSQT4ZMQNA- {
+        background: var(--LightGreenBG) !important;
+        border-radius: 0 !important;
+        box-shadow: var(--BevelOut) !important;
+    }
+    .WidgetTag {
+        background: var(--LightGreenBG) !important;
+        border-radius: 0 !important;
+        color: var(--OffWhite) !important;
+    }
+    /* Discount labels, as .discount_pct on game pages */
+    .KY4Cd9W1L6Q-,
+    .kjiBcsaqA8o-,
+    .gXsTTmkhkp8-,
+    ._-1f811oo4iw-,
+    .ALhnUBj871c-,
+    .NqZ9uMSo13A-,
+    .P3M5ws5efuQ-,
+    .zEr0qFYkPLI-,
+    .rsMD9WnTopA-.OaA5Hz-VGBw-,
+    .rsMD9WnTopA- .hPiY1A-1izA-,
+    .pnC74wQYjms-.QKAk1TxWblI-,
+    .pnC74wQYjms- .nw-DtQ670Sc- {
+        background: var(--MaizeBG) !important;
+        color: var(--OffWhite) !important;
+    }
+    :is(.ALhnUBj871c-, .NqZ9uMSo13A-) svg path {
+        fill: var(--OffWhite) !important;
+    }
+    /* Filters above such a list: field, button group, check box */
+    .PwGZnF9BFA8-._0Yp9qPJ4rvQ-,
+    .Psv8L3U3Y44-,
+    .EVNlC9c2y-U- {
+        border-radius: 0 !important;
+    }
+    .PwGZnF9BFA8-._0Yp9qPJ4rvQ-._3iK9RtloeNU-.XErSNxxGDFg- {
+        background: var(--DarkGreenBG) !important;
+        outline: var(--Inset) !important;
+    }
+    .TIKXN-ViOCk- {
+        background: none !important;
+    }
+    .VjNCePsQmsc- .KDP8ul6OEiY-,
+    .rSf9Bk02W2U- .iOKN2zGTVXQ- {
+        background: var(--DarkGreenBG) !important;
+        border-radius: 0 !important;
+        box-shadow: var(--BevelIn) !important;
+        color: var(--Maize) !important;
     }
     /* Compact footer (community hubs): pin it to the window bottom and align its lines */
     div#footer.compact {
@@ -757,9 +947,265 @@
         display: block;
         padding: 0 !important;
     }
-    /* Category and sale tabs: Steam sets the blue hover inline */
+
+    /* ---- Older community pages: Steam leaves Arial, see-through black, round corners and black lines ---- */
+    body {
+        font-family: 'Motiva Sans', Arial, Helvetica, sans-serif !important;
+    }
+    button,
+    input,
+    select,
+    textarea {
+        font-family: inherit;
+    }
+    .community_home_subtitle,
+    .early_access_review,
+    .blfsYIXtMMw- {
+        font-family: inherit !important;
+    }
+    /* Panels on the page */
+    .announcement,
+    .rightbox,
+    .search_row,
+    .forum_list_right,
+    .rightSectionHolder,
+    .friends_link_block,
+    .friends_add_block,
+    .profile_link_block,
+    .profile_group_block,
+    .blotter_eventsblock,
+    .blotter_block,
+    .group_paging,
+    .workshopBrowsePaging,
+    .view_inventory_page.inventory_msg_ctn,
+    .community_home_app_shortcuts,
+    .community_home_search_box,
+    .discussions_game_header,
+    .discussions_game_browseoption,
+    #ScreenshotManagementControlsTop,
+    #NoItemsContainer {
+        background: var(--GreenBG) !important;
+        border-radius: 0 !important;
+        outline: var(--Outset);
+        outline-offset: -1px;
+    }
+    .blotter_daily_rollup {
+        background: none !important;
+    }
+    /* Strips inside a panel */
+    .announcement_control_container,
+    .blotter_author_block,
+    .blotter_comment_thread,
+    .vote_header,
+    .discussions_game_footer,
+    .forum_paging {
+        background: var(--DarkGreenBG) !important;
+        border-radius: 0 !important;
+    }
+    /* Over pictures */
+    .apphub_HeaderBottom,
+    .apphub_StoreInfoHeader,
+    .browseAppsTitleContainer,
+    .subtitle_ctn,
+    .grouppage_header_name,
+    .grouppage_header_label,
+    .grouppage_friendsingroup,
+    .grouppage_header_content .grouppage_friends {
+        background: rgb(from var(--DarkGreenBG) r g b / 0.85) !important;
+    }
+    .grouppage_membertiles_overlay {
+        background: rgb(from var(--DarkGreenBG) r g b / 0.7) !important;
+    }
+    /* Text fields and selects */
+    #headerSearch,
+    .gray_bevel.for_text_input,
+    .profileFriendSearchBox,
+    .commentthread_entry_quotebox,
+    .community_home_search_apps,
+    .community_home_search_players,
+    .community_search_text_box,
+    .discussionSearchText,
+    .friends_search_text_box,
+    .groups_search_text_box,
+    .searchAppsInput,
+    .searchText,
+    .selectTagsFilter {
+        background-color: var(--DarkGreenBG) !important;
+        border-color: transparent !important;
+        border-radius: 0 !important;
+        outline: var(--Inset) !important;
+        outline-offset: -1px !important;
+    }
+    .community_home_search_app_input,
+    .community_home_search_players_input {
+        background: none !important;
+        border-radius: 0 !important;
+    }
+    .pagebtn,
+    .pagelink,
+    .filterselect,
+    .quicklistselect,
+    .badge_row,
+    .badge_row_inner,
+    .bb_code,
+    .profile_xp_block,
+    .profile_xp_block_remaining_bar,
+    .profile_xp_block_remaining_bar_progress,
+    .apphub_CardContentDiscussionText,
+    .inqz7Zdx9Xg-,
+    .YAnzAmuUUnI- {
+        border-radius: 0 !important;
+    }
+    /* Tabs */
+    .group_tab {
+        background: var(--GreenBG) !important;
+        border-radius: 0 !important;
+        box-shadow: var(--BevelOut);
+    }
+    .group_tab.active,
+    .group_tab:hover {
+        background: var(--LightGreenBG) !important;
+    }
+    /* Lines */
+    .rule,
+    .badge_title_rule,
+    .rightSectionDivider,
+    .profile_options_divider,
+    .rightcol_controls_rule,
+    .community_home_search_divider {
+        background: var(--LightGreenBG) !important;
+        border-color: var(--BorderDark) !important;
+    }
+    :is(.rightSectionHolder, .sidebar) .rightbox_list_selection_background {
+        left: 1px !important;
+        right: 1px !important;
+    }
+    /* Three lines must fit the height that Steam gives a member */
+    .member_block_content,
+    .friendSmallText {
+        line-height: 14px !important;
+    }
+    .rightbox .rule {
+        width: auto !important;
+        margin: 0 1px;
+    }
+    .imgWallItem,
+    .imgWallHoverDescription {
+        background-color: var(--BorderDark) !important;
+        border-color: var(--BorderDark) !important;
+    }
+    .officerIcon {
+        background-color: var(--DarkGreenBG) !important;
+    }
+    /* Small icons */
+    img[src*='/skin_1/icon'][src$='.png'],
+    img[src*='/skin_1/notification_icon'],
+    img[src*='/skin_1/friend_indicator'],
+    img[src*='/skin_1/forum_icon_Comments'],
+    img[src*='/skin_1/forum_icon_Locked'],
+    img[src*='/community/icon_friend'],
+    img[src*='/profile/icon_tradeoffers'] {
+        filter: var(--OffWhiteFilter);
+    }
+    img[src*='/skin_1/forum_topicicon_read'] {
+        filter: var(--DisabledText1Filter);
+    }
+    img[src*='/skin_1/forum_topicicon'][src*='unread'] {
+        filter: var(--MaizeFilter);
+    }
+    .inventory_msg_content {
+        font-family: 'Motiva Sans', Arial, sans-serif !important;
+    }
+    /* Side column of the guides */
+    .sidebar > .panel {
+        background: var(--GreenBG) !important;
+        outline: var(--Outset);
+        outline-offset: -1px;
+    }
+    img.guide_category_icon {
+        filter: grayscale(1);
+        mix-blend-mode: luminosity;
+    }
+    #ScreenshotManagementToggle,
+    #ScreenshotUploadLink {
+        border-radius: 0 !important;
+        outline: var(--Outset);
+        outline-offset: -1px;
+    }
+    #ScreenshotManagementToggle {
+        background-blend-mode: luminosity;
+    }
+    img[src*='/skin_1/month'] {
+        filter: grayscale(1) brightness(1.15);
+        mix-blend-mode: luminosity;
+    }
+    /* Steam's own blue pictures: its news, the banners of guides and workshop */
+    ._7YWF9gABggY- {
+        background: var(--LightGreenBG) !important;
+    }
+    img[src*='/sharedfiles/banner_'],
+    img[src*='/apps/593110/'] {
+        filter: grayscale(1);
+        mix-blend-mode: luminosity;
+    }
+    [style*='/apps/593110/'] {
+        filter: blur(60px) brightness(0.4) grayscale(1) !important;
+    }
+
+    /* The "Special Offers" window (View > Update News) */
+    .-ImanFHLAwA- {
+        background: var(--DarkGreenBG) !important;
+    }
+    .gxR5Tw6uJCI- {
+        background: var(--GreenBG) !important;
+        color: var(--OffWhite) !important;
+        border-radius: 0 !important;
+        outline: var(--Outset);
+        outline-offset: -1px;
+    }
+    .gxR5Tw6uJCI-:hover {
+        background: var(--LightGreenBG) !important;
+    }
+    .S4heXFJ-jNg- {
+        background: var(--DisabledText1) !important;
+        border-radius: 0 !important;
+    }
+    .S4heXFJ-jNg-.gHoA3r84Hvo- {
+        background: var(--Maize) !important;
+    }
+
+    /* Wallet code and legal pages, "Edit profile" tabs and drop-downs, the friend code box, the arrow of a tag button */
+    .redeem_wallet_code_form span,
+    .legal_address_block,
+    #legal_box {
+        color: var(--Label) !important;
+    }
+    .redeem_wallet_code_form,
+    .redeem_input_box_text,
+    .vTcFSSwtmjE-,
+    .mLQTg1nAnzM-,
+    .I23-ez5Pa5c-,
+    .DialogDropDown {
+        border-radius: 0 !important;
+    }
+    .zsscclNHDrk-.wShPvD3k-hM- > svg {
+        color: var(--OffWhite) !important;
+        fill: var(--OffWhite) !important;
+    }
+
+    /* Category and sale tabs, carousel dots: each sale sets colours of its own, inline or by class */
     :scope[style*='--SaleTabActiveColor'],
-    [style*='--SaleTabActiveColor'] {
+    [style*='--SaleTabActiveColor'],
+    .PaginationPillsPage,
+    .SaleOuterContainer {
         --SaleTabActiveColor: var(--Maize) !important;
+        --pagination-pill-selected-color: var(--Maize) !important;
+    }
+    .carousel__dot:not(.carousel__dot--selected) > * {
+        background-color: var(--Label) !important;
+        opacity: 0.6 !important;
+    }
+    .carousel__dot:not(.carousel__dot--selected):hover > * {
+        opacity: 1 !important;
     }
 }

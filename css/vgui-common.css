@@ -143,13 +143,24 @@
 }
 
 /* Toasts */
+/* The edge is a shadow: a border makes the window 2px taller than Steam sizes it */
 .DesktopToastPopup {
     background: var(--GreenBG) !important;
-    border: var(--Outset);
-    box-sizing: border-box;
+    box-shadow:
+        inset 1px 1px 0 var(--BorderBright),
+        inset -1px -1px 0 var(--BorderDark) !important;
 }
-.DesktopToastBackground {
-    display: none !important;
+.DesktopToastPopup::before {
+    background: var(--LightGreenBG) !important;
+}
+/* The Steam logo behind the text */
+.DesktopToastPopup .DesktopToastBackground {
+    color: var(--OffWhite) !important;
+    opacity: 0.08 !important;
+}
+.DesktopToastPopup:hover .DesktopToastBackground {
+    color: var(--Maize) !important;
+    opacity: 0.15 !important;
 }
 .DesktopToastTemplate .Body,
 .DesktopToastTemplate .Body span {
@@ -159,7 +170,7 @@
     color: var(--OffWhite) !important;
 }
 .DesktopToastTemplate .Body .FriendInGameAppColor {
-    color: var(--Maize) !important;
+    color: color-mix(in srgb, var(--FullGreen) 60%, var(--OffWhite)) !important;
 }
 .DesktopToastTemplate .AvatarStatus {
     background: var(--DimListText) !important;
@@ -177,6 +188,26 @@
 }
 .DesktopToastTemplate .Name {
     color: var(--OffWhite) !important;
+}
+
+/* Link buttons and embedded items in posts and chats; their colours come from css/client/recolor.css */
+.RTkq2WI2bK4-,
+.oNRva9jZn5I- {
+    border-radius: 0 !important;
+    box-shadow:
+        inset 1px 1px 0 var(--BorderBright),
+        inset -1px -1px 0 var(--BorderDark) !important;
+}
+.RTkq2WI2bK4-:hover,
+.RTkq2WI2bK4-:hover span,
+.oNRva9jZn5I-:hover {
+    color: var(--Maize) !important;
+}
+.m6bojdeQzBM- {
+    border-radius: 0 !important;
+}
+.ZLlm68-AqhM- .eNdjZ1XB-fk- {
+    background: var(--MaizeBG) !important;
 }
 
 /* Sliders and round checkboxes */
