@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [1.3.1] - 18:15 CET 26-12-2026
 
 ### Fixed
 
@@ -105,6 +105,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Profiles with their own background or theme keep their look.
 - Works with the current Steam client through Millennium 3.7.0 or later.
 
+[1.3.1]: https://github.com/MattFor/steam-classic-vgui/releases/tag/v1.3.1
 [1.3.0]: https://github.com/MattFor/steam-classic-vgui/releases/tag/v1.3.0
 [1.2.1]: https://github.com/MattFor/steam-classic-vgui/releases/tag/v1.2.1
 [1.2.0]: https://github.com/MattFor/steam-classic-vgui/releases/tag/v1.2.0
