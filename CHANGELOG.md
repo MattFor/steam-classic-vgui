@@ -5,6 +5,37 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.0] - 16:02 CET 26-12-2026
+
+### Changed
+
+- The game list and open posts restyle about four times faster.
+- Store pages restyle about three times faster while they scroll, and workshop pages about nine times.
+- Older community pages (groups, activity, screenshots and other content, broadcasts, discussions, trade offers) have the theme's panels, font, lines and icons.
+- Discount labels on the store's front page, sale pages, wishlist and cart are maize, as on game pages.
+- Game tiles and their hover cards on the personal calendar and sale pages are raised panels. The filters above them have sunken fields and check boxes.
+- Windows, dialogs and the server list have a flat background.
+- Inventory items show the colour and border of their rarity. ([#4](https://github.com/MattFor/steam-classic-vgui/issues/4), reported by [@WXLR56](https://github.com/WXLR56))
+- The message box of a chat is sunken. The emoji and file buttons next to it are raised, with maize icons under the pointer. (Reported by mcone on Discord)
+- Check boxes, radio buttons and text fields on store and community pages are in the palette's colours. (Reported by mcone on Discord)
+
+### Fixed
+
+- Notifications about friends show the Steam logo, and the name of the game in green. The blue line at the top is gone. ([#5](https://github.com/MattFor/steam-classic-vgui/issues/5), reported by [@WXLR56](https://github.com/WXLR56))
+- The panel behind the inventory, notifications, badges and profile editor reaches the bottom of the page. (Reported by mcone on Discord)
+- The bars of the download graph are maize, no longer purple. (Reported by Fausty on Discord)
+- The selected row of a drop-down list, such as the devices on the downloads page, is no longer blue.
+- The "Updated" label on the hover card of a game is no longer blue.
+- The window behind View > Update News has the theme's look.
+- The selected tab and carousel dot on sale pages are no longer blue. The other dots are easier to see.
+- The calendar arrows and mail icons on community pages, and the Steam News logo, are no longer blue.
+- The member list of a group has space to the left edge.
+- The queue button on store pages shows its text in every language, without overlap.
+- Unread notifications are yellow. Links in chats are yellow. (Reported by mcone on Discord)
+- The background of the community home page is no longer blue. (Reported by mcone on Discord)
+- The cookie banner, workshop covers, and the buttons, store boxes and tables in posts are no longer blue.
+- Text on workshop pages has space to the edge of its box. (Reported by mcone on Discord)
+
 ## [1.2.1] - 15:22 CET 22-12-2026
 
 ### Changed
@@ -67,6 +98,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Profiles with their own background or theme keep their look.
 - Works with the current Steam client through Millennium 3.7.0 or later.
 
+[1.3.0]: https://github.com/MattFor/steam-classic-vgui/releases/tag/v1.3.0
 [1.2.1]: https://github.com/MattFor/steam-classic-vgui/releases/tag/v1.2.1
 [1.2.0]: https://github.com/MattFor/steam-classic-vgui/releases/tag/v1.2.0
 [1.1.0]: https://github.com/MattFor/steam-classic-vgui/releases/tag/v1.1.0
