@@ -76,3 +76,18 @@ button._1iFnR7cGRa1kepep433pGx:active {
     background: var(--DarkGreenBG) !important;
     border: var(--Inset);
 }
+
+/* Player: the volume stands in the row of the buttons, without the box of a settings field */
+.oeghmCoSTd8- .zHXVdka2fI0-.zHXVdka2fI0- {
+    margin: 0 !important;
+    border: 0 !important;
+    background: none !important;
+}
+.f063AzAHu5w-.DOhL8ub5JVU- .zHXVdka2fI0-.zHXVdka2fI0- {
+    padding: 15px 0 0 !important;
+}
+
+/* Install or browse button: its border counts in its full width */
+.QIalCb5PX1g-.QIalCb5PX1g-.QIalCb5PX1g- {
+    box-sizing: border-box;
+}

@@ -3,8 +3,7 @@
 }
 
 ._3Z7VQ1IMk4E3HsHvrkLNgo {
-    background-color: var(--GreenBG) !important;
-    flex-direction: row !important;
+    background: transparent !important;
     box-shadow: none !important;
     border: none;
     padding-bottom: 3px;
@@ -12,8 +11,29 @@
 }
 
 ._3Z7VQ1IMk4E3HsHvrkLNgo > div {
+    margin: 6px 6px 0;
     padding: 0;
+}
+
+._39oUCO1OuizVPwcnnv88no._39oUCO1OuizVPwcnnv88no {
     margin: 0;
+}
+
+/* small mode has no top bar */
+._39oUCO1OuizVPwcnnv88no:only-child {
+    margin-bottom: 3px;
+}
+
+/* The logo of 2003 */
+.bSKGlAJG2UVWTsntEJY2v svg {
+    display: none;
+}
+
+.bSKGlAJG2UVWTsntEJY2v::before {
+    content: '';
+    width: 16px;
+    height: 16px;
+    background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBwsVcQhSnSyIijhKFYtgobQVWnUweemP0KQhSXFxFFwLDv4sVh1cnHV1cBUEwR8QJ0cnRRcp8b6k0CLGB5f3cd47h/vuA4R6malmxzigapaRisfEbG5FDLyiB2GqYYQlZuqJ9EIGnuvrHj6+30V5lve9P1evkjcZ4BOJZ5luWMTrxNObls55nzjESpJCfE48ZlCDxI9cl11+41x0WOCZISOTmiMOEYvFNpbbmJUMlXiKOKKoGuULWZcVzluc1XKVNfvkLwzmteU016mGEMciEkhChIwqNlCGhSjtGikmUnQe8/APOv4kuWRybYCRYx4VqJAcP/gf/J6tWZiccJOCMaDzxbY/RoDALtCo2fb3sW03TgD/M3CltfyVOjDzSXqtpUWOgL5t4OK6pcl7wOUOMPCkS4bkSH4qoVAA3s/om3JA/y3QverOrXmO0wcgQ7NaugEODoHRImWveby7q31u/95pzu8HiVBysCZNXyYAAAAGYktHRAD/AP8A/6C9p5MAAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQfkCxcLIiaC9YE/AAABgElEQVQ4y41Tv0sCYRh+9NoMp2ioqSWxhpb+gYKCnEToCOGCtkNojUYnJRSHPOqWc+imCIIgFDzQORXUUgxFHKKhwR/gXWNvi9/hjzv1gY/v5f3xvN/7fN/HAUAw5Oc+ip8EGwgi79nb3107C55ebWytf72X6l0zGAz5OcxBJBG+aTTrNI5Gs04BwefGIggi72XFAcHnZouRLEXAirO5NBERZXNpYn4AcM4j8G7vnDP76ODE3A1D/zZ+dSiqrDmndRi3xYvL65Hp0PIZAICWz8DlWt0c+VdsxXx+ffphohXLbxMa3KduX9gIiCTCUbvZp6EbQ9KNIRERxZKRJACABRRV1hRV1qq1splkRcBENLtZJQoi76nWyhM+RZU1y3dDNhBE3tvrd6ndaZEg8h5WPEPA7teKwBRqDpzHhz5HXIpK/UEPcSkqlSoFlCoFAPjrD3oTN2T77IMhPxdLRu5YZ3Z8RZXzdvmWzofHVLHdaVG70yJFlfNM7UUfboZ56QIA//3tbq2ow2VbAAAAAElFTkSuQmCC);
 }
 
 /* RootMenu Buttons ======================================================================= */
@@ -62,8 +82,20 @@
 /* Account & News & More ======================================================================= */
 ._3cykd-VfN_xBxf3Qxriccm {
     position: absolute;
-    right: 0;
+    z-index: 1;
+    top: 38px;
+    right: 6px;
+    margin: 0;
     align-items: start;
+}
+
+/* VR and Big Picture go left of the account button */
+._3cykd-VfN_xBxf3Qxriccm > :has(> ._3LKQ3S_yqrebeNLF6aeiog) {
+    order: -1;
+}
+
+._3cykd-VfN_xBxf3Qxriccm > :has(> ._3lRfTo8Wo3phXfE1DvK6QW) {
+    order: -2;
 }
 
 ._3LKQ3S_yqrebeNLF6aeiog,

@@ -1651,6 +1651,61 @@ html :is(.contextMenu, .\000063ontextMenu):is(.contextMenu, .\000063ontextMenu) 
     border-bottom: 1px solid var(--LightGreenBG) !important;
 }
 
+/* Blues that Steam's scripts write into the attributes of an icon or a chart */
+[fill='#1A9FFF' i] {
+    fill: var(--Maize);
+}
+[stroke='#1A9FFF' i],
+[stroke='#0094FF' i] {
+    stroke: var(--Maize);
+}
+[stop-color='#1A9FFF' i],
+[stop-color='#4897D2' i],
+[stop-color='#97AFDD' i] {
+    stop-color: var(--Maize);
+}
+[fill='#3D4450' i] {
+    fill: var(--DarkGreenBG);
+}
+
+/* Loading icon */
+.SVGIcon_Throbber :is(path, circle) {
+    stroke: var(--Maize) !important;
+}
+.SVGIcon_Throbber .lSX5-sK13fE- path {
+    fill: var(--Maize) !important;
+}
+
+/* Check boxes: a sunken box, a drawn check mark */
+.DialogCheckbox.DialogCheckbox {
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: var(--DarkGreenBG) !important;
+    box-shadow:
+        inset 1px 1px 0 var(--BorderDark),
+        inset -1px -1px 0 var(--BorderBright) !important;
+}
+.DialogCheckbox svg {
+    display: none;
+}
+.DialogCheckbox:is(.Active, .\000041ctive)::after {
+    content: '';
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: var(--OffWhite);
+    clip-path: polygon(20% 48%, 30% 38%, 44% 52%, 72% 22%, 82% 32%, 44% 72%);
+}
+
+/* Text of the system report and of the runtime information */
+:is(.rA50GpNmQL0-, .Ix43I9Uh-sM-) {
+    background: var(--DarkGreenBG) !important;
+    border-radius: 0 !important;
+    box-shadow:
+        inset 1px 1px 0 var(--BorderDark),
+        inset -1px -1px 0 var(--BorderBright) !important;
+}
+
 /* css/vgui-friends.css */
 /* Friends and chat windows. Loaded last. */
 

@@ -1,0 +1,189 @@
+/* Settings > Storage */
+.GWoTl7XqUdw- .z6xWEMiBypQ- {
+    background: var(--DarkGreenBG) !important;
+    border: var(--Inset) !important;
+    border-radius: 0 !important;
+}
+.GWoTl7XqUdw- .lKEFAr8Gjoc- {
+    border-bottom: 1px solid var(--BorderDark);
+}
+.GWoTl7XqUdw- ._8yMpZzQWXLQ-,
+.GWoTl7XqUdw- ._8yMpZzQWXLQ- * {
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+/* The bar of a drive and its legend, in the colours of the palette */
+.g4noNqBtBXA- {
+    background: var(--DarkGreenBG) !important;
+    outline: var(--Inset);
+}
+:is(.nyAQUcPMtJk-, .W2vYbIemD0c-).SeIG9dGai4g- {
+    background: var(--Maize) !important;
+}
+:is(.nyAQUcPMtJk-, .W2vYbIemD0c-)._6ZSMN0nlN0c- {
+    background: var(--MaizeBG) !important;
+}
+:is(.nyAQUcPMtJk-, .W2vYbIemD0c-).uUUPrvkfEA0- {
+    background: var(--FullGreen) !important;
+}
+:is(.nyAQUcPMtJk-, .W2vYbIemD0c-).ThiIR4KIGs0- {
+    background: var(--OffWhite) !important;
+}
+:is(.nyAQUcPMtJk-, .W2vYbIemD0c-).TG7a20egKQw- {
+    background: color-mix(in srgb, var(--FullGreen) 50%, var(--OffWhite)) !important;
+}
+:is(.nyAQUcPMtJk-, .W2vYbIemD0c-).Ai04dU-StmY- {
+    background: color-mix(in srgb, var(--FullGreen) 60%, var(--BorderDark)) !important;
+}
+:is(.nyAQUcPMtJk-, .W2vYbIemD0c-):is(._3S-MehAVKQ4-, .c3eYrRPI3jY-) {
+    background: var(--LightGreenBG) !important;
+}
+.W2vYbIemD0c- {
+    outline: 1px solid var(--BorderDark);
+}
+.W2vYbIemD0c-._8cX9t4ga0cM- {
+    background: var(--DarkGreenBG) !important;
+    outline-color: var(--BorderBright);
+}
+
+/* Recordings & Screenshots: the edge of a window, greyed icons in the palette */
+.ASeGpOxEMuk- {
+    border: var(--Outset) !important;
+}
+._1WF1Jhm8u-E- svg {
+    color: var(--DisabledText1) !important;
+}
+
+/* Install dialog: the chosen drive */
+.-L1rZRFyJLA-.VWhP9TyH8qM- {
+    background: var(--MaizeBG) !important;
+    color: var(--OffWhite) !important;
+}
+
+/* Review dialog of a game page */
+.M9YkSS6zvqk- {
+    color: var(--Label) !important;
+}
+.EyKhYMC02pU- {
+    background: var(--LightGreenBG) !important;
+    border-radius: 0 !important;
+    outline: var(--Outset);
+    outline-offset: -1px;
+}
+.EyKhYMC02pU- .zvviLWT1IXY- {
+    fill: var(--OffWhite) !important;
+}
+.EyKhYMC02pU-.XEyveC6uaY0- {
+    background: var(--MaizeBG) !important;
+    outline: var(--Inset);
+}
+.HNf2djEa-j8- {
+    background: var(--DarkGreenBG) !important;
+    border: var(--Inset) !important;
+    border-radius: 0 !important;
+    color: var(--OffWhite) !important;
+}
+
+/* Screenshots in the activity of a game page: caption and the edge of the shown one */
+.oytzmF3i0Lw-.xwmf9aBaSrg- {
+    color: var(--Maize) !important;
+}
+.b-BH1oyJBVA-._264PkaVB4Lw- {
+    border-color: var(--Maize) !important;
+}
+
+/* Startup and sign-in window */
+.vFrnDKZM1hQ- {
+    background: var(--GreenBG) !important;
+}
+.nDeyaiwwOlE-.nDeyaiwwOlE- {
+    box-sizing: border-box;
+    border: var(--Outset) !important;
+    box-shadow: none !important;
+}
+/* The drifting grid of game covers behind it */
+._0bxuA37JkKU- {
+    display: none;
+}
+.ALIKoeQQuBs- .TarvQgON2HU-.-DvqMdWoC1k- .dUs0GOC7jSs- {
+    background: var(--LightGreenBG) !important;
+    border: var(--Outset);
+    border-radius: 0 !important;
+}
+.ALIKoeQQuBs- .Bpm70Aoxu4o- .gWtosMKtI5M- {
+    color: var(--Label);
+}
+.QSsiXA-DiE8-.QSsiXA-DiE8- {
+    padding: 4px 8px;
+}
+
+/* Sign-in form, with its code, wait and error views */
+.ZhRwp4aSW-8- .u95III-ojfU-.u95III-ojfU-,
+.ZhRwp4aSW-8- ._3M1tVbU6uAM-.rvRWTXNBcK4-.rvRWTXNBcK4- {
+    background: none;
+}
+.ZhRwp4aSW-8-.ZhRwp4aSW-8- :is(.sljnSz9B7VM-, .eRcml1A8BR4-, .riI5q82cESo-, ._8tHxNur8iVQ-, ._0O9XQ4NvNgg-),
+.ZhRwp4aSW-8-.ZhRwp4aSW-8- ._9ehBJOSNpjY-:hover ._0O9XQ4NvNgg-,
+.SoYZJobaqlk-.SoYZJobaqlk- {
+    background: var(--DarkGreenBG);
+    border: var(--Inset);
+    border-radius: 0;
+}
+.ZhRwp4aSW-8-.ZhRwp4aSW-8- ._0O9XQ4NvNgg- {
+    box-sizing: border-box;
+    width: 20px;
+    height: 20px;
+    padding: 2px;
+    color: var(--OffWhite);
+}
+.ZhRwp4aSW-8-.ZhRwp4aSW-8- .sljnSz9B7VM-:focus {
+    outline: 1px solid var(--Maize);
+}
+.ZhRwp4aSW-8-.ZhRwp4aSW-8- .sljnSz9B7VM-.kbZo38RXgJ0-,
+.SoYZJobaqlk-.SoYZJobaqlk-.faQ-XEuPsJg- {
+    border: 1px solid #ffa59e;
+}
+.ZhRwp4aSW-8-.ZhRwp4aSW-8- .A44IVG2oXaA- {
+    color: #ffa59e;
+}
+.ZhRwp4aSW-8-.ZhRwp4aSW-8-
+    :is(.Rq9MD5lNpxw-, ._7xRNYgociu0-, .JRre8-r--eY-, .-wYn7tUZ-Qc-, .Y0ZBzWFxTiU-, .-HdQ6mrZKtA-, .BTAfaXSkiew-) {
+    background: var(--LightGreenBG);
+    border: var(--Outset);
+    border-radius: 0;
+}
+.ZhRwp4aSW-8-.ZhRwp4aSW-8-
+    :is(
+        .Rq9MD5lNpxw-,
+        ._7xRNYgociu0-,
+        .JRre8-r--eY-,
+        .-wYn7tUZ-Qc-,
+        .Y0ZBzWFxTiU-,
+        .-HdQ6mrZKtA-,
+        .BTAfaXSkiew-
+    ):active {
+    background: var(--DarkGreenBG);
+    border: var(--Inset);
+}
+.ZhRwp4aSW-8-.ZhRwp4aSW-8-
+    :is(.F2-23fRyFdg-, .H2e67uoFTZo-, .aDxXoSR2-2M-, .kFEWpnkuEBw-, .l-m0O8YsKvg-, .V6VD9IECTcA-) {
+    color: var(--Label);
+}
+.ZhRwp4aSW-8-.ZhRwp4aSW-8-
+    :is(.jAjiX6ujKzY-, .t972389vN-Y-, .ZYFszTolgUQ-, .QDXFvQ1VRGs-, .iI4-KPYmClQ-, .ik9s3tnOv3M-) {
+    color: var(--Maize);
+}
+.ZhRwp4aSW-8-.ZhRwp4aSW-8- .aDxXoSR2-2M-:hover {
+    color: var(--OffWhite);
+}
+.ZhRwp4aSW-8-.ZhRwp4aSW-8- .p0lt1P2vwbI- {
+    background: var(--MaizeBG);
+}
+.ZhRwp4aSW-8- .WrkY9vjgO-o- {
+    border-radius: 0;
+}
+
+/* The spinner: a white logo in a blue ring */
+img[src*='steam_spinner'] {
+    filter: hue-rotate(207deg) saturate(0.6) brightness(1.4);
+}

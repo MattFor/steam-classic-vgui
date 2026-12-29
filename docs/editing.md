@@ -8,9 +8,11 @@
 | `libraryroot.imports.css`, `friends.imports.css`, `webkit.imports.css` | Which files make up the client windows, the friends and chat windows, and web pages, in order    |
 | `libraryroot.custom.css`, `friends.custom.css`, `webkit.css`           | Generated: those files joined, the ones Millennium loads; `webkit.css` is for profile pages      |
 | `webkit.pages.css`                                                     | Generated: `webkit.css` without its `@scope` blocks, for all other web pages                     |
-| `libraryroot.custom.js`                                                | Moves the menu, top bar and bottom bar into the old layout, and speeds up the stylesheet         |
+| `libraryroot.custom.js`                                                | Speeds up the stylesheet, and keeps Millennium off outside pages                                 |
 | `css/universal.css`                                                    | The palette, shared by every window                                                              |
 | `css/client`, `css/library`, `css/misc`, `css/friends`, `css/webkit`   | The original OldSteam styles                                                                     |
+| `css/misc/windows.css`                                                 | Windows of the present client: startup, storage, recordings, install and review dialogs          |
+| `css/webkit/dialogs.css`                                               | Dialogs of web pages, without `@scope`: customised profiles get them too                         |
 | `css/classic-fallback-*.css`                                           | Colours and borders from Classic Steam Library for panels OldSteam no longer matches             |
 | `css/vgui*.css`                                                        | Everything added for the current client, loaded last                                             |
 | `css/webkit/recolor.css`                                               | Generated: Steam's own store and community stylesheets with their colours moved to the palette   |
@@ -21,13 +23,16 @@
 | `tools/bundle.py`                                                      | Joins the files listed in `*.imports.css` into the files Millennium loads                        |
 | `tools/class-pairs.txt`                                                | Class names that Millennium's table lacks, as `OLD NEW`; `bundle.py` writes both                 |
 | `tools/literal-names.txt`, `tools/literals.py`                         | Readable names Steam still writes as they are, and the script that finds them                    |
-| `private/`                                                             | Records encrypted with git-crypt; not part of the theme                                          |
 
 ## Editing
 
 Edit the files under `css/`, then run `python3 tools/bundle.py` and reload Steam's UI. Millennium serves theme files one request at a time, so a new window (a menu, a dialog, a hover card) that loaded some twenty `@import` files was drawn late. One joined file loads in a third of the time. `python3 tools/bundle.py --check` fails when a joined file does not match its sources.
 
 Edges on store and community pages are outlines (`outline: var(--Outset); outline-offset: -1px`) or inset shadows (`--BevelOut`, `--BevelIn`). A new border makes its box bigger, and a row of fixed-width boxes then wraps.
+
+React draws the client. Never move one of its elements with a script: React then throws `removeChild` when Small Mode opens. The old window layout is therefore only CSS (`css/client/main.css`, `css/client/navbar.css`).
+
+The startup window has no class of its own. `Patches` in `skin.json` finds it by its title, in every language of Steam.
 
 Client menus open in their own windows, and Steam sizes each window from the menu's measured box. Keep a menu's edge inside that box (`box-sizing: border-box`): Steam writes the measured width back as the menu's `min-width`, and an outer border grows the menu on every pass.
 
@@ -57,13 +62,13 @@ When a part of the client loses its style after an update:
 
 ## Speed
 
-Millennium serves `.Name` as `:is(.Name, .hash)`. Chromium cannot index a selector that ends in such a list, and tries it on every element. `indexStylesheet` in `libraryroot.custom.js` writes these lists out as plain selectors in the main window. Without it, a restyle of an open post takes about 50 ms, with it 12 ms, and 8 ms without the theme. Web pages and friends windows do not run that script.
+Millennium serves `.Name` as `:is(.Name, .hash)`. Chromium cannot index a selector that ends in such a list, and tries it on every element. `indexStylesheet` in `libraryroot.custom.js` writes these lists out as plain selectors in the main window, large or small. Without it, a restyle of an open post takes about 50 ms, with it 12 ms, and 8 ms without the theme. Web pages and friends windows do not run that script.
 
 For a class of the present client, use the 12-character name where you can: it needs no list.
 
 A rule inside `@scope` makes Chromium restyle a whole web page each time the pointer enters another element, and scrolling moves elements under the pointer. Only profile front pages can be customised, so only they get `webkit.css` with its `@scope` blocks. All other pages get `webkit.pages.css`. `Patches` in `skin.json` picks the file by address, and Millennium reads it when Steam starts. On the store's front page, 40 wheel steps cost about 850 ms of restyling with `@scope`, 250 ms without it, and 160 to 300 ms without the theme.
 
-A rule inside `@scope` wins a tie with a rule of Steam's. `tools/bundle.py` keeps that in `webkit.pages.css`: it adds `:not(_)`, the weight of one tag name, to the selector.
+A rule inside `@scope` wins a tie with a rule of Steam's. `tools/bundle.py` keeps that in `webkit.pages.css`: it adds `:not(_)`, the weight of one tag name, to the selector. A bare tag at the end never gets it, because Chromium then restyles everything below. The nearest class or id before it carries the weight.
 
 ## Web pages
 

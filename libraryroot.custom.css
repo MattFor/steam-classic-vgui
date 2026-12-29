@@ -799,18 +799,12 @@ body:not(._1UJDmU3N-pkv7oTJ_Zf9nK) {
     background: none;
 }
 
-._9Ql-oVe_j8E-vsDdyVdWo,
-.DialogCheckbox {
+._9Ql-oVe_j8E-vsDdyVdWo {
     border: 1px solid var(--buttonface-master) !important;
     border-radius: 2px !important;
 }
 
-.DialogCheckbox {
-    background-color: transparent !important;
-}
-
-._9Ql-oVe_j8E-vsDdyVdWo.yLrDAetGoWx0GYqA6ShfS,
-.DialogCheckbox:is(.Active, .\000041ctive) {
+._9Ql-oVe_j8E-vsDdyVdWo.yLrDAetGoWx0GYqA6ShfS {
     background-image: url('images/checkbox_active.png') !important;
 }
 
@@ -1110,17 +1104,16 @@ button._1iFnR7cGRa1kepep433pGx.h782PaUbu8xm3afLFh83E.Upr_VRmq8Pb8RWegwuVYb:is(.D
     border-color: var(--Text-master) !important;
 }
 
+/* Slider track: sunken, filled up to the value */
 :is(._2_vG6TwMW2XtyLlTEaODH9, .bhfWNpXbH4Q-) {
-    background: var(--OffWhite);
+    --left-track-color: var(--Maize);
+    background: var(--DarkGreenBG);
+    outline: var(--Inset);
     border-radius: 0 !important;
 }
 
 :is(._2_vG6TwMW2XtyLlTEaODH9, .bhfWNpXbH4Q-)::before {
-    background-color: var(--label-master);
-}
-
-:is(._2_vG6TwMW2XtyLlTEaODH9, .bhfWNpXbH4Q-)::after {
-    background-color: var(--label-master);
+    border-radius: 0 !important;
 }
 
 .fMMMDD_7bJ5hugXub44ER:is(.Panel, .\000050anel) > button:nth-child(2),
@@ -1244,12 +1237,6 @@ button._1iFnR7cGRa1kepep433pGx.h782PaUbu8xm3afLFh83E.Upr_VRmq8Pb8RWegwuVYb:is(.D
 
 :is(._3VQUewWB8g6Z5qB4C7dGFr, .CejrUD0B-k8-):is(._2gSXCB6PbOlMxslr8hm6dm, ._4jbG0oe2QO4-)::before {
     background: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.2) 25%, rgba(0, 0, 0, 0.2) 50%, transparent);
-}
-
-.ReactVirtualized__Grid.ReactVirtualized__List.lnGVVQQ3rDYWIgO-hc12V {
-    background: var(--almostBlack-master) !important;
-    border-radius: 4px;
-    border: 1px solid var(--buttonborderdisabled-master);
 }
 
 ._2n6FNLKyb6al_YPk13xS7S .d9dlNsZ74TUTz3j0b1Syi ._g4ceYb5tVuSmXg0aNEdR ._1G9v2mshuM0YQNG51iX5fH,
@@ -3933,6 +3920,21 @@ button._1iFnR7cGRa1kepep433pGx:active {
     border: var(--Inset);
 }
 
+/* Player: the volume stands in the row of the buttons, without the box of a settings field */
+.oeghmCoSTd8- .zHXVdka2fI0-.zHXVdka2fI0- {
+    margin: 0 !important;
+    border: 0 !important;
+    background: none !important;
+}
+.f063AzAHu5w-.DOhL8ub5JVU- .zHXVdka2fI0-.zHXVdka2fI0- {
+    padding: 15px 0 0 !important;
+}
+
+/* Install or browse button: its border counts in its full width */
+.QIalCb5PX1g-.QIalCb5PX1g-.QIalCb5PX1g- {
+    box-sizing: border-box;
+}
+
 /* css/misc/launchopt.css */
 .LclHwcOfHFpwObYMD1HLa,
 :is(.DialogContent, .\000044ialogContent) {
@@ -4434,6 +4436,211 @@ button._1iFnR7cGRa1kepep433pGx:active {
     transform: translateY(1px);
 }
 
+/* A tab page with a raised header row and a sunken list */
+.UWswVkYOJ1w- ._1ndmiuwdvVs- {
+    background: var(--GreenBG) !important;
+}
+.UWswVkYOJ1w- .YNGT5LGjhuQ- {
+    background: var(--DarkGreenBG) !important;
+}
+.UWswVkYOJ1w- .c51dWmppZ-I- {
+    background: var(--LightGreenBG) !important;
+    box-shadow:
+        inset 1px 1px 0 var(--BorderBright),
+        inset -1px -1px 0 var(--BorderDark);
+}
+
+/* css/misc/windows.css */
+/* Settings > Storage */
+.GWoTl7XqUdw- .z6xWEMiBypQ- {
+    background: var(--DarkGreenBG) !important;
+    border: var(--Inset) !important;
+    border-radius: 0 !important;
+}
+.GWoTl7XqUdw- .lKEFAr8Gjoc- {
+    border-bottom: 1px solid var(--BorderDark);
+}
+.GWoTl7XqUdw- ._8yMpZzQWXLQ-,
+.GWoTl7XqUdw- ._8yMpZzQWXLQ- * {
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+/* The bar of a drive and its legend, in the colours of the palette */
+.g4noNqBtBXA- {
+    background: var(--DarkGreenBG) !important;
+    outline: var(--Inset);
+}
+:is(.nyAQUcPMtJk-, .W2vYbIemD0c-).SeIG9dGai4g- {
+    background: var(--Maize) !important;
+}
+:is(.nyAQUcPMtJk-, .W2vYbIemD0c-)._6ZSMN0nlN0c- {
+    background: var(--MaizeBG) !important;
+}
+:is(.nyAQUcPMtJk-, .W2vYbIemD0c-).uUUPrvkfEA0- {
+    background: var(--FullGreen) !important;
+}
+:is(.nyAQUcPMtJk-, .W2vYbIemD0c-).ThiIR4KIGs0- {
+    background: var(--OffWhite) !important;
+}
+:is(.nyAQUcPMtJk-, .W2vYbIemD0c-).TG7a20egKQw- {
+    background: color-mix(in srgb, var(--FullGreen) 50%, var(--OffWhite)) !important;
+}
+:is(.nyAQUcPMtJk-, .W2vYbIemD0c-).Ai04dU-StmY- {
+    background: color-mix(in srgb, var(--FullGreen) 60%, var(--BorderDark)) !important;
+}
+:is(.nyAQUcPMtJk-, .W2vYbIemD0c-):is(._3S-MehAVKQ4-, .c3eYrRPI3jY-) {
+    background: var(--LightGreenBG) !important;
+}
+.W2vYbIemD0c- {
+    outline: 1px solid var(--BorderDark);
+}
+.W2vYbIemD0c-._8cX9t4ga0cM- {
+    background: var(--DarkGreenBG) !important;
+    outline-color: var(--BorderBright);
+}
+
+/* Recordings & Screenshots: the edge of a window, greyed icons in the palette */
+.ASeGpOxEMuk- {
+    border: var(--Outset) !important;
+}
+._1WF1Jhm8u-E- svg {
+    color: var(--DisabledText1) !important;
+}
+
+/* Install dialog: the chosen drive */
+.-L1rZRFyJLA-.VWhP9TyH8qM- {
+    background: var(--MaizeBG) !important;
+    color: var(--OffWhite) !important;
+}
+
+/* Review dialog of a game page */
+.M9YkSS6zvqk- {
+    color: var(--Label) !important;
+}
+.EyKhYMC02pU- {
+    background: var(--LightGreenBG) !important;
+    border-radius: 0 !important;
+    outline: var(--Outset);
+    outline-offset: -1px;
+}
+.EyKhYMC02pU- .zvviLWT1IXY- {
+    fill: var(--OffWhite) !important;
+}
+.EyKhYMC02pU-.XEyveC6uaY0- {
+    background: var(--MaizeBG) !important;
+    outline: var(--Inset);
+}
+.HNf2djEa-j8- {
+    background: var(--DarkGreenBG) !important;
+    border: var(--Inset) !important;
+    border-radius: 0 !important;
+    color: var(--OffWhite) !important;
+}
+
+/* Screenshots in the activity of a game page: caption and the edge of the shown one */
+.oytzmF3i0Lw-.xwmf9aBaSrg- {
+    color: var(--Maize) !important;
+}
+.b-BH1oyJBVA-._264PkaVB4Lw- {
+    border-color: var(--Maize) !important;
+}
+
+/* Startup and sign-in window */
+.vFrnDKZM1hQ- {
+    background: var(--GreenBG) !important;
+}
+.nDeyaiwwOlE-.nDeyaiwwOlE- {
+    box-sizing: border-box;
+    border: var(--Outset) !important;
+    box-shadow: none !important;
+}
+/* The drifting grid of game covers behind it */
+._0bxuA37JkKU- {
+    display: none;
+}
+.ALIKoeQQuBs- .TarvQgON2HU-.-DvqMdWoC1k- .dUs0GOC7jSs- {
+    background: var(--LightGreenBG) !important;
+    border: var(--Outset);
+    border-radius: 0 !important;
+}
+.ALIKoeQQuBs- .Bpm70Aoxu4o- .gWtosMKtI5M- {
+    color: var(--Label);
+}
+.QSsiXA-DiE8-.QSsiXA-DiE8- {
+    padding: 4px 8px;
+}
+
+/* Sign-in form, with its code, wait and error views */
+.ZhRwp4aSW-8- .u95III-ojfU-.u95III-ojfU-,
+.ZhRwp4aSW-8- ._3M1tVbU6uAM-.rvRWTXNBcK4-.rvRWTXNBcK4- {
+    background: none;
+}
+.ZhRwp4aSW-8-.ZhRwp4aSW-8- :is(.sljnSz9B7VM-, .eRcml1A8BR4-, .riI5q82cESo-, ._8tHxNur8iVQ-, ._0O9XQ4NvNgg-),
+.ZhRwp4aSW-8-.ZhRwp4aSW-8- ._9ehBJOSNpjY-:hover ._0O9XQ4NvNgg-,
+.SoYZJobaqlk-.SoYZJobaqlk- {
+    background: var(--DarkGreenBG);
+    border: var(--Inset);
+    border-radius: 0;
+}
+.ZhRwp4aSW-8-.ZhRwp4aSW-8- ._0O9XQ4NvNgg- {
+    box-sizing: border-box;
+    width: 20px;
+    height: 20px;
+    padding: 2px;
+    color: var(--OffWhite);
+}
+.ZhRwp4aSW-8-.ZhRwp4aSW-8- .sljnSz9B7VM-:focus {
+    outline: 1px solid var(--Maize);
+}
+.ZhRwp4aSW-8-.ZhRwp4aSW-8- .sljnSz9B7VM-.kbZo38RXgJ0-,
+.SoYZJobaqlk-.SoYZJobaqlk-.faQ-XEuPsJg- {
+    border: 1px solid #ffa59e;
+}
+.ZhRwp4aSW-8-.ZhRwp4aSW-8- .A44IVG2oXaA- {
+    color: #ffa59e;
+}
+.ZhRwp4aSW-8-.ZhRwp4aSW-8-
+    :is(.Rq9MD5lNpxw-, ._7xRNYgociu0-, .JRre8-r--eY-, .-wYn7tUZ-Qc-, .Y0ZBzWFxTiU-, .-HdQ6mrZKtA-, .BTAfaXSkiew-) {
+    background: var(--LightGreenBG);
+    border: var(--Outset);
+    border-radius: 0;
+}
+.ZhRwp4aSW-8-.ZhRwp4aSW-8-
+    :is(
+        .Rq9MD5lNpxw-,
+        ._7xRNYgociu0-,
+        .JRre8-r--eY-,
+        .-wYn7tUZ-Qc-,
+        .Y0ZBzWFxTiU-,
+        .-HdQ6mrZKtA-,
+        .BTAfaXSkiew-
+    ):active {
+    background: var(--DarkGreenBG);
+    border: var(--Inset);
+}
+.ZhRwp4aSW-8-.ZhRwp4aSW-8-
+    :is(.F2-23fRyFdg-, .H2e67uoFTZo-, .aDxXoSR2-2M-, .kFEWpnkuEBw-, .l-m0O8YsKvg-, .V6VD9IECTcA-) {
+    color: var(--Label);
+}
+.ZhRwp4aSW-8-.ZhRwp4aSW-8-
+    :is(.jAjiX6ujKzY-, .t972389vN-Y-, .ZYFszTolgUQ-, .QDXFvQ1VRGs-, .iI4-KPYmClQ-, .ik9s3tnOv3M-) {
+    color: var(--Maize);
+}
+.ZhRwp4aSW-8-.ZhRwp4aSW-8- .aDxXoSR2-2M-:hover {
+    color: var(--OffWhite);
+}
+.ZhRwp4aSW-8-.ZhRwp4aSW-8- .p0lt1P2vwbI- {
+    background: var(--MaizeBG);
+}
+.ZhRwp4aSW-8- .WrkY9vjgO-o- {
+    border-radius: 0;
+}
+
+/* The spinner: a white logo in a blue ring */
+img[src*='steam_spinner'] {
+    filter: hue-rotate(207deg) saturate(0.6) brightness(1.4);
+}
+
 /* css/client/browser.css */
 .C9tvuqqEXGcrkcAtHrQ_R {
     background: var(--GreenBG);
@@ -4520,8 +4727,7 @@ button._1iFnR7cGRa1kepep433pGx:active {
 }
 
 ._3Z7VQ1IMk4E3HsHvrkLNgo {
-    background-color: var(--GreenBG) !important;
-    flex-direction: row !important;
+    background: transparent !important;
     box-shadow: none !important;
     border: none;
     padding-bottom: 3px;
@@ -4529,8 +4735,29 @@ button._1iFnR7cGRa1kepep433pGx:active {
 }
 
 ._3Z7VQ1IMk4E3HsHvrkLNgo > div {
+    margin: 6px 6px 0;
     padding: 0;
+}
+
+._39oUCO1OuizVPwcnnv88no._39oUCO1OuizVPwcnnv88no {
     margin: 0;
+}
+
+/* small mode has no top bar */
+._39oUCO1OuizVPwcnnv88no:only-child {
+    margin-bottom: 3px;
+}
+
+/* The logo of 2003 */
+.bSKGlAJG2UVWTsntEJY2v svg {
+    display: none;
+}
+
+.bSKGlAJG2UVWTsntEJY2v::before {
+    content: '';
+    width: 16px;
+    height: 16px;
+    background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABhWlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw1AUhU9TpaIVBwsVcQhSnSyIijhKFYtgobQVWnUweemP0KQhSXFxFFwLDv4sVh1cnHV1cBUEwR8QJ0cnRRcp8b6k0CLGB5f3cd47h/vuA4R6malmxzigapaRisfEbG5FDLyiB2GqYYQlZuqJ9EIGnuvrHj6+30V5lve9P1evkjcZ4BOJZ5luWMTrxNObls55nzjESpJCfE48ZlCDxI9cl11+41x0WOCZISOTmiMOEYvFNpbbmJUMlXiKOKKoGuULWZcVzluc1XKVNfvkLwzmteU016mGEMciEkhChIwqNlCGhSjtGikmUnQe8/APOv4kuWRybYCRYx4VqJAcP/gf/J6tWZiccJOCMaDzxbY/RoDALtCo2fb3sW03TgD/M3CltfyVOjDzSXqtpUWOgL5t4OK6pcl7wOUOMPCkS4bkSH4qoVAA3s/om3JA/y3QverOrXmO0wcgQ7NaugEODoHRImWveby7q31u/95pzu8HiVBysCZNXyYAAAAGYktHRAD/AP8A/6C9p5MAAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQfkCxcLIiaC9YE/AAABgElEQVQ4y41Tv0sCYRh+9NoMp2ioqSWxhpb+gYKCnEToCOGCtkNojUYnJRSHPOqWc+imCIIgFDzQORXUUgxFHKKhwR/gXWNvi9/hjzv1gY/v5f3xvN/7fN/HAUAw5Oc+ip8EGwgi79nb3107C55ebWytf72X6l0zGAz5OcxBJBG+aTTrNI5Gs04BwefGIggi72XFAcHnZouRLEXAirO5NBERZXNpYn4AcM4j8G7vnDP76ODE3A1D/zZ+dSiqrDmndRi3xYvL65Hp0PIZAICWz8DlWt0c+VdsxXx+ffphohXLbxMa3KduX9gIiCTCUbvZp6EbQ9KNIRERxZKRJACABRRV1hRV1qq1splkRcBENLtZJQoi76nWyhM+RZU1y3dDNhBE3tvrd6ndaZEg8h5WPEPA7teKwBRqDpzHhz5HXIpK/UEPcSkqlSoFlCoFAPjrD3oTN2T77IMhPxdLRu5YZ3Z8RZXzdvmWzofHVLHdaVG70yJFlfNM7UUfboZ56QIA//3tbq2ow2VbAAAAAElFTkSuQmCC);
 }
 
 /* RootMenu Buttons ======================================================================= */
@@ -4579,8 +4806,20 @@ button._1iFnR7cGRa1kepep433pGx:active {
 /* Account & News & More ======================================================================= */
 ._3cykd-VfN_xBxf3Qxriccm {
     position: absolute;
-    right: 0;
+    z-index: 1;
+    top: 38px;
+    right: 6px;
+    margin: 0;
     align-items: start;
+}
+
+/* VR and Big Picture go left of the account button */
+._3cykd-VfN_xBxf3Qxriccm > :has(> ._3LKQ3S_yqrebeNLF6aeiog) {
+    order: -1;
+}
+
+._3cykd-VfN_xBxf3Qxriccm > :has(> ._3lRfTo8Wo3phXfE1DvK6QW) {
+    order: -2;
 }
 
 ._3LKQ3S_yqrebeNLF6aeiog,
@@ -4729,17 +4968,35 @@ button._1iFnR7cGRa1kepep433pGx:active {
 }
 
 /* css/client/main.css */
+/* The old window layout, for both the large and the small mode: the menu on the window itself, and below it one frame with
+   the top bar, the page and the bottom bar. Only CSS: React crashes when a script moves its elements. */
 ._3mz8wQ6Q44B8P7pzPP4Iyw {
+    position: relative;
+    box-sizing: border-box;
     border: var(--Outset);
-    padding: 0px 15px;
+    padding: 0 15px 15px;
     background-color: var(--GreenBG);
 }
 
-._1rDh5rXSFZJOqCa4UpnI4z {
-    padding: 5px !important;
-    background-color: var(--GreenBG);
+._3mz8wQ6Q44B8P7pzPP4Iyw::before {
+    content: '';
+    position: absolute;
+    inset: 32px 15px 15px;
     border: var(--Outset);
-    margin-bottom: 15px;
+    pointer-events: none;
+}
+
+._1rDh5rXSFZJOqCa4UpnI4z {
+    padding: 0 6px !important;
+    background-color: transparent;
+}
+
+._1rDh5rXSFZJOqCa4UpnI4z:last-child {
+    padding-bottom: 6px !important;
+}
+
+._1_yS5UP7el0aN4vntx3dx {
+    margin: 0 6px 6px;
 }
 
 ._1ENHEsrSLcTRtPQFl1F-wL {
@@ -4776,25 +5033,6 @@ input[type='radio']:focus {
 
 :is(.DialogBodyText, .\000044ialogBodyText) {
     color: var(--OffWhite);
-}
-
-.DialogCheckbox {
-    box-shadow: none;
-    margin: 0;
-    border-radius: 0%;
-    background: transparent !important;
-    background-size: contain !important;
-    background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAVCAYAAACpF6WWAAABhGlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw0AcxV/TSkUqBe0g4pChOtlFRRxLFYtgobQVWnUwufQLmjQkKS6OgmvBwY/FqoOLs64OroIg+AHi7OCk6CIl/i8ptIjx4Lgf7+497t4BQqvGVDMQB1TNMjLJhJgvrIrBV/gRQBgihiRm6qnsYg6e4+sePr7exXiW97k/x6BSNBngE4njTDcs4g3i2U1L57xPHGEVSSE+J5406ILEj1yXXX7jXHZY4JkRI5eZJ44Qi+UelnuYVQyVeIY4qqga5Qt5lxXOW5zVWoN17slfGCpqK1mu0xxDEktIIU0dyWigihosxGjVSDGRof2Eh3/U8afJJZOrCkaOBdShQnL84H/wu1uzND3lJoUSQN+LbX+MA8FdoN207e9j226fAP5n4Err+ustYO6T9GZXix4B4W3g4rqryXvA5Q4w8qRLhuRIfppCqQS8n9E3FYDhW2Bgze2ts4/TByBHXS3fAAeHwESZstc93t3f29u/Zzr9/QBxkHKmIgHJ5AAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB+gDBA8nIBT2C1gAAABaSURBVDjLY2AY0YARmVOQEZ/JwMAwjQxzsibMWDgdxmFBk5yGroAQQHLIdFwK/pPjXXR9TLQI01FDRw0dNRQtLzOQmPdRAHqBksXAwDCtICOe1JIqi2EUwAAAwMkWMIiZzjgAAAAASUVORK5CYII=) !important;
-}
-
-.DialogCheckbox:is(.Active, .\000041ctive) {
-    box-shadow: none;
-    border-radius: 0%;
-    background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAVCAYAAACpF6WWAAABhGlDQ1BJQ0MgcHJvZmlsZQAAKJF9kT1Iw0AcxV/TSkUqBe0g4pChOtlFRRxLFYtgobQVWnUwufQLmjQkKS6OgmvBwY/FqoOLs64OroIg+AHi7OCk6CIl/i8ptIjx4Lgf7+497t4BQqvGVDMQB1TNMjLJhJgvrIrBV/gRQBgihiRm6qnsYg6e4+sePr7exXiW97k/x6BSNBngE4njTDcs4g3i2U1L57xPHGEVSSE+J5406ILEj1yXXX7jXHZY4JkRI5eZJ44Qi+UelnuYVQyVeIY4qqga5Qt5lxXOW5zVWoN17slfGCpqK1mu0xxDEktIIU0dyWigihosxGjVSDGRof2Eh3/U8afJJZOrCkaOBdShQnL84H/wu1uzND3lJoUSQN+LbX+MA8FdoN207e9j226fAP5n4Err+ustYO6T9GZXix4B4W3g4rqryXvA5Q4w8qRLhuRIfppCqQS8n9E3FYDhW2Bgze2ts4/TByBHXS3fAAeHwESZstc93t3f29u/Zzr9/QBxkHKmIgHJ5AAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB+gDBA8pLxrKO0cAAAEuSURBVDjL7ZSxdYMwEIaFpPdAomIFVsAjwApu3Tqu3GWGdKlw2rReAUYwK7ACFZJ4TyelQXmEZ2FMyuS6k07f3f2SDqE/bcHUOR8PLwihcgPn9P7xeXEOnW2W84BHNink4guwW9qdn8O/0W4Yhtd765ugxpik7/tKa52vhmqtc6115gNKKSsAyH1JvZVKKas5GABSIcQNALKlTrxQa22ilLoCQOqAUsrKGJO6mDAM357W1BiTKqWuWutcCHFzwCAIOs55QSmtV0MppTUhpBkrzIQQlbU2cUDGmBe4WCljrHDg72CMW875jlLabNIUY9xFUbTHGLcOOCZqHz25RU0JIW0URXtCSM05360B3oWOf3mqbxPHcYEx7hb+/s87mU8bhFB5Ph6enVQn9G/OvgCMcoYwTsJ1lAAAAABJRU5ErkJggg==) !important;
-}
-
-.DialogCheckbox svg {
-    visibility: hidden;
 }
 
 :is(.DialogButton, .\000044ialogButton) {
@@ -5332,6 +5570,61 @@ html :is(.contextMenu, .\000063ontextMenu):is(.contextMenu, .\000063ontextMenu) 
     border-bottom: 1px solid var(--LightGreenBG) !important;
 }
 
+/* Blues that Steam's scripts write into the attributes of an icon or a chart */
+[fill='#1A9FFF' i] {
+    fill: var(--Maize);
+}
+[stroke='#1A9FFF' i],
+[stroke='#0094FF' i] {
+    stroke: var(--Maize);
+}
+[stop-color='#1A9FFF' i],
+[stop-color='#4897D2' i],
+[stop-color='#97AFDD' i] {
+    stop-color: var(--Maize);
+}
+[fill='#3D4450' i] {
+    fill: var(--DarkGreenBG);
+}
+
+/* Loading icon */
+.SVGIcon_Throbber :is(path, circle) {
+    stroke: var(--Maize) !important;
+}
+.SVGIcon_Throbber .lSX5-sK13fE- path {
+    fill: var(--Maize) !important;
+}
+
+/* Check boxes: a sunken box, a drawn check mark */
+.DialogCheckbox.DialogCheckbox {
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: var(--DarkGreenBG) !important;
+    box-shadow:
+        inset 1px 1px 0 var(--BorderDark),
+        inset -1px -1px 0 var(--BorderBright) !important;
+}
+.DialogCheckbox svg {
+    display: none;
+}
+.DialogCheckbox:is(.Active, .\000041ctive)::after {
+    content: '';
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: var(--OffWhite);
+    clip-path: polygon(20% 48%, 30% 38%, 44% 52%, 72% 22%, 82% 32%, 44% 72%);
+}
+
+/* Text of the system report and of the runtime information */
+:is(.rA50GpNmQL0-, .Ix43I9Uh-sM-) {
+    background: var(--DarkGreenBG) !important;
+    border-radius: 0 !important;
+    box-shadow:
+        inset 1px 1px 0 var(--BorderDark),
+        inset -1px -1px 0 var(--BorderBright) !important;
+}
+
 /* css/vgui.css */
 /* Library and client windows. Loaded last. */
 
@@ -5695,10 +5988,6 @@ svg:is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_DownArrowContextMenu {
     background: var(--LightGreenBG) !important;
     border: var(--Outset);
     border-radius: 0 !important;
-}
-.DriveUsageBar,
-.DriveUsageDot {
-    filter: hue-rotate(160deg) saturate(0.5);
 }
 :is(.Rule, .\000052ule)._2iZ4o1LliFQ93guDcyj81Q {
     background: var(--BorderDark) !important;

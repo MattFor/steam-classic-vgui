@@ -361,10 +361,6 @@ svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu {
     border: var(--Outset);
     border-radius: 0 !important;
 }
-.DriveUsageBar,
-.DriveUsageDot {
-    filter: hue-rotate(160deg) saturate(0.5);
-}
 .Rule._2iZ4o1LliFQ93guDcyj81Q {
     background: var(--BorderDark) !important;
 }

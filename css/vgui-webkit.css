@@ -655,6 +655,18 @@
         background: linear-gradient(var(--LightGreenBG), var(--DarkGreenBG)) no-repeat 3px 100% / 168px 95px !important;
     }
 
+    /* Check boxes of the pages that Steam draws with React */
+    .DialogCheckbox.DialogCheckbox {
+        background: var(--DarkGreenBG);
+        border: 0;
+        border-radius: 0;
+        outline: var(--Inset);
+        outline-offset: -1px;
+    }
+    .SVGIcon_DialogCheck path {
+        stroke: var(--OffWhite);
+    }
+
     /* Native check boxes and radio buttons: Chromium paints them blue and white */
     input:is([type='checkbox'], [type='radio']) {
         appearance: none;
@@ -678,6 +690,8 @@
         clip-path: polygon(16% 46%, 28% 36%, 43% 56%, 72% 16%, 85% 27%, 45% 82%);
     }
     input[type='radio']:checked::before {
+        width: auto !important;
+        margin: 0 !important;
         clip-path: circle(28%);
     }
 
@@ -767,15 +781,27 @@
     img[src*='award_icon_blue'] {
         filter: var(--MaizeFilter);
     }
-    /* Blue thumbs take the tint of the panel behind them; the red ones stay red */
+    /* Pictures of thumbs take the tint of the panel behind them; the red ones stay red */
     img[src*='icon_thumbsUp'],
+    img[src*='language_outlier_icon'],
     img[src*='icons/icon_rate'],
-    .ico16.thumb_up,
-    .ico16.thumb_down,
-    .ico16.comment,
-    .ico18.thumb_up,
-    .ico18.thumb_down {
+    .ico16.comment {
         mix-blend-mode: luminosity;
+    }
+    /* Icons cut from one blue picture: light at rest, maize when pressed or under the pointer */
+    .ico16:is(.thumb_up, .thumb_down, .reportv6),
+    .ico18:is(.thumb_up, .thumb_down),
+    .slider_left > span,
+    .slider_right > span,
+    .app_tag_checkbox,
+    .app_tag_report:not(.reported) {
+        filter: var(--OffWhiteFilter);
+    }
+    :is(.btn_active, .active, a:hover, .ico_hover:hover) > span > :is(.thumb_up, .thumb_down, .reportv6),
+    :is(.slider_left, .slider_right):hover > span,
+    .app_tag_checkbox:is(.checked, :hover),
+    .app_tag_report:not(.reported):hover {
+        filter: var(--MaizeFilter);
     }
     img[src*='searchbox_workshop_submit'] {
         object-position: 99px;
@@ -1207,5 +1233,216 @@
     }
     .carousel__dot:not(.carousel__dot--selected):hover > * {
         opacity: 1 !important;
+    }
+
+    /* Blues that Steam's scripts write into the attributes of an icon or a chart */
+    [fill='#1A9FFF' i],
+    [fill='#5792C8' i] {
+        fill: var(--Maize);
+    }
+    [stroke='#1A9FFF' i] {
+        stroke: var(--Maize);
+    }
+    [stop-color='#1A9FFF' i],
+    [stop-color='#8FD3FF' i] {
+        stop-color: var(--Maize);
+    }
+
+    /* Reviews: the vote icons match their text; the red thumb stands on the panel's colour */
+    .u42TE7-obXg- .H2acnhvyOf8- svg {
+        fill: var(--Maize);
+    }
+    .PaJFVCJu0g0- .H2acnhvyOf8- {
+        background: var(--GreenBG) !important;
+    }
+
+    /* Store game page: Steam Deck box without its gradient, achievements on a flat panel, their last tile as a button */
+    [data-featuretarget='deck-verified-results'] .-JC2DTwjTLY- {
+        background: var(--DarkGreenBG) !important;
+    }
+    .sa-yPhXDpWI- {
+        background: var(--LightGreenBG) !important;
+        outline: var(--Outset);
+        outline-offset: -1px;
+        padding: 4px;
+        box-sizing: border-box;
+    }
+    .sa-yPhXDpWI- span {
+        color: var(--OffWhite) !important;
+    }
+    a:hover > * .sa-yPhXDpWI- span,
+    .sa-yPhXDpWI-:hover span {
+        color: var(--Maize) !important;
+    }
+
+    /* Carousel hover card: its cover lines up with the text below */
+    .NWpi8EWX2Q8-,
+    .-G728TP4qEc- {
+        inset-inline-start: 8px;
+        outline: var(--Outset);
+    }
+
+    .gray_bevel :is(input, textarea) {
+        background: transparent !important;
+        border-color: transparent !important;
+        outline: none !important;
+        box-shadow: none !important;
+    }
+
+    /* Tag dialog: sunken lists, a visible line between the columns, a plus on each tag to add */
+    .app_tag_modal .app_tags:is(.popular_tags, .your_tags) {
+        background: var(--DarkGreenBG);
+        box-shadow: var(--BevelIn);
+        padding: 4px;
+    }
+    .app_tag_modal .app_tag_control {
+        background: transparent;
+        margin-bottom: 0;
+    }
+    .app_tag_modal .app_tag_control.popular:hover {
+        background: var(--GreenBG);
+    }
+    .app_tag_modal .app_tag_modal_left > h2,
+    .app_tag_modal .app_tag_modal_right > h2 {
+        background: none !important;
+    }
+    .app_tag_modal_seperator {
+        background: var(--BorderDark) !important;
+        box-shadow: 1px 0 var(--BorderBright);
+    }
+    .app_tag_modal .previous_tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px;
+    }
+    .app_tag_modal .app_tag.previous_tag {
+        margin: 0;
+        padding-inline-start: 6px;
+    }
+    .app_tag.previous_tag::before {
+        content: '+';
+        margin-inline-end: 5px;
+        color: var(--Maize);
+    }
+
+    /* Sale and category pages: every sale paints its sections and tabs with gradients of its own, inline */
+    .SaleOuterContainer [style*='image: linear-gradient']:not([style*='url(']) {
+        background: var(--GreenBG) !important;
+        outline: var(--Outset);
+        outline-offset: -1px;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+    }
+    /* the games in their list: a sunken panel with a raised price bar */
+    .VGzHGCF3I5o- {
+        background: var(--DarkGreenBG) !important;
+    }
+    .fNtXEMzHz58- {
+        background: var(--GreenBG) !important;
+        box-shadow: inset 0 1px var(--BorderBright);
+    }
+    /* the banner stays; its colour hides the blue pattern below it */
+    .SaleSecondaryBackground {
+        background-color: var(--DarkGreenBG) !important;
+    }
+    /* wide cards: flat, without the blurred copy of the cover; the chosen filter in maize */
+    .VGzHGCF3I5o- .raYV6Y-MQ7I- {
+        display: none;
+    }
+    [style*='color: darkorange'] {
+        color: var(--Maize) !important;
+        border-left-color: var(--Maize) !important;
+    }
+    .SaleOuterContainer .SVGIcon_CutArrow polygon {
+        fill: var(--OffWhite) !important;
+    }
+
+    /* App page: the fade above "Read more", the achievements panel, and text that Steam colours inline */
+    .game_page_autocollapse_fade {
+        background: linear-gradient(transparent, var(--DarkGreenBG) 80%) !important;
+    }
+    .rightcol .uZGVdQKYKa0- {
+        background: var(--GreenBG) !important;
+        box-shadow: var(--BevelOut);
+    }
+    [style*='color:#67c1f5' i],
+    [style*='color: #67c1f5' i],
+    [style*='color: rgb(103, 193, 245)'] {
+        color: var(--Maize) !important;
+    }
+
+    /* Picture tiles of the store menu */
+    .V4SIMq1vkds- .a-U-GT11cxQ- {
+        background: var(--LightGreenBG) !important;
+        box-shadow: none !important;
+        outline: var(--Outset);
+        outline-offset: -1px;
+        border-radius: 0;
+    }
+
+    /* Upcoming releases: plain tags in the list, the price next to its label, a preview as tall as its pictures */
+    .tab_item_top_tags .top_tag {
+        background: none !important;
+        color: var(--Label) !important;
+    }
+    .tab_item .release_date {
+        color: var(--Label) !important;
+    }
+    .prepurchase_price_ctn .tab_item_discount {
+        position: static !important;
+    }
+    .comingsoon #tab_preview_container {
+        height: 960px;
+        border-radius: 0;
+    }
+    .comingsoon .comingsoon_headercap {
+        box-shadow: var(--BevelOut) !important;
+    }
+    .discovery_queue_ctn {
+        background: none !important;
+    }
+
+    /* About Steam Curators: the pictures take the palette, no black fades between the sections */
+    .page_content_container:is(.curator_home, .curator_detail, .background_img) {
+        position: relative;
+        isolation: isolate;
+        background-color: var(--DarkGreenBG) !important;
+        background-blend-mode: luminosity;
+    }
+    /* nothing darker than the page, so the pictures have no visible border */
+    .page_content_container:is(.curator_home, .curator_detail, .background_img)::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        background: var(--DarkGreenBG);
+        mix-blend-mode: lighten;
+        pointer-events: none;
+    }
+    .page_content_container img[src*='about_curators'] {
+        mix-blend-mode: luminosity;
+    }
+    .page_content_container:is(.background_grad, .curator_pick) {
+        background: none !important;
+    }
+
+    /* Group admin pages, and the action links of events pages (three pictures of one grey box) */
+    .groupadmin_announcement_controls {
+        background: var(--GreenBG) !important;
+        box-shadow: var(--BevelOut);
+    }
+    .forum_grabber {
+        background-color: var(--LightGreenBG) !important;
+        background-blend-mode: luminosity;
+    }
+    #rightActionBlockHeader,
+    #rightActionBlockFooter {
+        display: none;
+    }
+    #rightActionBlock {
+        padding: 7px 0;
+        margin-bottom: 14px;
+        background: var(--LightGreenBG) !important;
+        box-shadow: var(--BevelOut);
     }
 }

@@ -796,18 +796,12 @@ body:not(._1UJDmU3N-pkv7oTJ_Zf9nK) {
     background: none;
 }
 
-._9Ql-oVe_j8E-vsDdyVdWo,
-.DialogCheckbox {
+._9Ql-oVe_j8E-vsDdyVdWo {
     border: 1px solid var(--buttonface-master) !important;
     border-radius: 2px !important;
 }
 
-.DialogCheckbox {
-    background-color: transparent !important;
-}
-
-._9Ql-oVe_j8E-vsDdyVdWo.yLrDAetGoWx0GYqA6ShfS,
-.DialogCheckbox.Active {
+._9Ql-oVe_j8E-vsDdyVdWo.yLrDAetGoWx0GYqA6ShfS {
     background-image: url('../images/checkbox_active.png') !important;
 }
 
@@ -1107,17 +1101,16 @@ button._1iFnR7cGRa1kepep433pGx.h782PaUbu8xm3afLFh83E.Upr_VRmq8Pb8RWegwuVYb.Dialo
     border-color: var(--Text-master) !important;
 }
 
+/* Slider track: sunken, filled up to the value */
 ._2_vG6TwMW2XtyLlTEaODH9 {
-    background: var(--OffWhite);
+    --left-track-color: var(--Maize);
+    background: var(--DarkGreenBG);
+    outline: var(--Inset);
     border-radius: 0 !important;
 }
 
 ._2_vG6TwMW2XtyLlTEaODH9::before {
-    background-color: var(--label-master);
-}
-
-._2_vG6TwMW2XtyLlTEaODH9::after {
-    background-color: var(--label-master);
+    border-radius: 0 !important;
 }
 
 .fMMMDD_7bJ5hugXub44ER.Panel > button:nth-child(2),
@@ -1241,12 +1234,6 @@ button._1iFnR7cGRa1kepep433pGx.h782PaUbu8xm3afLFh83E.Upr_VRmq8Pb8RWegwuVYb.Dialo
 
 ._3VQUewWB8g6Z5qB4C7dGFr._2gSXCB6PbOlMxslr8hm6dm::before {
     background: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.2) 25%, rgba(0, 0, 0, 0.2) 50%, transparent);
-}
-
-.ReactVirtualized__Grid.ReactVirtualized__List.lnGVVQQ3rDYWIgO-hc12V {
-    background: var(--almostBlack-master) !important;
-    border-radius: 4px;
-    border: 1px solid var(--buttonborderdisabled-master);
 }
 
 ._2n6FNLKyb6al_YPk13xS7S .d9dlNsZ74TUTz3j0b1Syi ._g4ceYb5tVuSmXg0aNEdR ._1G9v2mshuM0YQNG51iX5fH,

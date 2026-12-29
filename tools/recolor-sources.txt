@@ -423,3 +423,17 @@ https://community.fastly.steamstatic.com/public/css/applications/community/chunk
 https://community.fastly.steamstatic.com/public/css/applications/community/chunk~a5ef2be4d8.css?contenthash=D0hLFUMP
 https://store.fastly.steamstatic.com/public/css/promo/winter2018_steamawards.css?v=PbsdG3mWJbFp&l=english&_cdn=fastly
 https://store.fastly.steamstatic.com/public/css/applications/store/chunk~68fae779af.css?contenthash=C5UMf2PL
+https://cdn.fastly.steamstatic.com/store/ssr/assets/BDg_TsPY.css
+https://cdn.fastly.steamstatic.com/store/ssr/assets/BIyUmgAR.css
+https://cdn.fastly.steamstatic.com/store/ssr/assets/BKHyQyH4.css
+https://cdn.fastly.steamstatic.com/store/ssr/assets/BRzDcXG3.css
+https://cdn.fastly.steamstatic.com/store/ssr/assets/CuXJBxmk.css
+https://cdn.fastly.steamstatic.com/store/ssr/assets/DOYnxAW5.css
+https://cdn.fastly.steamstatic.com/store/ssr/assets/XiEHBIQt.css
+https://cdn.fastly.steamstatic.com/store/ssr/assets/bzPYqNb9.css
+https://community.fastly.steamstatic.com/public/css/skin_1/profile_events.css?v=CPIJoBWnsuBg&l=english&_cdn=fastly
+https://community.fastly.steamstatic.com/public/shared/css/select2/4.0.6-rc.0/select2.min.css?v=StLhJyWc22pG&l=english&_cdn=fastly
+https://store.fastly.steamstatic.com/public/css/promo/curator_announce.css?v=vNIfZ_dFLzXO&l=english&_cdn=fastly
+https://store.fastly.steamstatic.com/public/css/promo/storev6.css?v=VYsTgDfsLAtq&l=english&_cdn=fastly
+https://store.fastly.steamstatic.com/public/css/v6/cart.css?v=6w6asgHDg8Sz&l=english&_cdn=fastly
+https://store.fastly.steamstatic.com/public/css/v6/comingsoon.css?v=1Guey605plbi&l=english&_cdn=fastly

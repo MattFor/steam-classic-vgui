@@ -5,6 +5,34 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+
+- The startup window and the sign-in window have the theme's look.
+
+### Changed
+
+- Sliders are sunken and filled up to their value.
+- Check boxes look the same in every window.
+- Dialogs on customised profiles, such as Report Player, have the theme's look.
+- The bar and legend of Settings > Storage use the palette's colours.
+
+### Fixed
+
+- Small Mode opens without an error. The layout and the cover sizes stay correct after each switch.
+- The Downloads button no longer covers SCROLL TO TOP.
+- The Game Servers window, the drive list in Settings > Storage and the volume of the soundtrack player match the theme.
+- The Browse Local Files button on soundtrack pages has its right edge.
+- The Recordings & Screenshots window has a border, and its unavailable icons are easier to see.
+- The review dialog, the chosen drive in the Install dialog, the System Report, the Steam Runtime System Information window and the loading icon are no longer blue.
+- Captions and the selected picture in a game's activity are no longer blue.
+- Hover cards in "More like this" stand next to their game, and their platform icons are no longer blue.
+- The tag dialog, like and dislike icons, report flags, achievements and the Steam Deck box on store pages match the theme.
+- Category pages, upcoming games, charts, curator pages and the store's Browse menu no longer mix old and new styles.
+- The "DLC For You" filters, the wallet page, news pages, group announcements, "Schedule an event" and group forum settings are no longer blue.
+- The dot of a selected radio button is centred.
+
 ## [1.3.1] - 18:15 CET 26-12-2026
 
 ### Fixed

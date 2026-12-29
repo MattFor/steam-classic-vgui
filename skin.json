@@ -221,6 +221,10 @@
     {
       "MatchRegexString": "^https://steamcommunity\\.com/(id|profiles)/[^/?#]+/?([?#].*)?$",
       "TargetCss": "webkit.css"
+    },
+    {
+      "MatchRegexString": "^(Aanmelden bij Steam|Accedi a Steam|Bei Steam anmelden|Bejelentkezés a Steambe|Conectează-te la Steam|Daftar masuk ke Steam|Iniciar a sessão no Steam|Iniciar sesión en Steam|Iniciar sessão no Steam|Kirjaudu Steamiin|Log på Steam|Logg inn på Steam|Logga in på Steam|Login ke Steam|Přihlášení do služby Steam|Se connecter à Steam|Sign in to Steam|Steam 로그인|Steam'e Giriş Yap|Steamにサインイン|Zaloguj się do Steam|Đăng nhập vào Steam|Σύνδεση στο Steam|Войти в Steam|Вписване в Steam|Вхід до Steam|تسجيل الدخول إلى Steam|เข้าสู่ระบบ Steam|登入 Steam|登录 Steam|登录蒸汽平台)$",
+      "TargetCss": "libraryroot.custom.css"
     }
   ],
   "UseDefaultPatches": true

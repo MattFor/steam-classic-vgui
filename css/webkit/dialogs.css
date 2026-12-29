@@ -1,0 +1,71 @@
+/* Dialogs, on customised profiles too: they belong to Steam, not to the profile. So no @scope here */
+:root .newmodal {
+    --BevelOut: inset 1px 1px 0 var(--BorderBright), inset -1px -1px 0 var(--BorderDark);
+    --BevelIn: inset 1px 1px 0 var(--BorderDark), inset -1px -1px 0 var(--BorderBright);
+    background: var(--GreenBG) !important;
+    color: var(--OffWhite);
+    outline: var(--Outset) !important;
+    outline-offset: -1px;
+}
+:root .newmodal .modal_top_bar {
+    display: none;
+}
+:root .newmodal :is(.newmodal_header, .title_text, .newmodal_content, .report_profile_ctn a) {
+    color: var(--OffWhite);
+}
+:root .newmodal .newmodal_close:not(.with_label) {
+    top: 6px;
+    inset-inline-end: 6px;
+    padding: 3px;
+    background-color: var(--LightGreenBG);
+    background-origin: content-box;
+    background-repeat: no-repeat;
+    box-shadow: var(--BevelOut);
+    opacity: 1;
+}
+:root .newmodal .newmodal_close:not(.with_label):hover {
+    background-color: var(--GreenBG);
+}
+
+/* Buttons and fields */
+:root .newmodal :is(.newmodal_buttons > [class*='btn_'], .action_btn_ctn) {
+    background: var(--LightGreenBG) !important;
+    border-radius: 0;
+    box-shadow: var(--BevelOut) !important;
+    color: var(--OffWhite) !important;
+}
+:root .newmodal .newmodal_buttons > [class*='btn_'][class*='green'] {
+    background: var(--FullGreen) !important;
+}
+:root .newmodal .newmodal_buttons > [class*='btn_'] > span {
+    background: none !important;
+    color: inherit !important;
+}
+:root .newmodal :is(.newmodal_buttons > [class*='btn_'], .action_btn_ctn):hover {
+    color: var(--Maize) !important;
+}
+:root .newmodal .action_btn_ctn:hover > div {
+    color: inherit;
+}
+:root .newmodal :is(.gray_bevel, textarea) {
+    background: var(--DarkGreenBG) !important;
+    border-color: transparent !important;
+    border-radius: 0;
+    box-shadow: var(--BevelIn) !important;
+    color: var(--OffWhite) !important;
+}
+:root .newmodal .gray_bevel :is(input, textarea) {
+    background: none !important;
+    border-color: transparent !important;
+    outline: none !important;
+    box-shadow: none !important;
+    color: var(--OffWhite) !important;
+}
+
+/* Report a player */
+:root .newmodal #step_header {
+    color: var(--Maize);
+}
+:root .newmodal :is(.report_profile_current_step, .report_profile_nav_ctn) {
+    border-top-color: var(--BorderBright);
+}

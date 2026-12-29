@@ -55,26 +55,33 @@ def raise_selector(selector):
 	>>> raise_selector('.a:after')
 	'.a:not(_):after'
 
-	Not on a rule for a bare tag, there it makes Chromium restyle everything below. TIED lists the tags that need it.
+	Not on a bare tag, there it makes Chromium restyle everything below: the nearest class or id before it carries the
+	weight. TIED lists the tags that can carry it.
 
-	>>> raise_selector('.a > img')
-	'.a > img'
+	>>> raise_selector('.a > .b svg path')
+	'.a > .b:not(_) svg path'
 	>>> raise_selector('.a > button')
 	'.a > button:not(_)'
+	>>> raise_selector('div > img')
+	'div > img'
 	"""
 	s = selector.replace(':scope', ':root').rstrip()
-	depth = last = 0
-	end = len(s)
+	depth = start = 0
+	parts = []  # start and end of each compound
 	for i, c in enumerate(s):
 		depth += (c in '([') - (c in ')]')
 		if depth:
 			continue
 		if c in ' \t\n>+~' and s[i - 1 : i] != '\\':
-			last = i + 1
+			parts.append((start, i))
+			start = i + 1
 		elif PSEUDO_ELEMENT.match(s, i):
-			end = i
+			parts.append((start, i))
 			break
-	return f'{s[:end]}:not(_){s[end:]}' if TIED.search(s[last:end]) else s
+	else:
+		parts.append((start, len(s)))
+	end = next((e for b, e in reversed(parts) if TIED.search(s[b:e])), None)
+	return s if end is None else f'{s[:end]}:not(_){s[end:]}'
 
 
 def unscope(css):

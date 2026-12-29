@@ -180,3 +180,17 @@
     position: relative;
     transform: translateY(1px);
 }
+
+/* A tab page with a raised header row and a sunken list */
+.UWswVkYOJ1w- ._1ndmiuwdvVs- {
+    background: var(--GreenBG) !important;
+}
+.UWswVkYOJ1w- .YNGT5LGjhuQ- {
+    background: var(--DarkGreenBG) !important;
+}
+.UWswVkYOJ1w- .c51dWmppZ-I- {
+    background: var(--LightGreenBG) !important;
+    box-shadow:
+        inset 1px 1px 0 var(--BorderBright),
+        inset -1px -1px 0 var(--BorderDark);
+}
