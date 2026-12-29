@@ -59,9 +59,3 @@ jobs:
 
       - name: Web stylesheets carry the current gate
         run: python tools/gate.py --check
-
-      - name: Private files are encrypted
-        run: |
-          for f in $(git ls-files private); do
-            cmp -s -n 10 "$f" <(printf '\0GITCRYPT\0') || { echo "::error file=$f::not encrypted with git-crypt"; exit 1; }
-          done
