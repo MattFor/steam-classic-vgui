@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.4.2] - 23:16 CET 29-12-2026
+
+### Fixed
+
+- Achievement set headers, ribbon icons and the friend comparison panel use the palette colours instead of blue. (Reported by mcone on Discord)
+- The hero image on the achievements page fades into the background above the filter bar instead of overlapping Show Global Stats and Pin Achievements.
+- Game stats and leaderboards pages use the theme's header, tabs and panels, with space below the title and no blue tab line. (Reported by mcone on Discord)
+
 ## [1.4.1] - 22:19 CET 29-12-2026
 
 ### Fixed
@@ -142,6 +150,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Profiles with their own background or theme keep their look.
 - Works with the current Steam client through Millennium 3.7.0 or later.
 
+[1.4.2]: https://github.com/MattFor/steam-classic-vgui/releases/tag/v1.4.2
 [1.4.1]: https://github.com/MattFor/steam-classic-vgui/releases/tag/v1.4.1
 [1.4.0]: https://github.com/MattFor/steam-classic-vgui/releases/tag/v1.4.0
 [1.3.1]: https://github.com/MattFor/steam-classic-vgui/releases/tag/v1.3.1
