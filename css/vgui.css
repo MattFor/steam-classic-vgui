@@ -418,7 +418,8 @@ svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu {
 :is(.Radius-sm, .Radius-md, .Radius-lg, .Radius-full) {
     border-radius: 0 !important;
 }
-.ProgressBar ._2YzOLNBx6TonKU0Zmp20l4.Box {
+/* Achievement progress bar fill only (leave the unfilled grid cell clear) */
+.tfw018uk03s-:not(.i15sc-RqjpY-, .hXL2ZHBC9Qs-, .DnJgqLVhD34-) {
     background: var(--Maize) !important;
 }
 .NavTimer .Message {

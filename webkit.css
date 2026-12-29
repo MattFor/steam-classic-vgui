@@ -13173,11 +13173,20 @@ input[type='radio']:focus {
     .group_content,
     .detailBox,
     .review_box,
-    .blotter_block,
     .badge_row_inner,
     .friend_block_v2,
     .profile_customization {
         box-shadow: var(--BevelOut) !important;
+    }
+
+    /* Community cards: Steam sizes rows to 958 px with content-box and a 1 px border,
+       so fractional scaling snaps the border above 1 px and wraps the last card in each row. */
+    .apphub_Card {
+        border: 0 !important;
+    }
+    .apphub_Card.interactable:hover {
+        outline: 1px solid var(--Maize) !important;
+        outline-offset: -1px !important;
     }
 
     /* More panels with no edge. An outline, so a header image or child fill cannot cover it */
@@ -13628,7 +13637,6 @@ input[type='radio']:focus {
     .profile_link_block,
     .profile_group_block,
     .blotter_eventsblock,
-    .blotter_block,
     .group_paging,
     .workshopBrowsePaging,
     .view_inventory_page.inventory_msg_ctn,
@@ -13643,12 +13651,29 @@ input[type='radio']:focus {
         outline: var(--Outset);
         outline-offset: -1px;
     }
+    /* Activity cards: author headers are positioned, so an outline or inset shadow on the card
+       paints behind them and vanishes at 1x scale. Paint the bevel on an overlay instead. */
+    .blotter_block {
+        position: relative;
+        background: var(--GreenBG) !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+    }
+    .blotter_block::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        box-shadow: var(--BevelOut);
+    }
     .blotter_daily_rollup {
         background: none !important;
     }
     /* Strips inside a panel */
     .announcement_control_container,
     .blotter_author_block,
+    .blotter_group_announcement_header,
+    .blotter_group_announcement_header_ogg,
     .blotter_comment_thread,
     .vote_header,
     .discussions_game_footer,
@@ -13874,6 +13899,9 @@ input[type='radio']:focus {
     [stop-color='#1A9FFF' i],
     [stop-color='#8FD3FF' i] {
         stop-color: var(--Maize);
+    }
+    [stop-color='#1465CF' i] {
+        stop-color: var(--MaizeBG);
     }
 
     /* Reviews: the vote icons match their text; the red thumb stands on the panel's colour */

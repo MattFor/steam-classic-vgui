@@ -20,6 +20,24 @@
 .SnoozeZ {
     color: var(--DimListText) !important;
 }
+.online .SVGIcon_SteamDeck path,
+.online .SVGIcon_VRIcon path,
+.online .SVGIcon_MobilePhone path,
+.online .SVGIcon_BigPicture path {
+    fill: var(--Label) !important;
+}
+.awayOrSnooze .SVGIcon_SteamDeck path,
+.awayOrSnooze .SVGIcon_VRIcon path,
+.awayOrSnooze .SVGIcon_MobilePhone path,
+.awayOrSnooze .SVGIcon_BigPicture path {
+    fill: var(--DimListText) !important;
+}
+.ingame .SVGIcon_SteamDeck path,
+.ingame .SVGIcon_VRIcon path,
+.ingame .SVGIcon_MobilePhone path,
+.ingame .SVGIcon_BigPicture path {
+    fill: var(--FullGreen) !important;
+}
 
 /* Group chat avatars */
 .ChatRoomGroupAvatar {
@@ -352,6 +370,9 @@ html .contextMenu.contextMenu {
 [stop-color='#4897D2' i],
 [stop-color='#97AFDD' i] {
     stop-color: var(--Maize);
+}
+[stop-color='#1465CF' i] {
+    stop-color: var(--MaizeBG);
 }
 [fill='#3D4450' i] {
     fill: var(--DarkGreenBG);

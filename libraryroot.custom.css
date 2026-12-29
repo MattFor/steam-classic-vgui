@@ -5250,6 +5250,24 @@ input[type='radio']:focus {
 .SnoozeZ {
     color: var(--DimListText) !important;
 }
+.online .SVGIcon_SteamDeck path,
+.online .SVGIcon_VRIcon path,
+.online .SVGIcon_MobilePhone path,
+.online .SVGIcon_BigPicture path {
+    fill: var(--Label) !important;
+}
+.awayOrSnooze .SVGIcon_SteamDeck path,
+.awayOrSnooze .SVGIcon_VRIcon path,
+.awayOrSnooze .SVGIcon_MobilePhone path,
+.awayOrSnooze .SVGIcon_BigPicture path {
+    fill: var(--DimListText) !important;
+}
+:is(.ingame, .\000069ngame) .SVGIcon_SteamDeck path,
+:is(.ingame, .\000069ngame) .SVGIcon_VRIcon path,
+:is(.ingame, .\000069ngame) .SVGIcon_MobilePhone path,
+:is(.ingame, .\000069ngame) .SVGIcon_BigPicture path {
+    fill: var(--FullGreen) !important;
+}
 
 /* Group chat avatars */
 .ChatRoomGroupAvatar {
@@ -5582,6 +5600,9 @@ html :is(.contextMenu, .\000063ontextMenu):is(.contextMenu, .\000063ontextMenu) 
 [stop-color='#4897D2' i],
 [stop-color='#97AFDD' i] {
     stop-color: var(--Maize);
+}
+[stop-color='#1465CF' i] {
+    stop-color: var(--MaizeBG);
 }
 [fill='#3D4450' i] {
     fill: var(--DarkGreenBG);
@@ -6046,7 +6067,8 @@ svg:is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_DownArrowContextMenu {
 :is(:is(.Radius-sm, .\000052adius-sm), :is(.Radius-md, .\000052adius-md), :is(.Radius-lg, .\000052adius-lg), :is(.Radius-full, .\000052adius-full)) {
     border-radius: 0 !important;
 }
-.ProgressBar ._2YzOLNBx6TonKU0Zmp20l4:is(.Box, .\000042ox) {
+/* Achievement progress bar fill only (leave the unfilled grid cell clear) */
+.tfw018uk03s-:not(.i15sc-RqjpY-, .hXL2ZHBC9Qs-, .DnJgqLVhD34-) {
     background: var(--Maize) !important;
 }
 :is(.NavTimer, .\00004eavTimer) :is(.Message, .\00004dessage) {

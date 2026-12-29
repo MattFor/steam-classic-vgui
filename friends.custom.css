@@ -1331,6 +1331,24 @@ a.oNRva9jZn5I-:hover{color:var(--OffWhite);background-color:var(--LightGreenBG)}
 .SnoozeZ {
     color: var(--DimListText) !important;
 }
+.online .SVGIcon_SteamDeck path,
+.online .SVGIcon_VRIcon path,
+.online .SVGIcon_MobilePhone path,
+.online .SVGIcon_BigPicture path {
+    fill: var(--Label) !important;
+}
+.awayOrSnooze .SVGIcon_SteamDeck path,
+.awayOrSnooze .SVGIcon_VRIcon path,
+.awayOrSnooze .SVGIcon_MobilePhone path,
+.awayOrSnooze .SVGIcon_BigPicture path {
+    fill: var(--DimListText) !important;
+}
+:is(.ingame, .\000069ngame) .SVGIcon_SteamDeck path,
+:is(.ingame, .\000069ngame) .SVGIcon_VRIcon path,
+:is(.ingame, .\000069ngame) .SVGIcon_MobilePhone path,
+:is(.ingame, .\000069ngame) .SVGIcon_BigPicture path {
+    fill: var(--FullGreen) !important;
+}
 
 /* Group chat avatars */
 .ChatRoomGroupAvatar {
@@ -1663,6 +1681,9 @@ html :is(.contextMenu, .\000063ontextMenu):is(.contextMenu, .\000063ontextMenu) 
 [stop-color='#4897D2' i],
 [stop-color='#97AFDD' i] {
     stop-color: var(--Maize);
+}
+[stop-color='#1465CF' i] {
+    stop-color: var(--MaizeBG);
 }
 [fill='#3D4450' i] {
     fill: var(--DarkGreenBG);

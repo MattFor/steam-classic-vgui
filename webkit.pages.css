@@ -13173,11 +13173,20 @@ input[type='radio']:focus {
     .group_content:not(_),
     .detailBox:not(_),
     .review_box:not(_),
-    .blotter_block:not(_),
     .badge_row_inner:not(_),
     .friend_block_v2:not(_),
     .profile_customization:not(_) {
         box-shadow: var(--BevelOut) !important;
+    }
+
+    /* Community cards: Steam sizes rows to 958 px with content-box and a 1 px border,
+       so fractional scaling snaps the border above 1 px and wraps the last card in each row. */
+    .apphub_Card:not(_) {
+        border: 0 !important;
+    }
+    .apphub_Card.interactable:hover:not(_) {
+        outline: 1px solid var(--Maize) !important;
+        outline-offset: -1px !important;
     }
 
     /* More panels with no edge. An outline, so a header image or child fill cannot cover it */
@@ -13628,7 +13637,6 @@ input[type='radio']:focus {
     .profile_link_block:not(_),
     .profile_group_block:not(_),
     .blotter_eventsblock:not(_),
-    .blotter_block:not(_),
     .group_paging:not(_),
     .workshopBrowsePaging:not(_),
     .view_inventory_page.inventory_msg_ctn:not(_),
@@ -13643,12 +13651,29 @@ input[type='radio']:focus {
         outline: var(--Outset);
         outline-offset: -1px;
     }
+    /* Activity cards: author headers are positioned, so an outline or inset shadow on the card
+       paints behind them and vanishes at 1x scale. Paint the bevel on an overlay instead. */
+    .blotter_block:not(_) {
+        position: relative;
+        background: var(--GreenBG) !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+    }
+    .blotter_block:not(_)::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        box-shadow: var(--BevelOut);
+    }
     .blotter_daily_rollup:not(_) {
         background: none !important;
     }
     /* Strips inside a panel */
     .announcement_control_container:not(_),
     .blotter_author_block:not(_),
+    .blotter_group_announcement_header:not(_),
+    .blotter_group_announcement_header_ogg:not(_),
     .blotter_comment_thread:not(_),
     .vote_header:not(_),
     .discussions_game_footer:not(_),
@@ -13874,6 +13899,9 @@ input[type='radio']:focus {
     [stop-color='#1A9FFF' i]:not(_),
     [stop-color='#8FD3FF' i]:not(_) {
         stop-color: var(--Maize);
+    }
+    [stop-color='#1465CF' i]:not(_) {
+        stop-color: var(--MaizeBG);
     }
 
     /* Reviews: the vote icons match their text; the red thumb stands on the panel's colour */
