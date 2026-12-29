@@ -2640,11 +2640,6 @@ a.oNRva9jZn5I-:hover{color:var(--OffWhite);background-color:var(--LightGreenBG)}
     box-shadow: none;
 }
 
-.ODpLjkbgMnhnQTcm8ZCMO .Blur {
-    backdrop-filter: brightness(100%) blur(0);
-    background: transparent;
-}
-
 ._3FQHgRosfNJYE44Fsd_U6z,
 ._2Kmn7fJOkLT4KyWl467a9M {
     background: var(--GreenBG);
@@ -6455,11 +6450,120 @@ svg:is(.SVGIcon_Button, .\000053VGIcon_Button).SVGIcon_DownArrowContextMenu {
 
 /* Achievements page, in the library and in the overlay */
 .AchievementsPage .SummaryHeading,
-.AchievementsPage .FriendCompareBox {
+.AchievementsPage .FriendCompareBox,
+.F0eRwJLT4Nw-,
+.q4Z2slQyh-4-,
+.K09F10Jw1wQ-,
+.XvHzuKj2nq8- {
     background: var(--DarkGreenBG) !important;
     box-shadow:
         inset 1px 1px 0 var(--BorderDark),
         inset -1px -1px 0 var(--BorderBright) !important;
+}
+.q4Z2slQyh-4- .F0eRwJLT4Nw- {
+    background: none !important;
+    box-shadow: none !important;
+}
+/* Hero backdrop: fade cleanly into the modal surface before the filter toolbar */
+.LGdQvqwvKH0- .tzL1DKRs41s- {
+    max-height: 280px;
+    width: 100%;
+    object-fit: cover;
+    object-position: center top;
+    mask-image: linear-gradient(to bottom, rgb(0 0 0 / 0.85) 0%, rgb(0 0 0 / 0.45) 55%, transparent 100%);
+}
+.LGdQvqwvKH0- .NYhhgdwnhZQ- {
+    backdrop-filter: brightness(60%) blur(6px) !important;
+    background: linear-gradient(
+        to bottom,
+        rgb(from var(--GreenBG) r g b / 0.25) 0%,
+        rgb(from var(--GreenBG) r g b / 0.72) 200px,
+        var(--color-greyneutral-4) 280px
+    ) !important;
+}
+:is(.zkgtVT8rcpY-, .UjloWcTKWAs-) > .zsS0-7p1d5M- + :not(.zsS0-7p1d5M-) {
+    padding-top: 8px;
+}
+/* Achievement set headers, ribbons, and set progress bars */
+._7ohU-JDDS-M-:not(.hB1Aq6cajIA-),
+._72o-ieJMges-:not(.hB1Aq6cajIA-) {
+    --background: var(--GreenBG);
+    --background-dark: var(--DarkGreenBG);
+    --edge-glow: transparent;
+    background: var(--GreenBG) !important;
+    box-shadow:
+        inset 1px 1px 0 var(--BorderBright),
+        inset -1px -1px 0 var(--BorderDark) !important;
+}
+._7ohU-JDDS-M-:not(.hB1Aq6cajIA-):hover,
+._7ohU-JDDS-M-:not(.hB1Aq6cajIA-):has(._0UDDu7vVSNw-:focus) {
+    background: var(--LightGreenBG) !important;
+    filter: none !important;
+    box-shadow:
+        inset 1px 1px 0 var(--BorderBright),
+        inset -1px -1px 0 var(--BorderDark) !important;
+}
+._7ohU-JDDS-M-.hzuF9M5ShnE-:not(.hB1Aq6cajIA-) {
+    background: color-mix(in srgb, var(--MaizeBG) 35%, var(--GreenBG)) !important;
+}
+._7ohU-JDDS-M-.hzuF9M5ShnE-:not(.hB1Aq6cajIA-):hover,
+._7ohU-JDDS-M-.hzuF9M5ShnE-:not(.hB1Aq6cajIA-):has(._0UDDu7vVSNw-:focus) {
+    background: color-mix(in srgb, var(--MaizeBG) 48%, var(--LightGreenBG)) !important;
+}
+._7ohU-JDDS-M-.F-bIq6mx8Ho- {
+    background: var(--DarkGreenBG) !important;
+}
+._7ohU-JDDS-M-.hB1Aq6cajIA- {
+    box-shadow:
+        inset 1px 1px 0 var(--BorderBright),
+        inset -1px -1px 0 var(--BorderDark) !important;
+}
+.hzuF9M5ShnE- .QJZOf4RurCM-,
+.hzuF9M5ShnE- svg {
+    box-shadow: none !important;
+}
+.K-1YaLoAAGQ- {
+    background: var(--color-greyneutral-4) !important;
+}
+.ogwnbVkVNpc- {
+    --ribbon-color: var(--DimListText) !important;
+    --gradient-from: var(--Label) !important;
+    --gradient-to: var(--DimListText) !important;
+}
+.ogwnbVkVNpc-.weYnIj8KvKQ-:not(.TXcYUD1Db2M-) {
+    --ribbon-color: var(--Maize) !important;
+    --gradient-from: var(--Maize) !important;
+    --gradient-to: var(--MaizeBG) !important;
+}
+.HIX9b7ATPfU-,
+.HIX9b7ATPfU-::after {
+    border-radius: 0 !important;
+}
+.J8cB4nRy0ZI-:not(.PBxbXDJoV-o-) {
+    --achievement-progress-bar-background: var(--DarkGreenBG) !important;
+    --achievement-progress-bar-foreground: var(--Maize) !important;
+}
+/* Friend comparison rows and persona names */
+.crPiIxeOTUA- {
+    background: var(--DarkGreenBG) !important;
+    box-shadow:
+        inset 1px 1px 0 var(--BorderDark),
+        inset -1px -1px 0 var(--BorderBright) !important;
+}
+.nuOFpx43hCU-:not(.vBtCV9MCRxs-) {
+    border-color: var(--Maize) !important;
+}
+.ymda4o1awbk-.Zdyq8CdS-q4- {
+    --text-color: var(--OffWhite) !important;
+}
+.ymda4o1awbk-.Zdyq8CdS-q4- .EnYmEiqVfgc- {
+    --text-color: var(--Label) !important;
+}
+.ymda4o1awbk-.irzhYHVrzEg- {
+    --text-color: var(--DimListText) !important;
+}
+.ymda4o1awbk-.tqHiIPSTqK8- {
+    --text-color: var(--FullGreen) !important;
 }
 :is(.RecommendGame, .\000052ecommendGame) {
     color: var(--OffWhite) !important;

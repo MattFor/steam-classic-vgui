@@ -1473,4 +1473,206 @@
         background: var(--LightGreenBG) !important;
         box-shadow: var(--BevelOut);
     }
+
+    /* Legacy game stats and leaderboards pages (TF2, L4D2 and similar) */
+    #BG_top {
+        background: var(--DarkGreenBG) !important;
+        background-image: none !important;
+        box-shadow: var(--BevelOut) !important;
+        height: auto !important;
+        min-height: 98px !important;
+        box-sizing: border-box !important;
+        padding-bottom: 14px !important;
+    }
+    #BG_top h2 {
+        padding-top: 14px !important;
+        line-height: 1.2 !important;
+        color: var(--Label) !important;
+    }
+    #BG_top h1 {
+        padding-top: 2px !important;
+        padding-bottom: 0 !important;
+        line-height: 1.2 !important;
+        color: var(--OffWhite) !important;
+    }
+    #BG_top #logo {
+        top: 12px !important;
+    }
+    #playtimeHeader,
+    #playtimeFooter {
+        display: none !important;
+    }
+    #playtimeBody {
+        width: auto !important;
+        padding: 8px 12px !important;
+        background: var(--DarkGreenBG) !important;
+        color: var(--OffWhite) !important;
+        box-shadow: var(--BevelIn) !important;
+    }
+    .tabOnL,
+    .tabOnR,
+    .tabOffL,
+    .tabOffR,
+    .subtabOnL,
+    .subtabOnR,
+    .subtabOffL,
+    .subtabOffR {
+        display: none !important;
+    }
+    #tabs .tab,
+    #subtabs .subtab {
+        margin-inline-end: 4px !important;
+    }
+    #tabs .tabOn {
+        background: var(--LightGreenBG) !important;
+        color: var(--Maize) !important;
+        box-shadow: var(--BevelOut) !important;
+    }
+    #tabs .tabOff {
+        background: var(--DarkGreenBG) !important;
+        color: var(--Label) !important;
+        box-shadow: var(--BevelOut) !important;
+    }
+    #tabs .tabOff a {
+        color: var(--Label) !important;
+    }
+    #tabs .tabOff a:hover {
+        color: var(--Maize) !important;
+    }
+    #subtabs {
+        background: none !important;
+        border-top: 2px solid var(--MaizeBG) !important;
+        height: auto !important;
+        min-height: 22px !important;
+        padding-top: 4px !important;
+    }
+    .subtabOnC,
+    .subtabOffC {
+        background-image: none !important;
+        background-color: var(--DarkGreenBG) !important;
+        box-shadow: var(--BevelOut) !important;
+    }
+    .subtabOnC {
+        background-color: var(--LightGreenBG) !important;
+        color: var(--Maize) !important;
+    }
+    .blueBoxThird,
+    .blueBoxThree,
+    .blueBoxFour,
+    .blueBoxDbl,
+    .CblueBoxDbl {
+        background-color: var(--DarkGreenBG) !important;
+        color: var(--Maize) !important;
+        box-shadow: var(--BevelIn) !important;
+    }
+    .blueBoxThird h1,
+    .blueBoxThree h1,
+    .blueBoxFour h1,
+    .blueBoxDbl h1,
+    .CblueBoxDbl h1 {
+        color: var(--Label) !important;
+    }
+    .darkBoxThree,
+    .bt {
+        color: var(--Maize) !important;
+    }
+    .statsRightWeaponBox2 {
+        border-color: var(--Maize) !important;
+    }
+    #topSummaryBoxContent,
+    .greyBox {
+        background-color: var(--DarkGreenBG) !important;
+        color: var(--Label) !important;
+        box-shadow: var(--BevelIn) !important;
+    }
+    .statsRightBox,
+    .statsRightWeaponBox,
+    .darkBoxThree {
+        border-color: var(--BorderDark) !important;
+    }
+    .summaryStatRow,
+    .summaryStatRowCompare,
+    .personalRecordStat,
+    .personalRecordStatCompare,
+    .achievementStatusText,
+    #statHeaderRow,
+    .classRow,
+    .className,
+    #friendBoardLink,
+    .pageLinks,
+    .infoBar p {
+        color: var(--Label) !important;
+    }
+    .whiteText,
+    #mainContents .mainSectionHeader,
+    #mainContents .mainSectionHeader2,
+    .achieveHeader,
+    .glanceTitle,
+    .achieveTxt h3,
+    .playerName {
+        color: var(--OffWhite) !important;
+    }
+    .underscoreColor {
+        color: var(--Maize) !important;
+    }
+    #statHeaderRow,
+    #headerMaxPoints,
+    #headerMaxKills,
+    #headerMaxDamage,
+    #headerLongestLife,
+    .longestLife,
+    .maxDamage,
+    .maxKills,
+    .maxPoints,
+    .classExtended {
+        border-color: var(--BorderDark) !important;
+    }
+    .classIconHolder > img {
+        display: none !important;
+    }
+    .classIconHolder {
+        background: var(--DarkGreenBG) !important;
+        box-shadow: var(--BevelIn) !important;
+    }
+    .achievementProgressBar {
+        background-color: var(--DarkGreenBG) !important;
+        box-shadow: var(--BevelIn) !important;
+    }
+    #leaderHeader select {
+        background: var(--DarkGreenBG) !important;
+        color: var(--OffWhite) !important;
+        border: var(--Inset) !important;
+        padding: 2px 4px !important;
+    }
+    #showButton {
+        background: var(--LightGreenBG) !important;
+        border: var(--Outset) !important;
+        color: var(--OffWhite) !important;
+        padding: 2px 8px !important;
+        cursor: pointer;
+    }
+    #showButton:hover {
+        color: var(--Maize) !important;
+    }
+    .globalRank,
+    .score,
+    .player,
+    .rR {
+        background-color: var(--DarkGreenBG) !important;
+        background-image: none !important;
+        color: var(--OffWhite) !important;
+    }
+    .globalRankh,
+    .scoreh,
+    .playerh,
+    .rRh {
+        background-color: var(--LightGreenBG) !important;
+        background-image: none !important;
+        color: var(--OffWhite) !important;
+    }
+    .infoBar {
+        background-color: var(--DarkGreenBG) !important;
+        border: 0 !important;
+        box-shadow: var(--BevelIn) !important;
+    }
 }

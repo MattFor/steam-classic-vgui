@@ -14102,3 +14102,205 @@ input[type='radio']:focus {
         box-shadow: var(--BevelOut);
     }
 
+    /* Legacy game stats and leaderboards pages (TF2, L4D2 and similar) */
+    #BG_top:not(_) {
+        background: var(--DarkGreenBG) !important;
+        background-image: none !important;
+        box-shadow: var(--BevelOut) !important;
+        height: auto !important;
+        min-height: 98px !important;
+        box-sizing: border-box !important;
+        padding-bottom: 14px !important;
+    }
+    #BG_top h2:not(_) {
+        padding-top: 14px !important;
+        line-height: 1.2 !important;
+        color: var(--Label) !important;
+    }
+    #BG_top h1:not(_) {
+        padding-top: 2px !important;
+        padding-bottom: 0 !important;
+        line-height: 1.2 !important;
+        color: var(--OffWhite) !important;
+    }
+    #BG_top #logo:not(_) {
+        top: 12px !important;
+    }
+    #playtimeHeader:not(_),
+    #playtimeFooter:not(_) {
+        display: none !important;
+    }
+    #playtimeBody:not(_) {
+        width: auto !important;
+        padding: 8px 12px !important;
+        background: var(--DarkGreenBG) !important;
+        color: var(--OffWhite) !important;
+        box-shadow: var(--BevelIn) !important;
+    }
+    .tabOnL:not(_),
+    .tabOnR:not(_),
+    .tabOffL:not(_),
+    .tabOffR:not(_),
+    .subtabOnL:not(_),
+    .subtabOnR:not(_),
+    .subtabOffL:not(_),
+    .subtabOffR:not(_) {
+        display: none !important;
+    }
+    #tabs .tab:not(_),
+    #subtabs .subtab:not(_) {
+        margin-inline-end: 4px !important;
+    }
+    #tabs .tabOn:not(_) {
+        background: var(--LightGreenBG) !important;
+        color: var(--Maize) !important;
+        box-shadow: var(--BevelOut) !important;
+    }
+    #tabs .tabOff:not(_) {
+        background: var(--DarkGreenBG) !important;
+        color: var(--Label) !important;
+        box-shadow: var(--BevelOut) !important;
+    }
+    #tabs .tabOff:not(_) a {
+        color: var(--Label) !important;
+    }
+    #tabs .tabOff:not(_) a:hover {
+        color: var(--Maize) !important;
+    }
+    #subtabs:not(_) {
+        background: none !important;
+        border-top: 2px solid var(--MaizeBG) !important;
+        height: auto !important;
+        min-height: 22px !important;
+        padding-top: 4px !important;
+    }
+    .subtabOnC:not(_),
+    .subtabOffC:not(_) {
+        background-image: none !important;
+        background-color: var(--DarkGreenBG) !important;
+        box-shadow: var(--BevelOut) !important;
+    }
+    .subtabOnC:not(_) {
+        background-color: var(--LightGreenBG) !important;
+        color: var(--Maize) !important;
+    }
+    .blueBoxThird:not(_),
+    .blueBoxThree:not(_),
+    .blueBoxFour:not(_),
+    .blueBoxDbl:not(_),
+    .CblueBoxDbl:not(_) {
+        background-color: var(--DarkGreenBG) !important;
+        color: var(--Maize) !important;
+        box-shadow: var(--BevelIn) !important;
+    }
+    .blueBoxThird h1:not(_),
+    .blueBoxThree h1:not(_),
+    .blueBoxFour h1:not(_),
+    .blueBoxDbl h1:not(_),
+    .CblueBoxDbl h1:not(_) {
+        color: var(--Label) !important;
+    }
+    .darkBoxThree:not(_),
+    .bt:not(_) {
+        color: var(--Maize) !important;
+    }
+    .statsRightWeaponBox2:not(_) {
+        border-color: var(--Maize) !important;
+    }
+    #topSummaryBoxContent:not(_),
+    .greyBox:not(_) {
+        background-color: var(--DarkGreenBG) !important;
+        color: var(--Label) !important;
+        box-shadow: var(--BevelIn) !important;
+    }
+    .statsRightBox:not(_),
+    .statsRightWeaponBox:not(_),
+    .darkBoxThree:not(_) {
+        border-color: var(--BorderDark) !important;
+    }
+    .summaryStatRow:not(_),
+    .summaryStatRowCompare:not(_),
+    .personalRecordStat:not(_),
+    .personalRecordStatCompare:not(_),
+    .achievementStatusText:not(_),
+    #statHeaderRow:not(_),
+    .classRow:not(_),
+    .className:not(_),
+    #friendBoardLink:not(_),
+    .pageLinks:not(_),
+    .infoBar:not(_) p {
+        color: var(--Label) !important;
+    }
+    .whiteText:not(_),
+    #mainContents .mainSectionHeader:not(_),
+    #mainContents .mainSectionHeader2:not(_),
+    .achieveHeader:not(_),
+    .glanceTitle:not(_),
+    .achieveTxt h3:not(_),
+    .playerName:not(_) {
+        color: var(--OffWhite) !important;
+    }
+    .underscoreColor:not(_) {
+        color: var(--Maize) !important;
+    }
+    #statHeaderRow:not(_),
+    #headerMaxPoints:not(_),
+    #headerMaxKills:not(_),
+    #headerMaxDamage:not(_),
+    #headerLongestLife:not(_),
+    .longestLife:not(_),
+    .maxDamage:not(_),
+    .maxKills:not(_),
+    .maxPoints:not(_),
+    .classExtended:not(_) {
+        border-color: var(--BorderDark) !important;
+    }
+    .classIconHolder:not(_) > img {
+        display: none !important;
+    }
+    .classIconHolder:not(_) {
+        background: var(--DarkGreenBG) !important;
+        box-shadow: var(--BevelIn) !important;
+    }
+    .achievementProgressBar:not(_) {
+        background-color: var(--DarkGreenBG) !important;
+        box-shadow: var(--BevelIn) !important;
+    }
+    #leaderHeader select:not(_) {
+        background: var(--DarkGreenBG) !important;
+        color: var(--OffWhite) !important;
+        border: var(--Inset) !important;
+        padding: 2px 4px !important;
+    }
+    #showButton:not(_) {
+        background: var(--LightGreenBG) !important;
+        border: var(--Outset) !important;
+        color: var(--OffWhite) !important;
+        padding: 2px 8px !important;
+        cursor: pointer;
+    }
+    #showButton:hover:not(_) {
+        color: var(--Maize) !important;
+    }
+    .globalRank:not(_),
+    .score:not(_),
+    .player:not(_),
+    .rR:not(_) {
+        background-color: var(--DarkGreenBG) !important;
+        background-image: none !important;
+        color: var(--OffWhite) !important;
+    }
+    .globalRankh:not(_),
+    .scoreh:not(_),
+    .playerh:not(_),
+    .rRh:not(_) {
+        background-color: var(--LightGreenBG) !important;
+        background-image: none !important;
+        color: var(--OffWhite) !important;
+    }
+    .infoBar:not(_) {
+        background-color: var(--DarkGreenBG) !important;
+        border: 0 !important;
+        box-shadow: var(--BevelIn) !important;
+    }
+
