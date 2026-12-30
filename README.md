@@ -4,7 +4,7 @@
 [![Release](https://img.shields.io/github/v/release/MattFor/steam-classic-vgui)](https://github.com/MattFor/steam-classic-vgui/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-The green look of old Steam on today's Steam client, as a Millennium theme.
+The maintained successor of OldSteam: the olive look of old Steam on today's Steam client, as a Millennium theme.
 
 ![Classic VGUI on four Steam views: the library home, a game page, a store page and the Settings window.](docs/images/showcase.png)
 
