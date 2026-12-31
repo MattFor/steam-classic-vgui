@@ -13129,6 +13129,53 @@ input[type='radio']:focus {
     ._3GiOMfMgSIk-._78CF9aUvUeY- * {
         color: var(--OffWhite) !important;
     }
+    /* Trade offers: the selection fills the panel, whatever the number of text lines */
+    .right_controls_large_block_active_bg,
+    .right_controls_secondary_active_bg {
+        inset: -5px -14px !important;
+        width: auto !important;
+        height: auto !important;
+        max-width: none !important;
+    }
+    /* Trade Offers and More stand in the row of the name. The fixed height keeps the games in place without them */
+    @media (min-width: 911px) {
+        .inventory_links {
+            position: relative;
+            z-index: 1;
+            height: 32px;
+            margin: -91px 0 34px !important;
+        }
+        .profile_small_header_texture:has(~ .maincontent .inventory_rightnav) .profile_small_header_text {
+            box-sizing: border-box;
+            padding-inline-end: 310px;
+        }
+    }
+    /* The browser gives a popover a 3px border */
+    .dropcontainer[popover] {
+        border: 0;
+    }
+    /* The SteamDB extension puts the games in a narrow column that hangs out of the page. The page then gets a side
+       panel behind them; the wide list of Steam itself never matches */
+    .tabitems_ctn {
+        container-type: inline-size;
+        isolation: isolate;
+    }
+    @container (max-width: 300px) {
+        .games_list_tabs_ctn {
+            position: relative;
+            border-color: var(--BorderDark) !important;
+        }
+        .games_list_tabs_ctn::before {
+            content: '';
+            position: absolute;
+            z-index: -1;
+            inset: -17px 24px -17px -17px;
+            background: var(--GreenBG);
+            box-shadow:
+                inset 1px 1px 0 var(--BorderBright),
+                inset 0 -1px 0 var(--BorderDark);
+        }
+    }
     #inventory_more_trigger {
         background: var(--LightGreenBG) !important;
         box-shadow: var(--BevelOut);
@@ -13184,9 +13231,19 @@ input[type='radio']:focus {
     .apphub_Card {
         border: 0 !important;
     }
+    /* The author row is positioned and covers an edge of the card itself, so the edge is drawn on top */
+    .apphub_Card::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        box-shadow: var(--BevelOut);
+    }
     .apphub_Card.interactable:hover {
-        outline: 1px solid var(--Maize) !important;
-        outline-offset: -1px !important;
+        outline: none !important;
+    }
+    .apphub_Card.interactable:hover::after {
+        box-shadow: inset 0 0 0 1px var(--Maize);
     }
 
     /* More panels with no edge. An outline, so a header image or child fill cannot cover it */
@@ -13768,6 +13825,12 @@ input[type='radio']:focus {
         width: auto !important;
         margin: 0 1px;
     }
+    /* Friend and group invites, own groups: a sunken box for each row */
+    .invite_row {
+        background: rgb(from var(--BorderDark) r g b / 0.5);
+        outline: var(--Inset);
+        outline-offset: -1px;
+    }
     .imgWallItem,
     .imgWallHoverDescription {
         background-color: var(--BorderDark) !important;
@@ -13808,11 +13871,37 @@ input[type='radio']:focus {
     #ScreenshotManagementToggle,
     #ScreenshotUploadLink {
         border-radius: 0 !important;
+        color: var(--OffWhite) !important;
         outline: var(--Outset);
         outline-offset: -1px;
     }
     #ScreenshotManagementToggle {
         background-blend-mode: luminosity;
+    }
+    #ScreenshotManagementControls {
+        background: var(--GreenBG) !important;
+        outline: var(--Outset);
+        outline-offset: -1px;
+    }
+    #ScreenshotManagementInstructions {
+        color: var(--OffWhite) !important;
+    }
+    .ScreenshotManagementButton {
+        background: var(--LightGreenBG) !important;
+        border-radius: 0 !important;
+        box-shadow: var(--BevelOut);
+        color: var(--OffWhite) !important;
+    }
+    .ScreenshotManagementButton:hover {
+        color: var(--Maize) !important;
+    }
+    .ScreenshotManagementButton:active {
+        background: var(--DarkGreenBG) !important;
+        box-shadow: var(--BevelIn);
+    }
+    .ScreenshotManagementButtonInactive.ScreenshotManagementButtonInactive {
+        background: var(--GreenBG) !important;
+        color: var(--DisabledText1) !important;
     }
     img[src*='/skin_1/month'] {
         filter: grayscale(1) brightness(1.15);
@@ -14302,5 +14391,47 @@ input[type='radio']:focus {
         background-color: var(--DarkGreenBG) !important;
         border: 0 !important;
         box-shadow: var(--BevelIn) !important;
+    }
+
+    /* Market: the name of a game above its items */
+    .mbVjuhovBZI- > .PwGZnF9BFA8-._0Yp9qPJ4rvQ- {
+        padding: 5px 12px 5px 6px;
+        background: var(--GreenBG);
+    }
+
+    /* Price slider: filled up to the handle. The fill is a border image of the handle that reaches far to its left */
+    .range_input {
+        overflow: hidden;
+        height: 14px;
+        max-height: none;
+        margin: 0;
+    }
+    .range_input::-webkit-slider-runnable-track {
+        background: linear-gradient(var(--BorderDark) 1px, var(--DarkGreenBG) 1px) !important;
+        border-radius: 0;
+    }
+    .range_input::-webkit-slider-thumb {
+        border-radius: 0;
+        box-shadow: var(--BevelOut);
+        border-image: linear-gradient(90deg, var(--Maize) 50%, transparent 0) 0 1 / 4.5px 100vw / 0 100vw;
+    }
+
+    /* Account page: the blue figures of the Family Settings icon */
+    img[src*='/images/account/icon_family'] {
+        filter: hue-rotate(209deg);
+    }
+
+    /* Privacy feedback form */
+    .ssa_desc {
+        color: var(--OffWhite);
+    }
+    #ssa_box div.gray_bevel {
+        width: fit-content;
+        background: var(--DarkGreenBG) !important;
+        outline: var(--Inset);
+        outline-offset: -1px;
+    }
+    .ssa_privacy_input {
+        padding: 6px;
     }
 }

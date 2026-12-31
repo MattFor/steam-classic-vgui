@@ -4502,6 +4502,41 @@ button._1iFnR7cGRa1kepep433pGx:active {
     color: var(--DisabledText1) !important;
 }
 
+/* The tooltip of a recording */
+._5M0GMixIHkM- {
+    background: var(--GreenBG) !important;
+    outline: var(--Outset);
+    outline-offset: -1px;
+}
+._5M0GMixIHkM- .sTi-DVm2zMY- .ddY-0M7JaJA-,
+._5M0GMixIHkM- .ovLSAQ1gpLo- {
+    color: var(--OffWhite);
+}
+._5M0GMixIHkM- .ovLSAQ1gpLo-.-sbok3Famdk- {
+    color: var(--Label);
+}
+/* Its check box and frame while selecting */
+._9252NGp0Yxo- .uZ8gdNKM8z8- {
+    background: var(--DarkGreenBG) !important;
+    border-radius: 0;
+    box-shadow:
+        inset 1px 1px 0 var(--BorderDark),
+        inset -1px -1px 0 var(--BorderBright);
+}
+._9252NGp0Yxo- .uZ8gdNKM8z8- ._3PCR7-oS-OI- {
+    stroke: var(--OffWhite) !important;
+}
+._9252NGp0Yxo-.-PCsKG0KmF4- {
+    border-color: var(--Maize) !important;
+}
+/* Drop-down lists with a search field */
+._9nmdNVdaIPc-.vBujnFG7jC4- {
+    background: var(--LightGreenBG) !important;
+    border-radius: 0 !important;
+    outline: var(--Outset);
+    outline-offset: -1px;
+}
+
 /* Install dialog: the chosen drive */
 .-L1rZRFyJLA-.VWhP9TyH8qM- {
     background: var(--MaizeBG) !important;
@@ -4552,6 +4587,18 @@ button._1iFnR7cGRa1kepep433pGx:active {
 /* The drifting grid of game covers behind it */
 ._0bxuA37JkKU- {
     display: none;
+}
+/* The logo behind the spinner, in one shade of the palette. The sign-in form does not get it. */
+.vFrnDKZM1hQ-:has(.ALIKoeQQuBs-)::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: color-mix(in srgb, var(--Label) 20%, transparent);
+    mask: url('images/startup_logo.svg') no-repeat bottom / 100%;
+}
+/* The main window before its first page is ready */
+._0lzIwZNAQxg- {
+    background: var(--GreenBG);
 }
 .ALIKoeQQuBs- .TarvQgON2HU-.-DvqMdWoC1k- .dUs0GOC7jSs- {
     background: var(--LightGreenBG) !important;

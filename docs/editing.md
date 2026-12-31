@@ -40,7 +40,7 @@ Client menus open in their own windows, and Steam sizes each window from the men
 
 Use the palette variables of `css/universal.css`, never a fixed colour: a fixed colour stays olive in the other palettes. Write a translucent one as `rgb(from var(--GreenBG) r g b / 0.5)`.
 
-- A picture stays olive too. Use it as a `mask` over a palette colour, or blend it with `background-blend-mode: luminosity`. The three `--…Filter` variables of `css/universal.css` tint a picture you cannot replace: each palette sets its own.
+- A picture stays olive too. Use it as a `mask` over a palette colour, or blend it with `background-blend-mode: luminosity`. The three `--…Filter` variables of `css/universal.css` tint a picture that has no replacement: each palette sets its own.
 - A palette is a file in `css/config` that sets the variables on `:root:root` with `!important`, plus a value of `Palette` in `skin.json`.
 - `css/config/colors.css` holds the colour pickers. Millennium sends their values to every page, also when another palette is on. They therefore have names of their own, and only `palette-custom.css` reads them.
 - A new option needs a `tab`: Millennium hides options without one as soon as another option has one. The values `yes` and `no` make a switch.
@@ -64,7 +64,7 @@ When a part of the client loses its style after an update:
 
 Millennium serves `.Name` as `:is(.Name, .hash)`. Chromium cannot index a selector that ends in such a list, and tries it on every element. `indexStylesheet` in `libraryroot.custom.js` writes these lists out as plain selectors in the main window, large or small. Without it, a restyle of an open post takes about 50 ms, with it 12 ms, and 8 ms without the theme. Web pages and friends windows do not run that script.
 
-For a class of the present client, use the 12-character name where you can: it needs no list.
+For a class of the present client, use the 12-character name where possible: it needs no list.
 
 A rule inside `@scope` makes Chromium restyle a whole web page each time the pointer enters another element, and scrolling moves elements under the pointer. Only profile front pages can be customised, so only they get `webkit.css` with its `@scope` blocks. All other pages get `webkit.pages.css`. `Patches` in `skin.json` picks the file by address, and Millennium reads it when Steam starts. On the store's front page, 40 wheel steps cost about 850 ms of restyling with `@scope`, 250 ms without it, and 160 to 300 ms without the theme.
 

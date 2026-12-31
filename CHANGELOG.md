@@ -5,6 +5,28 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- Trade Offers and More stand next to the name in the inventory, and the games start higher up. (Reported by mcone on Discord)
+- With the SteamDB extension, the game list beside the inventory has a panel of its own. (Reported by mcone on Discord)
+- Friend invites and groups each have a dark box. (Reported by mcone on Discord)
+- The price slider in the store search is filled up to its value. (Reported by mcone on Discord)
+- Game names on the Community Market have space inside their border. (Reported by mcone on Discord)
+- The startup window has the Classic VGUI logo in its background.
+
+### Fixed
+
+- The selected entry on the Trade Offers page is highlighted in full. (Reported by mcone on Discord)
+- The More menu of the inventory has no white border. (Reported by mcone on Discord)
+- A Community post under the pointer keeps its border on all four sides. (Reported by mcone on Discord)
+- The buttons and text under Manage Screenshots match the theme. (Reported by mcone on Discord)
+- Tooltips, lists and check boxes in the Recordings & Screenshots window are no longer blue. (Reported by mcone on Discord)
+- The Family Settings icon on the account page is no longer blue. (Reported by mcone on Discord)
+- The Privacy Feedback page shows its text fields, and its text is no longer blue.
+- The main window is no longer dark blue while Steam loads.
+
 ## [1.4.2] - 23:16 CET 29-12-2026
 
 ### Fixed
@@ -133,7 +155,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-- The title bar buttons keep the same edge and size when you hover over them. ([#1](https://github.com/MattFor/steam-classic-vgui/issues/1), reported by [@WXLR56](https://github.com/WXLR56))
+- The title bar buttons keep the same edge and size under the pointer. ([#1](https://github.com/MattFor/steam-classic-vgui/issues/1), reported by [@WXLR56](https://github.com/WXLR56))
 - Steam restyles less when the pointer moves over the menus and tabs. ([#1](https://github.com/MattFor/steam-classic-vgui/issues/1), reported by [@WXLR56](https://github.com/WXLR56))
 - An avatar with a frame shows again next to the reply box.
 - The marker of the open account page is maize, not blue, and the title band ends above the page list.
