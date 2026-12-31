@@ -47,6 +47,17 @@ Use the palette variables of `css/universal.css`, never a fixed colour: a fixed 
 - Do not rename an option or its values: Millennium stores the choice under those names.
 - Millennium reads new options when Steam starts, not when the UI reloads. The store and community pages show a changed option only after a Steam restart.
 
+## After a release
+
+A release is complete when [vgui.mattfor.com](https://vgui.mattfor.com) and the page on [mattfor.com](https://mattfor.com/projects/classic-vgui) show it. This applies to every release that changes a colour, a window or a page.
+
+1. In the repo [vgui.mattfor.com](https://github.com/MattFor/vgui.mattfor.com), take the store and community pages again: `share/pictures.py THEME-REPO OUT CHROMIUM`, then `share/tones.py`.
+2. Take the library, a game page and Settings from the client, with the names and avatars of people replaced.
+3. Update the version and the text in `site/index.html`, and the date in the sitemap.
+4. Record the link preview and the GIF of that README again.
+5. Publish the site. Its picture on mattfor.com is taken again at the same time.
+6. Replace `docs/images/showcase.png` and `docs/images/library.png` here when they show something that changed.
+
 ## After a Steam update
 
 Since Steam's December 2026 client, class names are 12-character hashes (`CejrUD0B-k8-`) and most readable names are gone. Millennium 3.7.0 and later translate the theme as they serve it, from a table made for one Steam build: old hashes and readable names (`.DialogButton`) become the new hashes. The theme therefore needs that Millennium or a later one.
