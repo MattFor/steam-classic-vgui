@@ -69,6 +69,6 @@ MIT, see [LICENSE](LICENSE). By [MattFor](https://github.com/MattFor).
 - [MapleAtMorning](https://github.com/MapleAtMorning): [OldSteam](https://github.com/MapleAtMorning/OldSteam-Theme), the theme this one is built on. Used with permission.
 - naii\_ ([eyedine2](https://github.com/eyedine2)): [Classic Steam Library](https://github.com/eyedine2/Classic-Steam-Library), the fallback colours and the scrollbar, checkbox and dropdown images. Used with permission.
 - [Ungstein](https://github.com/ungstein): [OG-Steam](https://github.com/ungstein/OG-Steam), the original classic skin and its palette.
-- ShadowMonster99: help with the Millennium integration of OldSteam.
-- LaserFlash: the wait-for-element script.
-- Valve: `images/steam_logo.svg` is the Steam logo.
+- [ShadowMonster99](https://github.com/SteamClientHomebrew/Millennium): help with the Millennium integration of OldSteam.
+- [LaserFlash](https://github.com/LaserFlash): the wait-for-element script.
+- [Valve](https://www.valvesoftware.com): `images/steam_logo.svg` is the Steam logo.
