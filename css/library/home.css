@@ -61,7 +61,7 @@
 }
 
 ._3_xMyCJAh_Dv99KgZ54P3j:hover ._3_xMyCJAh_Dv99KgZ54P3j {
-    filter: brightness(1);
+    filter: none;
 }
 
 .B-vCdL38RiJlhfSRgZv78._278jFDApipeB4kFsi44_F5 ._1vIlyxb5BAwKPUkOfO94qZ {
@@ -86,7 +86,7 @@
 
 .B-vCdL38RiJlhfSRgZv78._278jFDApipeB4kFsi44_F5:hover .MainImageContainer > img {
     transform: scale(1);
-    filter: blur(0) brightness(1);
+    filter: none;
 }
 
 ._2-p7shAZYrRijpaTU9bAFR > div {
@@ -256,7 +256,7 @@ button.DialogButton.MXh6nju1KU9_oaQCaR06e::before {
 .RhmvOTLHkomDhCTDX9hLA {
     background: var(--GreenBG);
     border: var(--Outset);
-    filter: blur(0);
+    filter: none;
 }
 
 .RhmvOTLHkomDhCTDX9hLA > img {
@@ -317,7 +317,7 @@ button.DialogButton.MXh6nju1KU9_oaQCaR06e::before {
 }
 .AcLtE9axR9tWhAVfDP9lv {
     opacity: 1;
-    filter: blur(0);
+    filter: none;
 }
 
 .AcLtE9axR9tWhAVfDP9lv img {

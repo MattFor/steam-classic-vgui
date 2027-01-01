@@ -172,7 +172,8 @@ waitForElement('[class~="OverlayBrowser_Browser"]', 15000).then(whiteCanvasForFo
 
 releaseForeignTabs();
 
-// the main window, in large and small mode
-setTimeout(() => {
-    if (document.querySelector("[class*='_3mz8wQ6Q44B8P7pzPP4Iyw']")) indexStylesheet();
-}, 2500);
+// the main window, in large and small mode: a slow start can take longer than any fixed delay
+waitForElement("[class*='_3mz8wQ6Q44B8P7pzPP4Iyw']", 60000).then(
+    () => setTimeout(indexStylesheet, 1000),
+    () => {}
+);

@@ -1,3 +1,20 @@
+https://store.fastly.steamstatic.com/public/css/styles_ssav5.css
+https://store.fastly.steamstatic.com/public/css/styles_legalv5.css
+https://store.fastly.steamstatic.com/public/css/styles_mobile_about_v2.css
+https://community.fastly.steamstatic.com/public/css/skin_1/global.css
+https://community.fastly.steamstatic.com/public/css/skin_1/workshop_managecollection.css
+https://community.fastly.steamstatic.com/public/css/skin_1/workshop_managepreviews.css
+https://community.fastly.steamstatic.com/public/css/skin_1/workshop_itemedittext.css
+https://community.fastly.steamstatic.com/public/css/skin_1/workshop_subscriptions.css
+https://community.fastly.steamstatic.com/public/css/skin_1/profile.css
+https://community.fastly.steamstatic.com/public/css/skin_1/profile_revenue.css
+https://community.fastly.steamstatic.com/public/css/skin_1/group_edit.css
+https://community.fastly.steamstatic.com/public/css/skin_1/group_comments.css
+https://community.fastly.steamstatic.com/public/css/skin_1/group_create.css
+https://community.fastly.steamstatic.com/public/css/skin_1/apphub_admin.css
+https://community.fastly.steamstatic.com/public/css/skin_1/broadcast_upload.css
+https://community.fastly.steamstatic.com/public/css/skin_1/chat.css
+https://community.fastly.steamstatic.com/public/css/skin_1/trade.css
 https://store.fastly.steamstatic.com/public/shared/css/motiva_sans.css?v=YzJgj1FjzW34&l=english&_cdn=fastly
 https://store.fastly.steamstatic.com/public/shared/css/shared_global.css?v=4pI1aokd3st6&l=english&_cdn=fastly
 https://store.fastly.steamstatic.com/public/shared/css/buttons.css?v=BZhNEtESfYSJ&l=english&_cdn=fastly
@@ -437,3 +454,4 @@ https://store.fastly.steamstatic.com/public/css/promo/curator_announce.css?v=vNI
 https://store.fastly.steamstatic.com/public/css/promo/storev6.css?v=VYsTgDfsLAtq&l=english&_cdn=fastly
 https://store.fastly.steamstatic.com/public/css/v6/cart.css?v=6w6asgHDg8Sz&l=english&_cdn=fastly
 https://store.fastly.steamstatic.com/public/css/v6/comingsoon.css?v=1Guey605plbi&l=english&_cdn=fastly
+https://cdn.fastly.steamstatic.com/steamcommunity/public/ssr/assets/F5ycpWCt.css

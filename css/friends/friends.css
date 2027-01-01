@@ -72,7 +72,7 @@
 
 .currentUserAvatar:hover {
     transform: scale(1);
-    filter: brightness(1);
+    filter: none;
 }
 
 .quickAccessFriends .favoriteElement .friend .avatarHolder img,
@@ -231,7 +231,7 @@
     fill: var(--OffWhite);
 }
 .friendsListSectionTitle .SVGIcon_NewChatGroup line {
-    color: var(--GreenBG);
+    stroke: var(--GreenBG);
 }
 
 .chatRoomListContainer {

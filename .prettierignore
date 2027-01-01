@@ -3,7 +3,9 @@ docs/images/
 # Generated
 libraryroot.custom.css
 friends.custom.css
+controller.custom.css
 webkit.css
 webkit.pages.css
 css/webkit/recolor.css
 css/client/recolor.css
+css/client/recolor-main.css

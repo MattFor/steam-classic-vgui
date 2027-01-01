@@ -19,16 +19,16 @@ FILES = [
 	'css/webkit/game.css',
 	'css/vgui-webkit.css',
 ]
-OPEN = re.compile(r'^@scope \(html:not\(:has\(> body\.profile_page.*\{$', re.MULTILINE)
+OPEN = re.compile(r'^@scope \(html.*\bbody\.profile_page.*\{$', re.MULTILINE)
 
 
-# name each class: [class*="Theme"] in :has() restyles the whole page on every class change
+# a lower limit, not html:not(:has(...)): with :has() the page restyles itself on every change
 def themes(css):
 	return sorted(set(re.findall(r'\.(\w+Theme)\b', css)) - {'DefaultTheme'})
 
 
 def line(names):
-	return '@scope (html:not(:has(> body.profile_page:is(.has_profile_background, {})))) {{'.format(
+	return '@scope (html) to (body.profile_page:is(.has_profile_background, {})) {{'.format(
 		', '.join('.' + n for n in names)
 	)
 

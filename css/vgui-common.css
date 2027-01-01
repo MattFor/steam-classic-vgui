@@ -74,11 +74,13 @@
 }
 .DialogDropDownMenu_Item.ContextMenuAutoFocus,
 .DialogDropDownMenu_Item:hover,
-.DialogDropDownMenu_Item:focus,
-.DialogDropDownMenu_Item.ContextMenuAutoFocus *,
-.DialogDropDownMenu_Item:hover * {
+.DialogDropDownMenu_Item:focus {
     background: var(--LightGreenBG) !important;
     color: var(--Maize) !important;
+}
+.DialogDropDownMenu_Item * {
+    background: none !important;
+    color: inherit !important;
 }
 
 /* Friend hover card */
@@ -142,8 +144,13 @@
 .online .gameName {
     color: var(--Label) !important;
 }
+/* Only separators draw a line in a menu */
 .contextMenuItem {
-    border-color: var(--BorderDark) !important;
+    border-color: transparent !important;
+}
+/* The reason why an item is off */
+.vAORquvv0KI- {
+    color: var(--Label) !important;
 }
 .persona_menu_descriptor,
 .persona_menu_dnd_descriptor {
@@ -217,9 +224,12 @@
         inset -1px -1px 0 var(--BorderDark) !important;
 }
 .RTkq2WI2bK4-:hover,
-.RTkq2WI2bK4-:hover span,
 .oNRva9jZn5I-:hover {
+    --LinkText: var(--Maize);
     color: var(--Maize) !important;
+}
+a.RTkq2WI2bK4- span {
+    color: var(--LinkText, var(--OffWhite)) !important;
 }
 .m6bojdeQzBM- {
     border-radius: 0 !important;
@@ -385,6 +395,68 @@ html .contextMenu.contextMenu {
 .SVGIcon_Throbber .lSX5-sK13fE- path {
     fill: var(--Maize) !important;
 }
+/* The spinner: a white logo in a blue ring, with a line of text */
+img[src*='steam_spinner'] {
+    filter: hue-rotate(207deg) saturate(0.6) brightness(1.4);
+}
+.flvSd6Licro-.flvSd6Licro- {
+    color: var(--Label);
+}
+/* Bars, squares and rings of other waits */
+.throbber > div,
+.EjkxjkH2CHc-.EjkxjkH2CHc-.EjkxjkH2CHc- {
+    background-color: var(--Maize);
+}
+.w3c5XQag3zw- :is(.RP0tPviAa0g-, ._9KQS0svHx3E-) {
+    border-color: var(--Maize) !important;
+}
+._0BiwMPEFM0k-:not(.DI0loPPqLwA-) {
+    border-color: var(--Maize) transparent transparent var(--Maize);
+}
+.Uq1Ucyx1Fkk- {
+    background-color: var(--LightGreenBG);
+}
+.WaitingForInterFaceReadyContainer {
+    background-color: var(--GreenBG);
+}
+.DialogProgressBar_ProgressBarContainer {
+    background: var(--DarkGreenBG);
+    border: var(--Inset);
+    border-radius: 0;
+    box-shadow: none;
+}
+.DialogProgressBar_Value {
+    background: var(--Maize);
+    border-radius: 0;
+}
+
+/* Dialogs: lines, highlighted names, notices and the "Copied!" flash */
+.DialogHBar {
+    background: var(--LightGreenBG);
+}
+.DialogHighlight,
+.OrSeparator .OrSeparatorLabel,
+.DialogBodyNotificationBar,
+.copiedAnimation {
+    color: var(--Maize);
+}
+.DialogBodyNotificationBar .SVGIcon_Lock .topLock {
+    fill: var(--Maize);
+}
+.DialogBodyNotificationBar .SVGIcon_Lock .baseLock {
+    stroke: var(--Maize);
+}
+/* Rows of the invite and ban tables */
+.DialogSpanningTable:is(.BannedUsersTable, .InvitedUsersTable) tr.hoverRow,
+.DialogSpanningTable.InviteLinksTable tbody tr {
+    background: var(--GreenBG);
+}
+.DialogSpanningTable.DialogSpanningTable tr.hoverRow:hover {
+    background: var(--LightGreenBG);
+}
+._DialogRow._DialogRowBackground {
+    background: var(--GreenBG);
+}
 
 /* Check boxes: a sunken box, a drawn check mark */
 .DialogCheckbox.DialogCheckbox {
@@ -404,6 +476,33 @@ html .contextMenu.contextMenu {
     width: 100%;
     height: 100%;
     background: var(--OffWhite);
+    clip-path: polygon(20% 48%, 30% 38%, 44% 52%, 72% 22%, 82% 32%, 44% 72%);
+}
+
+/* Switches of the group chat roles: the same check box */
+.p8-h5e1wZ-E- {
+    background: var(--GreenBG);
+    border-radius: 0;
+}
+.p8-h5e1wZ-E- .QmaNeg5jX08- {
+    color: var(--OffWhite);
+}
+.AZmUeQj5Llg- {
+    width: 16px;
+    background: var(--DarkGreenBG);
+    box-shadow:
+        inset 1px 1px 0 var(--BorderDark),
+        inset -1px -1px 0 var(--BorderBright);
+}
+.AZmUeQj5Llg- > div.TGphxcMOj6Q-,
+.AZmUeQj5Llg- > div._9dCz1-niBHE-.uWmbIq7PHJs- {
+    display: none;
+}
+.AZmUeQj5Llg- > div._9dCz1-niBHE-._4C5QmCMW3EU- {
+    border-radius: 0;
+    background: var(--OffWhite);
+    box-shadow: none;
+    transform: none;
     clip-path: polygon(20% 48%, 30% 38%, 44% 52%, 72% 22%, 82% 32%, 44% 72%);
 }
 

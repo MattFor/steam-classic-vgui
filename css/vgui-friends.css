@@ -106,21 +106,18 @@ form.pvP8JT4e7EA- {
 .chatRoomButton svg,
 .chatRoomButton svg *,
 .chatRoomGroupNavCollapseExpand svg * {
-    fill: var(--Label) !important;
+    fill: var(--Icon, var(--Label)) !important;
 }
-.chatRoomButton:hover svg,
-.chatRoomButton:hover svg *,
-.chatRoomGroupNavCollapseExpand:hover svg * {
-    fill: var(--Maize) !important;
+.chatRoomButton:hover,
+.chatRoomGroupNavCollapseExpand:hover,
+.ChatRoomAddRoomBtn:hover {
+    --Icon: var(--Maize);
 }
 .chatRoomGroupNavCollapseExpand svg * {
     stroke: var(--Label) !important;
 }
 .ChatRoomAddRoomBtn svg * {
-    stroke: var(--Label) !important;
-}
-.ChatRoomAddRoomBtn:hover svg * {
-    stroke: var(--Maize) !important;
+    stroke: var(--Icon, var(--Label)) !important;
 }
 .ChatTab .CloseButton svg line {
     stroke: var(--Label) !important;
@@ -176,10 +173,10 @@ form.pvP8JT4e7EA- {
     border-radius: 0 !important;
 }
 .msg .Addons svg * {
-    fill: var(--OffWhite) !important;
+    fill: var(--Icon, var(--OffWhite)) !important;
 }
-.msg .Addons .Emoticon:hover svg * {
-    fill: var(--Maize) !important;
+.msg .Addons .Emoticon:hover {
+    --Icon: var(--Maize);
 }
 .speakerName.SpeakerName_Online {
     color: var(--OffWhite) !important;
@@ -213,13 +210,11 @@ form.pvP8JT4e7EA- {
 }
 .Picker .Tab svg,
 .Picker .Tab svg * {
-    fill: var(--Label) !important;
+    fill: var(--Icon, var(--Label)) !important;
 }
-.Picker .Tab.Active svg,
-.Picker .Tab.Active svg *,
-.Picker .Tab:hover svg,
-.Picker .Tab:hover svg * {
-    fill: var(--Maize) !important;
+.Picker .Tab.Active,
+.Picker .Tab:hover {
+    --Icon: var(--Maize);
 }
 .Picker .DialogInput {
     background: var(--DarkGreenBG) !important;
@@ -293,6 +288,140 @@ form.pvP8JT4e7EA- {
     color: var(--Maize) !important;
 }
 
+/* Chat log: link previews, reactions, and the icons to copy and react */
+.msg div:is(.ChatMessageOpenGraph, .SteamPublishedFile) {
+    color: var(--Label);
+    background: var(--GreenBG);
+    border-radius: 0;
+}
+.Peoo7SZxxBg-,
+.Peoo7SZxxBg-:hover {
+    background-color: var(--GreenBG);
+    border-radius: 0;
+}
+.NGsh1AjXLo4-.NGsh1AjXLo4-,
+.ChatRoomAddRoomBtn .SVGIcon_PlusCircle,
+.friendsui-container .SVGIcon_Button.SVGIcon_CopyToClipboard {
+    stroke: var(--Label);
+}
+.NGsh1AjXLo4- path,
+.SVGIcon_CopyToClipboard .line {
+    stroke: inherit;
+}
+.kN0A-xDKcF0- .KtBinUKxqJ4- {
+    background-color: var(--DarkGreenBG);
+}
+.BSurIEbLTEY- .annOJrdexyI-,
+.IYExUXmLueo- {
+    background: var(--GreenBG);
+    border: var(--Outset);
+    border-radius: 0;
+    box-shadow: none;
+}
+.ChatMessageInvite :is(.inviteLabel, .inviteURLLinkDesc) {
+    color: var(--Label);
+}
+.ChatMessageInvite .inviteURLLink {
+    border-color: var(--BorderBright);
+}
+
+/* Files and pictures in the chat log */
+.chatImageContainer .LoadingImage {
+    color: var(--Label);
+    background-color: var(--DarkGreenBG);
+    border-color: var(--Label);
+    box-shadow: none;
+}
+.chatImageContainer .LoadingImage a,
+.chatImageContainer .LoadingImage a:hover {
+    color: var(--Maize);
+}
+.chatFileUploadProgressContainer,
+.chatFileUploadPreviewContainer {
+    background: var(--GreenBG);
+    border: var(--Outset);
+    border-radius: 0;
+    box-shadow: none;
+}
+.chatFileUploadCancel {
+    background-color: var(--LightGreenBG);
+}
+
+.MemberListColumn .friendGroup .groupName .groupCountCollapsed {
+    color: var(--Label);
+}
+
+/* Invite dialog: the box around the link */
+.inviteLinkContainer .DialogInput_Wrapper._DialogLayout {
+    background-color: var(--GreenBG);
+    border-radius: 0;
+}
+
+/* Group settings */
+.WGEaJmueUJc- {
+    background: var(--GreenBG);
+}
+.P3mtQAa-3Iw- {
+    background: var(--DarkGreenBG);
+}
+.WGEaJmueUJc- .mdeQw3IBiT0-,
+.bCqt0HwGm10- .DAF1o8ZSmeY-,
+.r-75-1iFXvg- a {
+    color: var(--Maize);
+}
+.r-75-1iFXvg- a {
+    border-bottom-color: var(--Maize);
+}
+.bCqt0HwGm10- .DAF1o8ZSmeY- svg polyline {
+    stroke: var(--Maize);
+}
+.WGEaJmueUJc- .aj4L10-ztdM- .GW0ArmTPqBI- {
+    color: var(--Label);
+}
+.WGEaJmueUJc- .aj4L10-ztdM- .GW0ArmTPqBI-:hover {
+    color: var(--OffWhite);
+}
+.WGEaJmueUJc- .aj4L10-ztdM- .GW0ArmTPqBI-._7tnBrOVeP24- {
+    color: var(--Maize);
+}
+._9lntNgxNKbc- {
+    color: var(--Maize);
+}
+._9lntNgxNKbc- .SVGIcon_Lock .topLock {
+    fill: var(--Maize);
+}
+._9lntNgxNKbc- .SVGIcon_Lock .baseLock {
+    stroke: var(--Maize);
+}
+.diGe13S7xQI- .RgcT-bjmVt4- {
+    color: var(--Label);
+}
+.gbX-cvtbeAI-.nMlHzojffxc- {
+    color: var(--OffWhite);
+}
+._67i85CMQ7sg- .DialogInput.DialogTextInputBase {
+    color: var(--OffWhite);
+    background: var(--DarkGreenBG);
+}
+.ChatGroupSettingsChannels_Row ._DialogRow {
+    color: var(--OffWhite);
+    background: var(--GreenBG);
+    border-radius: 0;
+}
+.Page_GroupSettings_General .friend.groupOwnerFriend {
+    background-color: var(--GreenBG);
+}
+.Page_GroupSettings_Save .groupChatUpgradeIcon .SVGIcon_Upgrade path,
+button.DialogButton.createNewRoleButton svg {
+    stroke: var(--Maize);
+}
+button.DialogButton.roleButton .roleSubtitle {
+    color: var(--Label);
+}
+button.DialogButton.roleButton.owner:disabled {
+    background-color: var(--DarkGreenBG);
+}
+
 /* Rich presence: Steam's dim green is unreadable here */
 .ingame .richPresenceLabel {
     color: var(--FullGreen) !important;
@@ -300,8 +429,69 @@ form.pvP8JT4e7EA- {
 
 /* Add-friend icon: the head is a circle inside .friendHead */
 .addFriendButton .SVGIcon_AddFriend :is(.friendHead, .friendBody) * {
-    fill: var(--Label) !important;
+    fill: var(--Icon, var(--Label)) !important;
 }
-.addFriendButton:hover .SVGIcon_AddFriend :is(.friendHead, .friendBody) * {
-    fill: var(--OffWhite) !important;
+.addFriendButton:hover {
+    --Icon: var(--OffWhite);
+}
+
+/* Pending invites: Confirm, Ignore All, accept and decline */
+.confirmInviteRequestContainer .confirmInviteButton,
+.confirmInviteButton.confirmInvites,
+.confirmInviteButton.confirmInvites:hover {
+    color: var(--OffWhite);
+    background: var(--LightGreenBG);
+    border: var(--Outset);
+    box-shadow: none;
+}
+.confirmInviteRequestContainer .confirmInviteButton:not(.dim):hover {
+    color: var(--Maize);
+}
+.confirmInviteRequestContainer .confirmInviteButton.confirmInvites.dim {
+    color: var(--DimListText);
+    background: var(--GreenBG);
+    border: var(--Outset);
+    opacity: 1;
+}
+.friendInviteButton {
+    box-sizing: border-box;
+    background: var(--LightGreenBG);
+    border: var(--Outset);
+    border-radius: 0;
+}
+.friendInviteButton.acceptFriendInvite,
+.friendInviteButton.declineFriendInvite {
+    color: var(--OffWhite);
+}
+.friendInviteButton .SVGIcon_Check {
+    width: 16px;
+    height: 16px;
+}
+.friendInviteButton:not(.bright).acceptFriendInvite:hover,
+.friendInviteButton:not(.bright).declineFriendInvite:hover {
+    --friends-invite-accept-icon-stroke: var(--Maize);
+    --friends-invite-decline-icon-stroke: var(--Maize);
+    color: var(--Maize);
+    border: var(--Outset);
+}
+.friendInviteButton.bright.acceptFriendInvite,
+.friendInviteButton.bright.declineFriendInvite {
+    background: var(--DarkGreenBG);
+    border: var(--Inset);
+    box-shadow: none;
+}
+.friendInviteContainer .friend .inviteLabel {
+    color: var(--Label) !important;
+}
+.friendInviteContainer .mutualFriendNumber {
+    color: var(--Maize);
+}
+.friendInviteBlockContainer .DialogCheckbox {
+    background-color: var(--DarkGreenBG);
+    border: var(--Inset);
+}
+
+/* A dragged row: Chromium paints a see-through drag image on white */
+.friend:active {
+    background: var(--GreenBG) !important;
 }

@@ -225,6 +225,10 @@
     {
       "MatchRegexString": "^(Aanmelden bij Steam|Accedi a Steam|Bei Steam anmelden|Bejelentkezés a Steambe|Conectează-te la Steam|Daftar masuk ke Steam|Iniciar a sessão no Steam|Iniciar sesión en Steam|Iniciar sessão no Steam|Kirjaudu Steamiin|Log på Steam|Logg inn på Steam|Logga in på Steam|Login ke Steam|Přihlášení do služby Steam|Se connecter à Steam|Sign in to Steam|Steam 로그인|Steam'e Giriş Yap|Steamにサインイン|Zaloguj się do Steam|Đăng nhập vào Steam|Σύνδεση στο Steam|Войти в Steam|Вписване в Steam|Вхід до Steam|تسجيل الدخول إلى Steam|เข้าสู่ระบบ Steam|登入 Steam|登录 Steam|登录蒸汽平台)$",
       "TargetCss": "libraryroot.custom.css"
+    },
+    {
+      "MatchRegexString": "^(.+ Controller Layout|.+ játékvezérlő-elrendezés|.+ kontrollayout|.+ – kontrolleroppsett|.+ 控制器布局|.+ 控制器配置|.+ 컨트롤러 레이아웃|.+-controllerlayout|.+: розкладка контролера|.+コントローラレイアウト|Bố cục tay cầm - .+|Configuration du contrôleur pour .+|Configurația controlerului .+|Controller-Layout .+|Controllerlay-out .+|Disposición de control .+|Disposición del mando .+|Disposição de controle para .+|Kontrolcü Düzeni - .+|Layout de comando – .+|Layout del controller: .+|Nastavení ovladače pro .+|Ohjaimen .+ asettelu|Susun Atur Alat Kawalan .+|Tata Letak Kontroler .+|Układ kontrolera: .+|Διάταξη χειριστηρίου .+|Оформление на контролера за .+|Раскладка контроллера для .+|تخطيط وحدة التحكم .+|รูปแบบของคอนโทรลเลอร์: +.+)$",
+      "TargetCss": "controller.custom.css"
     }
   ],
   "UseDefaultPatches": true

@@ -1,6 +1,6 @@
 /* Store and community pages. Loaded last. Off on profiles with their own background or theme.
    The store header uses build-hashed class names: update them when Valve rebuilds the store. */
-@scope (html:not(:has(> body.profile_page:is(.has_profile_background, .BlueRedTheme, .BurntOrangeTheme, .ColorNightmareTheme, .CosmicTheme, .DarkModeTheme, .FlatGreyTheme, .GhostTheme, .GoldBurgundyTheme, .GoldTheme, .GoldenProfileDebutTheme, .GoldenWeekProfile2021Theme, .GreenSlimeTheme, .Lunar2022Theme, .MidnightTheme, .MurugiahTheme, .MutedBlueTheme, .MutedRedTheme, .PinkTealTheme, .PurpleTheme, .Steam3000Theme, .SteamDeckTheme, .SteamGreenTheme, .SteelTheme, .Summer2021Theme, .SummerTheme, .VibrantBlueTheme, .Winter2021Theme, .WinterProfile2020Theme)))) {
+@scope (html) to (body.profile_page:is(.has_profile_background, .BlueRedTheme, .BurntOrangeTheme, .ColorNightmareTheme, .CosmicTheme, .DarkModeTheme, .FlatGreyTheme, .GhostTheme, .GoldBurgundyTheme, .GoldTheme, .GoldenProfileDebutTheme, .GoldenWeekProfile2021Theme, .GreenSlimeTheme, .Lunar2022Theme, .MidnightTheme, .MurugiahTheme, .MutedBlueTheme, .MutedRedTheme, .PinkTealTheme, .PurpleTheme, .Steam3000Theme, .SteamDeckTheme, .SteamGreenTheme, .SteelTheme, .Summer2021Theme, .SummerTheme, .VibrantBlueTheme, .Winter2021Theme, .WinterProfile2020Theme)) {
     body,
     body * {
         text-shadow: none !important;
@@ -1805,5 +1805,510 @@
     }
     .ssa_privacy_input {
         padding: 6px;
+    }
+
+    /* Friends page: "Add a friend", and the count of invites */
+    .A50jNCeC60w-,
+    .VPhSLWXWrdI- {
+        background: var(--GreenBG) !important;
+        box-shadow: var(--BevelOut);
+    }
+    .I23-ez5Pa5c- {
+        background: var(--DarkGreenBG) !important;
+        box-shadow: var(--BevelIn);
+    }
+
+    /* Games of a profile: raised rows and buttons, a sunken bar */
+    ._1WHxiF6PoO0-.EnFuoPFRUQw-:has(.cFn3BDbAK-g-),
+    .qaT2YvwApZE-.Panel {
+        background: var(--GreenBG) !important;
+        box-shadow: var(--BevelOut) !important;
+    }
+    .qaT2YvwApZE- .WnfjYSyvqNI- {
+        background: var(--LightGreenBG) !important;
+        border-radius: 0;
+        box-shadow: var(--BevelOut);
+    }
+    .qaT2YvwApZE- .YXPNY9nRMaY-,
+    .qaT2YvwApZE- .Ipalm5ENV44- {
+        border-radius: 0 !important;
+    }
+
+    /* Cart: no store picture behind it, raised panels, a sunken progress bar */
+    .otLXAz3VIiY- {
+        background: none !important;
+    }
+    .i-xXuvHLioU-.Panel,
+    .A5wvDuCfNCI-,
+    .i1XZFikuzME-,
+    .nfxC9n3FRVE-.Panel,
+    .QQkFoqopsZU- {
+        background: var(--GreenBG) !important;
+        box-shadow: var(--BevelOut);
+    }
+    .VlQcoF92VJw- {
+        background: var(--DarkGreenBG) !important;
+        border-radius: 0 !important;
+        box-shadow: var(--BevelIn) !important;
+    }
+    .erBUyVew8E8- {
+        background: var(--MaizeBG) !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+    }
+
+    /* Market: a plain title band, and no blurred game icon behind the items */
+    .FNhAUA3fabk-,
+    .vPhrHDFfH0U- {
+        background: none !important;
+    }
+    .oezn6J72GJQ-::before {
+        background: var(--GreenBG) !important;
+    }
+    .oezn6J72GJQ-::after,
+    .h9uqqpXMees- {
+        display: none !important;
+    }
+
+    /* Workshop home: the current page, and the comments button inside its box */
+    .workshop_apps_paging_pagelink.active {
+        color: var(--Maize) !important;
+    }
+    #announcementsBlock > .detailBox {
+        display: flow-root;
+    }
+
+    /* Game Recording: the page paints its sections with pictures of its own */
+    .SaleCustomCSS:has(.gr_headervideo),
+    .SaleCustomCSS:has(.gr_headervideo) .SaleSectionCtn,
+    .SaleCustomCSS .gr_timelinectn {
+        background: var(--DarkGreenBG) !important;
+    }
+    .SaleCustomCSS .gr_headervideo {
+        box-shadow: none !important;
+    }
+    .SaleCustomCSS .devstxt,
+    .SaleCustomCSS .gr_headertitle,
+    .SaleCustomCSS .gr_headersubtitle,
+    .SaleCustomCSS .gr_feature,
+    .SaleCustomCSS .gr_featuresheadertitle,
+    .SaleCustomCSS .gr_featuressubtitle,
+    .SaleCustomCSS .gr_featurescallouttitle,
+    .SaleCustomCSS .gr_featurescalloutsubtitle,
+    .SaleCustomCSS .gr_featurescalloutdetailtxt,
+    .SaleCustomCSS .gr_toolsheadertitle,
+    .SaleCustomCSS .gr_toolsheadersubtitle,
+    .SaleCustomCSS .gr_timelineandeventtitle,
+    .SaleCustomCSS .gr_timelineandeventsubtitle,
+    .SaleCustomCSS .gr_timelinefeaturetitle,
+    .SaleCustomCSS .gr_timelinefeaturetxt,
+    .SaleCustomCSS .gr_recordingsscreenshotstitle,
+    .SaleCustomCSS .gr_recordingsscreenshotssubtitle,
+    .SaleCustomCSS .gr_recordingsscreenshotstext,
+    .SaleCustomCSS .gr_savingandsharingtitle,
+    .SaleCustomCSS .gr_savingandsharingsubtitle,
+    .SaleCustomCSS .gr_sharingandsavinglistitemtxt,
+    .SaleCustomCSS .gr_exporttitle,
+    .SaleCustomCSS .gr_exportsubtitle,
+    .SaleCustomCSS .gr_recordingmodestitle,
+    .SaleCustomCSS .gr_recordingmodessubtitle,
+    .SaleCustomCSS .gr_recordingmodestext,
+    .SaleCustomCSS .gr_steamdecktitle,
+    .SaleCustomCSS .gr_steamdecksubtitle,
+    .SaleCustomCSS .gr_othertitle,
+    .SaleCustomCSS .gr_otherthingtitle,
+    .SaleCustomCSS .gr_otherthingtxt,
+    .SaleCustomCSS .gr_devstitle,
+    .SaleCustomCSS .gr_devssubtitle,
+    .SaleCustomCSS .gr_devskeyletter,
+    .SaleCustomCSS .gr_devskeytitle,
+    .SaleCustomCSS .gr_devskeytxt,
+    .SaleCustomCSS .gr_title,
+    .SaleCustomCSS .gr_faqlink,
+    .SaleCustomCSS .gr_faqtxtquestion,
+    .SaleCustomCSS .gr_faqtxtanswer {
+        color: var(--Label);
+    }
+
+    /* Collections: pages to view, edit and fill one */
+    .panel > .rightSectionHolder,
+    .panel > .detailsStatsContainer {
+        background: none !important;
+        box-shadow: none !important;
+        outline: none !important;
+        border: 0 !important;
+        padding-inline: 8px;
+    }
+    .collectionTop:has(.collectionBackgroundImageEdit) {
+        height: auto;
+        min-height: 270px;
+    }
+    .collectionBackgroundImageEdit,
+    .collectionHighlightVideoEdit,
+    .collectionAddItemsSection {
+        background: var(--GreenBG) !important;
+        border-color: var(--BorderBright) var(--BorderDark) var(--BorderDark) var(--BorderBright) !important;
+    }
+    .collectionEditCancel {
+        background: var(--GreenBG) !important;
+        border-radius: 0;
+    }
+    :is(.collectionBackgroundImageEdit, .collectionHighlightVideoEdit, .collectionEditCancel) .general_btn {
+        color: var(--OffWhite) !important;
+        background: var(--LightGreenBG) !important;
+        border-radius: 0;
+        box-shadow: var(--BevelOut);
+    }
+    .collectionChoiceTab,
+    a.collectionChoiceTab {
+        color: var(--Label) !important;
+    }
+    .collectionChoiceTab.active {
+        color: var(--OffWhite) !important;
+    }
+    .collectionTabsBar {
+        background: var(--LightGreenBG) !important;
+    }
+    .managedCollectionItem,
+    .workshopItemSubscription {
+        background: var(--GreenBG) !important;
+        border-radius: 0 !important;
+        box-shadow: var(--BevelOut) !important;
+    }
+    .workshopItemSubscription > .backgroundImg {
+        display: none;
+    }
+    .workshopItemSubscription .general_btn.subscribe {
+        background: var(--DarkGreenBG);
+    }
+    .workshopItemPreviewHolder {
+        background: var(--DarkGreenBG) !important;
+    }
+    .toolsRightSectionHeader,
+    .toolsRightSectionFooter {
+        display: none;
+    }
+    .toolsRightSectionHolder {
+        box-sizing: border-box;
+        width: max-content !important;
+        padding-inline-end: 12px;
+        background: var(--GreenBG) !important;
+        box-shadow: var(--BevelOut);
+    }
+    input[type='file']::file-selector-button {
+        padding: 2px 8px;
+        color: var(--OffWhite);
+        background: var(--LightGreenBG);
+        border: 1px solid;
+        border-color: var(--BorderBright) var(--BorderDark) var(--BorderDark) var(--BorderBright);
+    }
+    img[src*='/sharedfiles/not-yet'] {
+        filter: grayscale(1);
+    }
+    .detailBox > .workshopItemDescriptionTitle {
+        padding-inline-start: 12px;
+    }
+    .panel.owner > .title {
+        color: var(--Label);
+    }
+    .searchedForTerm {
+        color: var(--OffWhite) !important;
+        background: var(--LightGreenBG) !important;
+        border-color: var(--BorderBright) var(--BorderDark) var(--BorderDark) var(--BorderBright) !important;
+        border-radius: 0 !important;
+    }
+    .createCollectionSection {
+        background: var(--GreenBG) !important;
+        box-shadow: var(--BevelOut);
+    }
+    .createCollectionSection .descField {
+        color: var(--OffWhite) !important;
+        background: var(--DarkGreenBG) !important;
+        border: var(--Inset) !important;
+    }
+
+    /* Friends page: the count of invites and the button to add a friend */
+    .friends_nav .em_count {
+        color: var(--BorderDark) !important;
+        background: var(--Maize) !important;
+        border-radius: 0;
+    }
+    .btn_green_steamui,
+    .btn_green_steamui > span {
+        color: var(--OffWhite) !important;
+        background: var(--LightGreenBG) !important;
+        border-radius: 0 !important;
+    }
+    .btn_green_steamui {
+        box-shadow: var(--BevelOut);
+    }
+    .btn_green_steamui:hover > span {
+        color: var(--Maize) !important;
+    }
+
+    /* Broadcast page: title, viewers, controls and the footer of its own build */
+    .exDpHMtCrRk-,
+    .HQCPHTJAjtw-,
+    .Rzioma-KL-Y- {
+        color: var(--Label) !important;
+    }
+    .l5FXcZ2ERyE- {
+        background: var(--GreenBG);
+        border-color: var(--BorderBright) var(--BorderDark) var(--BorderDark) var(--BorderBright) !important;
+    }
+    #footer {
+        background: var(--DarkGreenBG) !important;
+    }
+
+    /* Market: the price slider of the search, square like the others */
+    .kkqw2sMIUH4- {
+        width: 10px;
+        margin-inline: 5px;
+        background: var(--LightGreenBG) !important;
+        border-radius: 0 !important;
+        box-shadow: var(--BevelOut) !important;
+    }
+    .SlFAAH-6wXs-,
+    .wjIYRZj4b0g- {
+        border-radius: 0 !important;
+    }
+
+    /* The round "i" of the broadcast page: a light ring, in the middle of its button */
+    .SVGIcon_Information circle[stroke] {
+        stroke: var(--OffWhite);
+    }
+    .P6rJQE6tQ5Q- > .DialogButton {
+        display: grid;
+        place-items: center;
+        width: 28px;
+        height: 28px;
+        padding: 0;
+    }
+    .P6rJQE6tQ5Q- > .DialogButton > div {
+        display: flex;
+    }
+    .P6rJQE6tQ5Q- .SVGIcon_Information {
+        width: 18px;
+        height: 18px;
+        margin: 0;
+    }
+
+    /* Market: the line below the title */
+    .E-F5JVsCXEo-.ycVqcJP-LMc- {
+        color: var(--Label) !important;
+    }
+
+    /* Guide editor: the steps, the forms and the editor of a section */
+    .editGuideHeader {
+        color: var(--Label) !important;
+        background: var(--GreenBG) !important;
+        box-shadow: var(--BevelOut);
+    }
+    .editGuideHeaderTab.selected {
+        background: var(--LightGreenBG) !important;
+    }
+    .editGuideHeaderTab.selected a {
+        color: var(--Maize) !important;
+    }
+    .editGuideHeaderSelectionArrow {
+        display: none;
+    }
+    .editGuideHeaderBullet {
+        filter: grayscale(1);
+    }
+    .createCollectionArrow {
+        background: var(--Maize) !important;
+        clip-path: polygon(0 0, 17px 0, 23px 50%, 17px 100%, 0 100%);
+    }
+    .smallForm > .detailBox {
+        padding-inline: 12px !important;
+    }
+    .smallForm .descField,
+    .smallForm .titleField,
+    input[type='text'].editGuideSubSectionTitleField,
+    .editGuideSubSectionDescField {
+        box-sizing: border-box;
+        color: var(--OffWhite) !important;
+        background: var(--DarkGreenBG) !important;
+        border: var(--Inset) !important;
+        border-radius: 0 !important;
+    }
+    .smallForm .descField {
+        max-width: 100%;
+    }
+    .editGuideTOCSection,
+    .editGuideEmptyDetailBox,
+    .editGuideUploadImages,
+    .editGuidePreviewsContainer,
+    .editGuideSubSectionPageControlsContainer,
+    .editGuideSubSectionMediaSelectionContainerBG,
+    .editGuideShowChanges,
+    .editGuideInsertOptionControls .popupContainer {
+        color: var(--OffWhite) !important;
+        background: var(--GreenBG) !important;
+        border: var(--Outset) !important;
+        border-radius: 0 !important;
+    }
+    .editGuideSubSectionPageControlsContainer.contentModified {
+        border-color: var(--Maize) !important;
+    }
+    .editGuideTOCSection.empty,
+    .editGuideSubSectionPreviewImages {
+        background: var(--DarkGreenBG) !important;
+    }
+    .editGuideTOCSectionGrabberTop,
+    .editGuideTOCSectionGrabberBottom {
+        background: var(--BorderBright) !important;
+        border-color: var(--BorderDark) !important;
+    }
+    .editGuideInsertOptionControls .popupTitle {
+        color: var(--OffWhite) !important;
+    }
+    .editGuideInsertOptionControls .popupArrowTop,
+    .editGuideInsertOptionControls .popupArrowRight {
+        filter: brightness(0.4);
+    }
+    .SaleBackground:has(.gr_headervideo) > .Pb0e9y8A1NQ- {
+        background-image: none !important;
+    }
+    .gr_headerimg img {
+        filter: grayscale(1) brightness(1.6);
+    }
+
+    /* Workshop: the search field carries the frame, not the box around it */
+    .workshop_browse_search {
+        background: none !important;
+        border: none !important;
+        box-shadow: none !important;
+    }
+    .workshop_browse_search .search_text {
+        background: var(--DarkGreenBG) !important;
+        border: var(--Inset) !important;
+        border-radius: 0 !important;
+        box-sizing: border-box;
+        height: 24px;
+        vertical-align: middle;
+    }
+    .workshop_browse_search .search_text_submit_img {
+        box-sizing: border-box;
+        height: 24px;
+        vertical-align: middle;
+    }
+
+    /* Share dialog */
+    ._0UzWiVhBe8U-.G9e5dN5XFKM- {
+        border-radius: 0;
+        box-shadow: var(--BevelIn);
+    }
+    .yYL-OrX9PtQ- {
+        background: var(--LightGreenBG) !important;
+        border-radius: 0 !important;
+        box-shadow: var(--BevelOut) !important;
+    }
+
+    /* Hardware pages: the chosen version of a device */
+    .ptKfjjM-OYc- {
+        border-radius: 0 !important;
+    }
+    .ptKfjjM-OYc-.PYcHCjhmRYc- {
+        background: var(--MaizeBG) !important;
+    }
+    /* The menu of a forum post hangs on <body>, where its text is black */
+    .forum_comment_action_menu,
+    .forum_comment_action_menu .forum_comment_action {
+        color: var(--OffWhite) !important;
+    }
+    .forum_comment_action_menu .forum_comment_action:hover {
+        color: var(--Maize) !important;
+        background: var(--LightGreenBG) !important;
+    }
+    .apphub_HomeHeaderContent:has(> .apphub_HeaderTop) {
+        box-shadow: none !important;
+    }
+
+    /* Friend activity: the bars of hours, and the art of a game behind the page */
+    .page_background:has(#recommendation_highlight_header) {
+        background: none !important;
+    }
+    .time_bar {
+        background: var(--LightGreenBG) !important;
+    }
+
+    /* Hardware pages: the bar of links, and the colours the page sets on each section itself */
+    .FahnD6ZWvck-,
+    .FahnD6ZWvck-::after {
+        background: var(--GreenBG) !important;
+    }
+    .FahnD6ZWvck- > .KrRkFbS-uCc- {
+        background: none !important;
+    }
+    .FahnD6ZWvck- ~ .SaleBackgroundCtn {
+        ._5uN-ZG0AdmQ-[style*='url('] {
+            background-color: var(--LightGreenBG) !important;
+            background-blend-mode: multiply;
+        }
+        ._5uN-ZG0AdmQ-[style*='background-image']:not([style*='url(']) {
+            background-image: none !important;
+        }
+        /* text over a photo keeps the colour that fits the photo */
+        ._5uN-ZG0AdmQ-:not(.TemplateMediaOverlay) span[style*='color'] {
+            color: var(--OffWhite) !important;
+        }
+        .LinkPill,
+        .SaleSectionCtn button[style*='background-color'],
+        .iXn31HpcmTo- {
+            color: var(--OffWhite) !important;
+            background: var(--LightGreenBG) !important;
+            border-radius: 0 !important;
+            box-shadow: var(--BevelOut);
+        }
+        .LinkPill:hover {
+            color: var(--Maize) !important;
+        }
+        /* black drawings made for a white page */
+        ._5uN-ZG0AdmQ-:not(.TemplateMediaOverlay) img {
+            filter: drop-shadow(0 0 1px var(--Label));
+        }
+        ._5uN-ZG0AdmQ-:has(.LinkPill)[style*='url('] {
+            background-image: none !important;
+            background-color: var(--GreenBG) !important;
+
+            img[src*='.avif'][alt^='Steam '] {
+                filter: invert(0.85);
+            }
+        }
+        .j8iZOirRLc8- {
+            background: var(--LightGreenBG) !important;
+            border-radius: 0 !important;
+            box-shadow: var(--BevelOut);
+        }
+    }
+
+    /* Store menu: the coloured tiles */
+    .Iu8tq8U-V3s- {
+        background: linear-gradient(transparent, var(--LightGreenBG)) !important;
+        border-radius: 0 !important;
+    }
+    .aIWefynuRs8- {
+        background: linear-gradient(var(--Label), var(--LightGreenBG)) !important;
+        border-radius: 0 !important;
+    }
+
+    /* Page of the mobile apps, and the video on the page about Steam */
+    .mobile_app_section,
+    .chat_app_section {
+        background: var(--GreenBG) !important;
+    }
+    .mobile_app_section img:not([src*='qr']) {
+        mix-blend-mode: darken;
+    }
+    .mobile_pill_link,
+    .steam_link_dropdown_wrapper {
+        background: var(--LightGreenBG) !important;
+        border-radius: 0 !important;
+        box-shadow: var(--BevelOut);
+    }
+    #about_monitor_video video {
+        mix-blend-mode: lighten;
     }
 }

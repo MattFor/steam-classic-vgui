@@ -85,7 +85,7 @@
 }
 ._33bWWYKdaxI_uMvK0TPjm4 ._3vDq3loNLE6O8iHtj6rOfX.Disabled ._25n_zgE_sgrYzl4G-YE8VN {
     background: var(--DarkGreenBG) !important;
-    filter: saturate(1);
+    filter: none;
     color: var(--DisabledText1);
 }
 

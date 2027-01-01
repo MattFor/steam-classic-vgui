@@ -53,8 +53,8 @@ svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu {
 }
 .CheckboxWithImage svg,
 .CheckboxWithImage svg * {
-    fill: var(--DimListText) !important;
-    stroke: var(--DimListText) !important;
+    fill: var(--Icon, var(--DimListText)) !important;
+    stroke: var(--Icon, var(--DimListText)) !important;
     background: none !important;
 }
 .CheckboxWithImage svg circle,
@@ -62,10 +62,8 @@ svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu {
 .CheckboxWithImage svg line {
     fill: none !important;
 }
-.CheckboxWithImage:hover svg,
-.CheckboxWithImage:hover svg * {
-    fill: var(--OffWhite) !important;
-    stroke: var(--OffWhite) !important;
+.CheckboxWithImage:hover {
+    --Icon: var(--OffWhite);
 }
 .CheckboxWithImage._1QFFkxM5hw-43miIiylbwq {
     border: var(--Inset);
@@ -77,9 +75,7 @@ svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu {
     stroke: var(--Maize) !important;
 }
 .CheckboxWithImage._1QFFkxM5hw-43miIiylbwq svg circle,
-.CheckboxWithImage._1QFFkxM5hw-43miIiylbwq svg polyline,
-.CheckboxWithImage:hover svg circle,
-.CheckboxWithImage:hover svg polyline {
+.CheckboxWithImage._1QFFkxM5hw-43miIiylbwq svg polyline {
     fill: none !important;
 }
 
@@ -122,8 +118,7 @@ svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu {
 .MenuButton:hover,
 .SteamButton:hover,
 .MenuWrapper:hover .SteamButton,
-._2-O4ZG0KrnSrzISHBKctFQ:hover,
-._2-O4ZG0KrnSrzISHBKctFQ:hover span,
+._2-O4ZG0KrnSrzISHBKctFQ._2-O4ZG0KrnSrzISHBKctFQ._2-O4ZG0KrnSrzISHBKctFQ:hover,
 .ViewName:hover,
 ._2PF_m-I5yte3WnQhpcz8RC:hover .ViewName {
     color: var(--Maize) !important;
@@ -150,9 +145,11 @@ svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu {
 .Value._3WavcSX0NkHlBh5fICWKyB {
     color: var(--OffWhite) !important;
 }
-.AddShowcase,
-.AddShowcase * {
+.AddShowcase {
     color: var(--Label) !important;
+}
+.AddShowcase * {
+    color: inherit !important;
 }
 
 /* Update banner */
@@ -466,10 +463,10 @@ svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu {
     border: var(--Outset) !important;
 }
 .PostTextEntry .EmoticonButton svg * {
-    stroke: var(--OffWhite) !important;
+    stroke: var(--Icon, var(--OffWhite)) !important;
 }
-.PostTextEntry .EmoticonButton:not(.disabled):hover svg * {
-    stroke: var(--Maize) !important;
+.PostTextEntry .EmoticonButton:not(.disabled):hover {
+    --Icon: var(--Maize);
 }
 
 /* Text fields */
@@ -483,26 +480,29 @@ svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu {
 }
 
 /* Account name in the top bar: the persona colours of vgui-common.css */
-.AccountMenu > div {
+.AccountMenu {
     color: var(--Label) !important;
 }
-.AccountMenu.online > div {
+.AccountMenu > div {
+    color: inherit !important;
+}
+.AccountMenu.online {
     color: var(--OffWhite) !important;
 }
-.AccountMenu.awayOrSnooze > div {
+.AccountMenu.awayOrSnooze {
     color: var(--Label) !important;
 }
-.AccountMenu.ingame > div {
+.AccountMenu.ingame {
     color: var(--Maize) !important;
 }
-.AccountMenu.offline > div {
+.AccountMenu.offline {
     color: var(--DimListText) !important;
 }
 /* The filter Steam gives the avatars of offline friends */
 .AccountMenu.offline .avatar {
     filter: brightness(60%) saturate(50%);
 }
-.MenuWrapper:hover .AccountMenu > div {
+.MenuWrapper:hover .AccountMenu {
     color: var(--Maize) !important;
 }
 
@@ -537,8 +537,7 @@ svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu {
 }
 
 /* Library home */
-.AddShowcaseRow .AddShowcase:hover,
-.AddShowcaseRow .AddShowcase:hover * {
+.AddShowcaseRow .AddShowcase:hover {
     color: var(--Maize) !important;
 }
 .EventSummaryText {
@@ -561,10 +560,10 @@ svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu {
     color: var(--Label) !important;
 }
 .PatchNotes svg * {
-    fill: var(--Label) !important;
+    fill: var(--Icon, var(--Label)) !important;
 }
-.PatchNotes:hover svg * {
-    fill: var(--Maize) !important;
+.PatchNotes:hover {
+    --Icon: var(--Maize);
 }
 .DemoBanner {
     background: var(--FullGreen) !important;

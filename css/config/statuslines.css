@@ -4,6 +4,13 @@
     width: 0 !important;
 }
 
+/* The space Steam keeps for the line, which puts the avatar off the centre of its frame */
+.friendlistListContainer .friend .avatarHolder,
+.CompactFriendsList .friend .avatarHolder,
+.FriendNotificationsDialog .friend .avatarHolder {
+    padding-inline-end: 0 !important;
+}
+
 /* Currently doesn't work, need to figure out how to inject config css for chat. */
 .speaker .speakerStatus {
     display: none !important;

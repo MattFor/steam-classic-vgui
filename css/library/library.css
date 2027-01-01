@@ -644,7 +644,7 @@
 
 ._1ul9ZRBfhF0vyj-hrit6nU .dKX6Y9sc3T0eOFFMsbxFO,
 ._1ul9ZRBfhF0vyj-hrit6nU .dKX6Y9sc3T0eOFFMsbxFO:hover {
-    filter: brightness(1);
+    filter: none;
     transform: scale(1);
 }
 
@@ -690,12 +690,13 @@
     color: var(--OffWhite);
 }
 
-._3lh8aaHNMcFvupuNhQDfFt ._3AoQ6Gu9jJ6BCK8TiMic30 {
-    filter: var(--DisabledText1Filter);
+/* The grey thumbs of Steam's own picture, not a filter: a filter on each icon makes the news scroll slowly */
+._3jZJCp-o6PQ-._4jYlk5-KMp4- {
+    background-position: -80px 0 !important;
 }
 
-._3lh8aaHNMcFvupuNhQDfFt ._1GfHtX6GRZ_5BukahmkQp4:hover ._3AoQ6Gu9jJ6BCK8TiMic30 {
-    filter: var(--DisabledText1Filter);
+._3jZJCp-o6PQ-.t69DwCM-Cvg- {
+    background-position: -32px 0 !important;
 }
 
 ._3lh8aaHNMcFvupuNhQDfFt ._1GfHtX6GRZ_5BukahmkQp4 ._3AoQ6Gu9jJ6BCK8TiMic30.Selected,
@@ -738,8 +739,9 @@
 
 /* News Overlay =====================================================================*/
 
-._37MAYpIjl0IDA1xVhhsuX8 ._19eb8NMS53lqZR33su0kTr {
-    backdrop-filter: blur(0px) brightness(0.35) saturate(0.75);
+._94dqu89EqN0- > div {
+    backdrop-filter: none !important;
+    background-color: rgb(0 0 0 / 0.65);
 }
 
 /* Achievement Overview Overlay =====================================================================*/

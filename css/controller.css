@@ -1,0 +1,33 @@
+/* The window of a controller layout. Steam draws it with the parts of Big Picture, so it has a stylesheet of its own */
+.Atj4xeM5i3U-,
+.Q64pj49RJlQ-,
+.Jp6TVvPw4kc- {
+    background: var(--DarkGreenBG) !important;
+}
+._7byyHZsSfW4- {
+    background: var(--GreenBG) !important;
+    border-top: 1px solid var(--BorderBright);
+}
+.ModalOverlayBackground {
+    background: var(--DarkGreenBG) !important;
+}
+.DialogButton._DialogLayout {
+    color: var(--OffWhite) !important;
+    background: var(--LightGreenBG) !important;
+    border-radius: 0 !important;
+    box-shadow:
+        inset 1px 1px 0 var(--BorderBright),
+        inset -1px -1px 0 var(--BorderDark);
+}
+.DialogButton._DialogLayout.gpfocus,
+.DialogButton._DialogLayout:hover {
+    color: var(--Maize) !important;
+}
+/* The name on the Steam button in the footer */
+.jlNNNIYiAYQ- {
+    color: var(--DarkGreenBG) !important;
+}
+/* The strip with the search, over the title bar */
+.X6-FM-KWRUY-::before {
+    background: var(--GreenBG) !important;
+}

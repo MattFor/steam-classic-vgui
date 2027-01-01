@@ -140,13 +140,25 @@
 ._0bxuA37JkKU- {
     display: none;
 }
-/* The logo behind the spinner, in one shade of the palette. The sign-in form does not get it. */
+/* The logo and name behind the spinner, in one shade of the palette. The sign-in form does not get them. */
 .vFrnDKZM1hQ-:has(.ALIKoeQQuBs-)::before {
     content: '';
     position: absolute;
     inset: 0;
     background: color-mix(in srgb, var(--Label) 20%, transparent);
-    mask: url('../../images/startup_logo.svg') no-repeat bottom / 100%;
+    mask:
+        url('../../images/startup_logo.svg') no-repeat 28px 28px / 208px,
+        url('../../images/startup_name.svg') no-repeat right 28px bottom 26px / 334px;
+}
+/* bundle.py writes the version of skin.json here */
+.vFrnDKZM1hQ-:has(.ALIKoeQQuBs-)::after {
+    content: 'v{version}';
+    position: absolute;
+    right: 28px;
+    bottom: 7px;
+    color: color-mix(in srgb, var(--Label) 60%, transparent);
+    font-size: 15px;
+    line-height: 1;
 }
 /* The main window before its first page is ready */
 ._0lzIwZNAQxg- {
@@ -228,9 +240,4 @@
 }
 .ZhRwp4aSW-8- .WrkY9vjgO-o- {
     border-radius: 0;
-}
-
-/* The spinner: a white logo in a blue ring */
-img[src*='steam_spinner'] {
-    filter: hue-rotate(207deg) saturate(0.6) brightness(1.4);
 }

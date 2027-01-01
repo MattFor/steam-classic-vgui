@@ -37,7 +37,7 @@
 :root .newmodal .newmodal_buttons > [class*='btn_'][class*='green'] {
     background: var(--FullGreen) !important;
 }
-:root .newmodal .newmodal_buttons > [class*='btn_'] > span {
+:root .newmodal .newmodal_buttons > * > span {
     background: none !important;
     color: inherit !important;
 }

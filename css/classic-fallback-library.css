@@ -711,7 +711,10 @@ svg._34bQcTHo5QKzuujoEyU1tm {
     stroke: var(--label-master);
 }
 
-.title-area-icon-inner:hover * {
+.title-area-icon-inner:hover line,
+.title-area-icon-inner:hover path,
+.title-area-icon-inner:hover polyline,
+.title-area-icon-inner:hover rect {
     stroke: var(--Maize) !important;
 }
 
@@ -781,7 +784,7 @@ body:not(._1UJDmU3N-pkv7oTJ_Zf9nK) {
 ._2foCkpRXhqq0UGVE50BWqj *,
 .ip-YZhijAMZcuRoXBGiye *,
 ._1TdaAqMFadi0UTqilrkelR * {
-    color: var(--label-master) !important;
+    color: var(--FooterText, var(--label-master)) !important;
 }
 
 ._2FxbHJzYoH024ko7zqcJOf,
@@ -1250,9 +1253,9 @@ button._1iFnR7cGRa1kepep433pGx.h782PaUbu8xm3afLFh83E.Upr_VRmq8Pb8RWegwuVYb.Dialo
     color: var(--label-master);
 }
 
-._2foCkpRXhqq0UGVE50BWqj:hover *,
-._1TdaAqMFadi0UTqilrkelR:hover * {
-    color: var(--Text-master) !important;
+._2foCkpRXhqq0UGVE50BWqj:hover,
+._1TdaAqMFadi0UTqilrkelR:hover {
+    --FooterText: var(--Text-master);
 }
 
 ._2kwFFHckg8jvnwJfg9-la8.PageListColumn.Panel::after {
