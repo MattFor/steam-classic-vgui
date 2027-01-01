@@ -5,6 +5,46 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.5.0] - 10:20 CET 01-01-2027
+
+### Added
+
+- The startup window shows the version of the theme under its name.
+
+### Changed
+
+- The logo of the startup window stands at the top.
+- Menus draw a line only between groups of items, not around each item.
+- Profiles, the store, the community pages and the library scroll more smoothly.
+- The library no longer freezes on Linux while the mouse wheel turns.
+- Profiles load a stylesheet that is a third smaller.
+- An open news post in the library has a dark background without blur.
+
+### Fixed
+
+- Group Settings of a group chat uses the palette on every tab, with check boxes for the permissions of a role.
+- The invite dialog of a group chat uses the palette.
+- The controller layout window uses the palette.
+- Pending friend invites use the palette: buttons, check boxes, numbers and notes.
+- The Leave Group Chat dialog and the What's New settings use the palette.
+- A friend that is dragged to the favourites has a green background.
+- The pages to add a friend, and the friends and games pages of a profile, use the palette on every tab.
+- The hardware pages of the store use the palette, with readable text.
+- The pages for game recording, broadcasts, the cart, friend activity and the personal calendar use the palette.
+- The pages behind the links at the bottom of the store use the palette: mobile apps, about, privacy, legal, refunds and others.
+- The Workshop uses the palette on its home, about, discussions and subscribed items pages.
+- The pages to edit a collection and to write a guide use the palette.
+- The page that is open has a readable number in the lists of the Workshop.
+- The menu of a forum post has readable text.
+- The Share dialog has square buttons in the palette.
+- The background of the Community Market has no blue glow.
+- The price sliders of the Community Market search have square handles.
+- The tiles in the Browse menu of the store have no purple tint.
+- Loading screens, spinners and upload bars use the palette in chats too.
+- Link previews, reactions and copy icons in chats use the palette.
+- Profile pictures in the friends list and chats have no shadow.
+- Profile pictures sit in the centre of their avatar frames in the friends list and chats. ([#6](https://github.com/MattFor/steam-classic-vgui/issues/6), reported by [@zuzumi-f](https://github.com/zuzumi-f))
+
 ## [1.4.3] - 14:21 CET 31-12-2026
 
 ### Changed
@@ -172,6 +212,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Profiles with their own background or theme keep their look.
 - Works with the current Steam client through Millennium 3.7.0 or later.
 
+[1.5.0]: https://github.com/MattFor/steam-classic-vgui/releases/tag/v1.5.0
 [1.4.3]: https://github.com/MattFor/steam-classic-vgui/releases/tag/v1.4.3
 [1.4.2]: https://github.com/MattFor/steam-classic-vgui/releases/tag/v1.4.2
 [1.4.1]: https://github.com/MattFor/steam-classic-vgui/releases/tag/v1.4.1
