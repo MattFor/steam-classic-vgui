@@ -10682,4 +10682,16 @@ input[type='radio']:focus {
     #about_monitor_video video {
         mix-blend-mode: lighten;
     }
+
+    /* Three rules of the generated sheet that come from stylesheets these pages do not load */
+    .search_result_row,
+    .search_result_row:hover {
+        background: rgb(0 0 0 / 0.2);
+    }
+    .page_content_ctn {
+        color: var(--OffWhite);
+    }
+    .PXfzURLcJGs- .OX1oObP8BBs- {
+        background-color: #000;
+    }
 }

@@ -15786,3 +15786,15 @@ input[type='radio']:focus {
         mix-blend-mode: lighten;
     }
 
+    /* Three rules of the generated sheet that come from stylesheets these pages do not load */
+    .search_result_row:not(_),
+    .search_result_row:hover:not(_) {
+        background: rgb(0 0 0 / 0.2);
+    }
+    .page_content_ctn:not(_) {
+        color: var(--OffWhite);
+    }
+    .PXfzURLcJGs- .OX1oObP8BBs-:not(_) {
+        background-color: #000;
+    }
+
